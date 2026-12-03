@@ -2242,6 +2242,24 @@
   "audience": "Brand owners, distributors"
  },
  {
+  "path": "/resources/verify-whats-inside-a-biostimulant",
+  "primary": "how to verify biostimulant quality",
+  "secondary": [
+   "biostimulant certificate of analysis",
+   "humic acid test method",
+   "free vs total amino acids",
+   "biostimulant buyer checklist"
+  ],
+  "questions": [
+   "Is a supplier's certificate of analysis enough?",
+   "Why do two labs report different humic acid values?",
+   "Is more free amino acid always better?",
+   "Does a passing lab report guarantee field performance?"
+  ],
+  "intent": "Informational",
+  "audience": "Importers, brand owners, distributors, dealers and farm buyers"
+ },
+ {
   "path": "/resources/mango-pre-flowering-dealer-planning",
   "primary": "mango pre-flowering planning for dealers",
   "secondary": [
