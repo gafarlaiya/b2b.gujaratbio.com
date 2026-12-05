@@ -158,6 +158,23 @@ def form(title, subject, fields, note=None):
 <p class="form-msg" role="status" aria-live="polite"></p></form></div>'''
 
 
+# Short quote form added to every page that has no enquiry form of its own (home, products, articles, crops...).
+QQ_TYPES = ("home", "product", "category", "article", "crop", "company", "other")
+def quick_quote(path):
+    f = f'''<div class="form-box qq-form" id="enquiry"><h3>Get a bulk quote</h3><p class="mute" style="font-size:.95rem;margin-bottom:1rem">Takes 30 seconds. We reply within one working day with prices and a free sample offer.</p>
+<form data-enquiry data-subject="bulk quote request" novalidate><div class="qq-grid">{field("name", "Your name", req=True)}{field("phone", "Phone or WhatsApp", "tel", req=True)}{field("company", "Company")}{field("type", "I am a", "select", opts=["Distributor or dealer", "Brand owner (private label)", "Fertilizer or NPK manufacturer", "Importer or exporter", "Farmer or grower", "Other"])}</div>
+{field("grades", "Products and quantity", "textarea")}
+<div class="hp" aria-hidden="true"><label>Leave this empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+<div class="form-actions"><button class="btn btn-wa" type="submit">Get my quote</button><a class="btn btn-ghost" style="color:var(--ink)" href="{wa("Hello Gujarat Bio Organics, I would like a bulk quote.")}">Or WhatsApp us</a></div>
+<p class="form-msg" role="status" aria-live="polite"></p></form></div>'''
+    return f'''<section class="section tint qq" data-nosnippet><div class="wrap"><div class="cols"><div><h2>Buying in bulk?</h2><p>Tell us what you need and roughly how much. You get a price, pack options and a free sample. No minimum order, dispatch in about one week.</p><ul class="checks"><li>Direct from our own plant in Bhavnagar, Gujarat</li><li>Bulk, private label and export</li><li>FCO-compliant grades with test reports</li></ul></div><div>{f}</div></div></div></section>'''
+
+def add_quick_quote(path, body):
+    if page_type(path) not in QQ_TYPES or "data-enquiry" in body: return body
+    j = body.rfind('<section class="cta"')
+    return body[:j] + quick_quote(path) + body[j:] if j >= 0 else body + quick_quote(path)
+
+
 EEA_GB_CH = ["AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR","HU","IE","IT","LV","LT","LU","MT","NL","PL","PT","RO","SK","SI","ES","SE","IS","LI","NO","GB","CH"]
 
 def page_type(path):
@@ -237,6 +254,7 @@ def render(path, title, desc, body, schemas=None, crumb=None, noindex=False, og_
     if _seo and path in _seo: title, desc = _seo[path]
     if path in _FIG:
         _j = body.rfind("<section"); body = body[:_j] + _fig_sec(path) + body[_j:] if _j > 0 else body + _fig_sec(path)
+    body = add_quick_quote(path, body)
     url = SITE + (path if path != "/" else "/")
     ld = [org_ld()] if path == "/" else []
     if path == "/":
