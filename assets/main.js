@@ -167,7 +167,11 @@
     if(/^https?:\/\/(wa\.me|api\.whatsapp\.com)\//.test(h))n='click_whatsapp';
     else if(h.indexOf('tel:')===0)n='click_phone';
     else if(h.indexOf('mailto:')===0)n='click_email';
-    if(n)track(n,{link_location:where(a),link_text:(a.textContent||'').trim().slice(0,60),event_id:uid()});
+    if(n){var ei=uid();track(n,{link_location:where(a),link_text:(a.textContent||'').trim().slice(0,60),event_id:ei});
+      /* server-side copy of Contact for Meta (same event_id as the browser pixel, so Meta de-duplicates). Not for the team, not without consent. */
+      {try{var ls=window.localStorage;if(window.GBO_CONSENT==='granted'&&!(ls&&ls.getItem('gbo_internal'))&&navigator.sendBeacon){
+        var at=attr(),j=JSON.stringify({event_name:'Contact',event_id:ei,channel:n.slice(6),fbp:at.fbp,fbc:at.fbc,path:location.pathname});
+        navigator.sendBeacon('/api/meta-event',new Blob([j],{type:'application/json'}))}}catch(x){}}}
   });
 
   /* cookie choice */
