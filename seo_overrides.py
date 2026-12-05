@@ -5,6 +5,8 @@ SEO = {
    'Yes: humic acid mixes with NPK (including 19:19:19), urea, micronutrients and seaweed. Jar-test before fungicides; avoid strong acids and calcium. Chart.'),
  '/resources/humic-acid-uses-in-agriculture': ('Humic Acid Uses in Agriculture: 5 Main Uses and How to Apply',
    '5 uses of humic acid in agriculture: soil structure, nutrients held near roots, available micronutrients, root growth, less fertilizer loss. Forms, timing.'),
+ '/resources/what-are-zyme-granules': ('Zyme Fertilizer: What It Is, Composition, Uses (Granules)',
+   'Zyme fertilizer (zyme granules) is a granular carrier with seaweed extract, humic acid or protein hydrolysate. Composition, how farmers apply it, label check.'),
  '/resources/potassium-humate-vs-humic-acid': ('Potassium Humate vs Humic Acid: Which to Use, 49% vs 98%',
    'Potassium humate is soluble humic acid. Use it for drip, drench and foliar; use humic granules for basal. What 49% and 98% grades really mean.'),
  '/resources/seaweed-extract-uses-in-agriculture': ('Seaweed Extract Uses in Agriculture: 5 Uses, Forms, Timing',
