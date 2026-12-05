@@ -338,3 +338,5 @@ body.has-bar .chat-launch{bottom:78px}
 .ck p{margin:0 0 .8rem}.ck a{color:#0f5d4f;text-decoration:underline}.ck div{display:flex;gap:.6rem}.ck .btn{padding:.5rem 1rem;font-size:.95rem}
 @media(max-width:600px){.ck{left:.6rem;right:.6rem;max-width:none;bottom:5rem}}
 .art-fig{margin:0 0 1.2rem}.art-fig img{width:100%;height:auto;border-radius:10px;display:block}.art-fig figcaption{font-size:.75rem;color:#7a6f66;margin-top:.3rem}
+.qq-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 1rem}
+@media(max-width:560px){.qq-grid{grid-template-columns:1fr}}
