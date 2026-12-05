@@ -132,7 +132,7 @@ function send(res, code, file, extra, req) {
   fs.readFile(file, (e, buf) => {
     if (e) { res.writeHead(500); return res.end('Server error'); }
     const ext = path.extname(file);
-    const h = Object.assign({'Content-Type': MIME[ext] || 'application/octet-stream', 'X-Content-Type-Options': 'nosniff', 'Vary': 'Accept-Encoding'}, extra || {});
+    const h = Object.assign({'Content-Type': MIME[ext] || 'application/octet-stream', 'X-Content-Type-Options': 'nosniff', 'Vary': 'Accept-Encoding', 'Strict-Transport-Security': 'max-age=31536000', 'X-Frame-Options': 'SAMEORIGIN', 'Referrer-Policy': 'strict-origin-when-cross-origin', 'Permissions-Policy': 'camera=(), microphone=(), geolocation=()'}, extra || {});
     h['Cache-Control'] = ext === '.html' ? 'public, max-age=300' : (ext === '.css' || ext === '.js') ? 'public, max-age=31536000, immutable' : 'public, max-age=31536000, immutable';
     const textual = /^(\.html|\.css|\.js|\.svg|\.xml|\.txt|\.json)$/.test(ext);
     if (textual && req && /\bgzip\b/.test(req.headers['accept-encoding'] || '')) {
@@ -148,7 +148,7 @@ http.createServer((req, res) => {
   if (p.length > 1 && p.endsWith('/')) p = p.slice(0, -1);
   const to = redirectFor(p); if (to && to !== p) { res.writeHead(301, {Location: to}); return res.end(); }
   const full = path.normalize(path.join(ROOT, p));
-  if (!full.startsWith(ROOT) || /(^|\/)\.|server\.js$|package\.json$|\.py$|\.md$|\.gs$|\.csv$|^\/content\/auto\/|^\/lead-system/.test(p)) return send(res, 404, path.join(ROOT, '404.html'), null, req);
+  if (!full.startsWith(ROOT) || /(^|\/)\.|server\.js$|package\.json$|\.py$|\.md$|\.gs$|\.csv$|^\/content\/auto\/|^\/lead-system|^\/team(\/|$)/.test(p)) return send(res, 404, path.join(ROOT, '404.html'), null, req);
   fs.stat(full, (e, st) => {
     if (!e && st.isFile()) return send(res, 200, full, null, req);
     const idx = path.join(full, 'index.html');

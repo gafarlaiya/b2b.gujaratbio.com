@@ -1,0 +1,102 @@
+{
+ "slug": "verify-whats-inside-a-biostimulant",
+ "date": "2026-12-03",
+ "h1": "How do you verify what is actually inside a biostimulant?",
+ "title": "How to verify what is inside a biostimulant | GBO",
+ "desc": "A buyer's checklist for humic, fulvic, seaweed and amino acid products: test methods, COA lines, solubility, trials and registration.",
+ "answer": "Match the certificate of analysis to your batch, then ask which test method produced each number. Compare suppliers only on the same method and basis. Test solubility in your own water, check the legal status of the exact grade, and judge field performance from trials with an untreated control.",
+ "sections": [
+  [
+   "method",
+   "Start with the test method, not the percentage",
+   "<p>A percentage with no method cannot be compared. Humic acid shows why. A <a href=\"https://agris.fao.org/search/en/records/65dfd3bd7c7033e84bef1256\">2009 comparison of humic acid test methods</a> checked five raw humate ores and three humate products. Against a classical extraction method, the colorimetric method overestimated humic acid by 120% and the CDFA method by 52%.</p><p>A <a href=\"https://pubmed.ncbi.nlm.nih.gov/25051616/\">standardised method published in 2014</a> measures humic and fulvic acids by weight on an ash-free basis. Ask your supplier which method was used, and whether the figure is ash-free or as supplied. For more on this, read <a href=\"/resources/98-percent-humic-acid-label-meaning\">what a 98% humic acid label may mean</a>.</p>"
+  ],
+  [
+   "by-material",
+   "What to ask for, material by material",
+   "<div class=\"tbl-wrap\"><table class=\"grades data\"><thead><tr><th>Material</th><th>Ask for</th><th>Watch for</th></tr></thead><tbody><tr><td data-label=\"Material\">Humic and fulvic acid</td><td data-label=\"Ask for\">Method name, ash-free or as-is basis, source material</td><td data-label=\"Watch for\">One figure combining humic and fulvic with no method</td></tr><tr><td data-label=\"Material\">Seaweed extract</td><td data-label=\"Ask for\">Species, extraction process, batch values</td><td data-label=\"Watch for\">A percentage without saying by weight or by volume</td></tr><tr><td data-label=\"Material\">Amino acids and protein hydrolysate</td><td data-label=\"Ask for\">Free and total amino acids, source, hydrolysis method</td><td data-label=\"Watch for\">Only one amino acid figure</td></tr><tr><td data-label=\"Material\">Granules</td><td data-label=\"Ask for\">Active content in the finished granule, carrier, disintegration in water</td><td data-label=\"Watch for\">A figure for the raw material, not the granule</td></tr></tbody></table></div><p>For seaweed, see <a href=\"/resources/seaweed-extract-test-report-guide\">how to read a seaweed extract test report</a>.</p>"
+  ],
+  [
+   "amino",
+   "Free and total amino acids are different numbers",
+   "<p>A <a href=\"https://cris.unibo.it/retrieve/e1dcb330-274c-7715-e053-1705fe0a6cc9/agrfood-02-00221.pdf\">study of 22 commercial protein hydrolysates</a> found total amino acids from 5.33% to 52.5%, and free amino acids from 0.76% to 19.6%, on a fresh weight basis. The authors concluded that no single measure describes a protein hydrolysate well enough.</p><p>So ask for both figures, the protein source and the type of hydrolysis. A higher number alone does not make one product better. See <a href=\"/resources/protein-hydrolysate-vs-amino-acid\">protein hydrolysate vs amino acid</a>.</p>"
+  ],
+  [
+   "checks",
+   "Five checks before a bulk order",
+   "<ul><li><strong>Batch match.</strong> The number on the report matches the number on your bags or drums.</li><li><strong>Independent test.</strong> Send a sealed sample to a lab you choose, and agree the method with the supplier first.</li><li><strong>Your water.</strong> Dissolve the product at your working rate. Note residue, settling and filter blockage.</li><li><strong>Registration.</strong> Check the exact grade against <a href=\"/fco-schedule-vi-biostimulants\">FCO Schedule VI</a> and ask for the authorising papers. If you export, check the importing country's rules too. Confirm legal points with your state agriculture department.</li><li><strong>Retained sample.</strong> Keep a sealed sample of each batch in case of a dispute.</li></ul>"
+  ],
+  [
+   "spec",
+   "Put it into your purchase order",
+   "<p>Agree the checks before you pay, not after the goods arrive. A short written specification protects both buyer and supplier. Include these points.</p><ul><li><strong>Product.</strong> Name, grade, form and source material.</li><li><strong>Values.</strong> Each value you are paying for, with its test method and basis.</li><li><strong>Documents.</strong> A certificate of analysis for every batch, showing batch number, test date and lab.</li><li><strong>Packing.</strong> Pack size, label text, batch marking and storage advice.</li><li><strong>Disputes.</strong> Which lab decides if two results differ, who pays for that test, and how long you have to raise a complaint.</li></ul><p>Ask for a sample first. Test it the same way you will test the bulk lot, and keep the result with your order file. For own-brand orders, see <a href=\"/private-label-oem\">private label and OEM supply</a>.</p>"
+  ],
+  [
+   "trials",
+   "Lab numbers are not field results",
+   "<p>A good report shows what is in the batch. It does not show what a crop will do. For that, ask for trials that name the crop, place, season, dose and untreated control, with repeated plots. Results vary with soil, water, weather and management.</p>"
+  ],
+  [
+   "gbo",
+   "Check us the same way",
+   "<p>We make these products at our <a href=\"/manufacturing-facility\">plant at GIDC Shihor, Bhavnagar</a>, with capacity of 100 KL of liquid and 2,500 t of solid a month, and we have worked with farmers since 2006. We hold Gujarat NOCs for 36 FCO Schedule VI biostimulant grades and 11 biofertiliser types. When you ask us for a quote, ask for the batch report and the method behind each line.</p>"
+  ]
+ ],
+ "faq": [
+  [
+   "Is a supplier's certificate of analysis enough?",
+   "It is a starting point. Check that it names the batch, lab, date and method, and test a sealed sample at a lab you choose for important orders."
+  ],
+  [
+   "Why do two labs report different humic acid values?",
+   "They may use different methods or a different basis. Ask both labs to name the method and say whether the result is ash-free."
+  ],
+  [
+   "Is more free amino acid always better?",
+   "Not necessarily. Peptides also form part of a protein hydrolysate, so compare source, hydrolysis method and trial evidence as well."
+  ],
+  [
+   "Does a passing lab report guarantee field performance?",
+   "No. It describes the batch. Field response depends on crop, soil, water, weather and management."
+  ]
+ ],
+ "related": [
+  [
+   "/resources/biostimulant-label-and-documents-checklist",
+   "Label and documents checklist",
+   ""
+  ],
+  [
+   "/resources/choosing-a-biostimulant-manufacturer-checklist",
+   "Choosing a manufacturer",
+   ""
+  ],
+  [
+   "/quality-compliance",
+   "Quality and compliance",
+   ""
+  ]
+ ],
+ "keyword": "how to verify biostimulant quality",
+ "keywords": [
+  "biostimulant certificate of analysis",
+  "humic acid test method",
+  "free vs total amino acids",
+  "biostimulant buyer checklist"
+ ],
+ "audience": "Importers, brand owners, distributors, dealers and farm buyers",
+ "sources": [
+  [
+   "Lamar and Talbot, Critical comparison of humic acid test methods, Communications in Soil Science and Plant Analysis 40(15), 2009",
+   "https://agris.fao.org/search/en/records/65dfd3bd7c7033e84bef1256"
+  ],
+  [
+   "Lamar et al., A new standardized method for quantification of humic and fulvic acids, Journal of AOAC International 97(3), 2014",
+   "https://pubmed.ncbi.nlm.nih.gov/25051616/"
+  ],
+  [
+   "Cavani et al., What we talk about when we talk about protein hydrolyzate-based biostimulants, AIMS Agriculture and Food 2(3), 2017",
+   "https://cris.unibo.it/retrieve/e1dcb330-274c-7715-e053-1705fe0a6cc9/agrfood-02-00221.pdf"
+  ]
+ ]
+}

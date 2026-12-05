@@ -104,7 +104,7 @@ def org_ld():
                            "FCO Schedule VI", "Private label fertilizer manufacturing"],
             "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "telephone": "+919978791167",
                               "email": MAIL, "availableLanguage": ["English", "Hindi", "Gujarati"]}],
-            "sameAs": [FB, YT]}
+            "sameAs": [FB, YT, "https://www.gujaratbio.com/", "https://maps.app.goo.gl/5P9fgnkZU6PUS7Zw9"]}
 
 def crumbs_ld(path, title):
     items = [("Home", "/")]
@@ -115,22 +115,22 @@ def crumbs_ld(path, title):
 def header(path):
     links = "".join(f'<a href="{u}"' + (' aria-current="page"' if path == u else '') + f'>{t}</a>' for u, t in NAV)
     return f'''<a class="skip" href="#main">Skip to content</a>
-<header class="site-header"><div class="wrap hdr">
+<header class="site-header"><div class="wrap hdr" data-nosnippet>
 <a class="brand" href="/">{LOGO}<span>Gujarat Bio Organics<small>Organic fertilizers, biostimulants, biofertilisers</small></span></a>
 <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
 <nav class="nav" id="nav" aria-label="Main">{links}<a class="btn btn-primary" href="/contact">Request a quote</a></nav>
 </div></header>'''
 
 def footer():
-    return f'''<footer class="site-footer"><div class="wrap"><div class="fgrid">
+    return f'''<footer class="site-footer"><div class="wrap" data-nosnippet><div class="fgrid">
 <div><h2 class="fh">{NAME}</h2><address>Factory: {FACTORY}<br><br>Registered office: {REGOFF}</address>
 <p style="margin-top:1rem">CIN {CIN}<br>GSTIN {GST}</p></div>
-<div><h2 class="fh">Products</h2><ul><li><a href="/organic-fertilizer-manufacturer-india">Organic fertilizers</a></li><li><a href="/biostimulants-manufacturer-india">Biostimulants</a></li><li><a href="/humic-acid-manufacturer-india">Humic acid</a></li><li><a href="/seaweed-extract-manufacturer-india">Seaweed extract</a></li><li><a href="/amino-acid-protein-hydrolysate-manufacturer-india">Amino acids</a></li><li><a href="/biofertilisers-manufacturer-india">Biofertilisers</a></li><li><a href="/micronutrient-fertilizer-manufacturer-india">Micronutrients</a></li><li><a href="/water-soluble-fertilizer-special-grades">Special grades</a></li><li><a href="/slow-release-fertilizer">Slow release</a></li><li><a href="/granular-biostimulants-manufacturer-india">Biostimulant granules</a></li><li><a href="/humic-acid-granules-manufacturer-india">Humic acid granules</a></li><li><a href="/seaweed-extract-granules-manufacturer-india">Seaweed granules</a></li><li><a href="/amino-acid-granules-manufacturer-india">Amino acid granules</a></li><li><a href="/zyme-granules-manufacturer">Zyme granules</a></li><li><a href="/custom-fertilizer-blends">Custom blends</a></li><li><a href="/crop-specific-fertilizers">Crop-specific</a></li><li><a href="/biostimulant-formulations">Biostimulant formulations</a></li><li><a href="/start-biostimulant-business-india">Start a biostimulant business</a></li></ul></div>
-<div><h2 class="fh">Company</h2><ul><li><a href="/about">About us</a></li><li><a href="/why-gujarat-bio">Why we are different</a></li><li><a href="/impact">Our story and grower videos</a></li><li><a href="/research-development">R&amp;D</a></li><li><a href="/manufacturing-facility">Manufacturing</a></li><li><a href="/quality-compliance">Quality and compliance</a></li><li><a href="/private-label-oem">Private label and OEM</a></li><li><a href="/bulk-supply">Bulk supply</a></li><li><a href="/export">Export</a></li><li><a href="/become-a-distributor">Become a distributor</a></li><li><a href="/state-partner-programme">State partner programme</a></li><li><a href="/contact">Contact</a></li></ul></div>
+<div><h2 class="fh">Products</h2><ul><li><a href="/organic-fertilizer-manufacturer-india">Organic fertilizers</a></li><li><a href="/biostimulants-manufacturer-india">Biostimulants</a></li><li><a href="/humic-acid-manufacturer-india">Humic acid</a></li><li><a href="/seaweed-extract-manufacturer-india">Seaweed extract</a></li><li><a href="/amino-acid-protein-hydrolysate-manufacturer-india">Amino acids</a></li><li><a href="/biofertilisers-manufacturer-india">Biofertilisers</a></li><li><a href="/micronutrient-fertilizer-manufacturer-india">Micronutrients</a></li><li><a href="/water-soluble-fertilizer-special-grades">Special grades</a></li><li><a href="/slow-release-fertilizer">Slow release</a></li><li><a href="/granular-biostimulants-manufacturer-india">Biostimulant granules</a></li><li><a href="/humic-acid-granules-manufacturer-india">Humic acid granules</a></li><li><a href="/seaweed-extract-granules-manufacturer-india">Seaweed granules</a></li><li><a href="/amino-acid-granules-manufacturer-india">Amino acid granules</a></li><li><a href="/zyme-granules-manufacturer">Zyme granules</a></li><li><a href="/custom-fertilizer-blends">Custom blends</a></li><li><a href="/crop-specific-fertilizers">Crop-specific</a></li><li><a href="/biostimulant-formulations">Biostimulant formulations</a></li><li><a href="/start-biostimulant-business-india">Start a biostimulant business</a></li><li><a href="/gardening-biostimulants-manufacturer">Gardening biostimulants</a></li></ul></div>
+<div><h2 class="fh">Company</h2><ul><li><a href="/about">About us</a></li><li><a href="/why-gujarat-bio">Why we are different</a></li><li><a href="/impact">Our story and grower videos</a></li><li><a href="/events/soms-2026-gandhinagar">GBO at SOMS 2026</a></li><li><a href="/research-development">R&amp;D</a></li><li><a href="/manufacturing-facility">Manufacturing</a></li><li><a href="/quality-compliance">Quality and compliance</a></li><li><a href="/private-label-oem">Private label and OEM</a></li><li><a href="/bulk-supply">Bulk supply</a></li><li><a href="/export">Export</a></li><li><a href="/become-a-distributor">Become a distributor</a></li><li><a href="/state-partner-programme">State partner programme</a></li><li><a href="/contact">Contact</a></li></ul></div>
 <div><h2 class="fh">Knowledge</h2><ul><li><a href="/resources">Knowledge centre</a></li><li><a href="/crops">Crop programmes</a></li><li><a href="/field-solutions">Field solutions</a></li><li><a href="/fco-schedule-vi-biostimulants">FCO Schedule VI</a></li><li><a href="/glossary">Glossary</a></li><li><a href="/faq">FAQ</a></li><li><a href="/resources/what-is-a-biostimulant">What is a biostimulant</a></li><li><a href="/resources/humic-acid-uses-in-agriculture">Humic acid uses</a></li><li><a href="/resources/seaweed-extract-uses-in-agriculture">Seaweed extract uses</a></li><li><a href="/resources/protein-hydrolysate-vs-amino-acid">Protein hydrolysate vs amino acid</a></li><li><a href="/resources/kappaphycus-vs-ascophyllum-vs-sargassum">Kappaphycus vs Ascophyllum vs Sargassum</a></li><li><a href="https://www.gujaratbio.com/plant-science-series" rel="noopener">Plant science series (for growers)</a></li></ul></div>
 <div><h2 class="fh">Talk to us</h2><ul><li><a href="https://wa.me/{WA}">WhatsApp {PHONE}</a></li><li><a href="mailto:{MAIL}">{MAIL}</a></li><li><a href="{FB}" rel="noopener">Facebook</a></li><li><a href="{YT}" rel="noopener">YouTube</a></li></ul></div>
 </div><div class="fbot"><span>&copy; <span id="yr">2026</span> Gujarat Bio Organics Private Limited. This website is owned and maintained by Gujarat Bio Organics Private Limited (CIN {CIN}), biostimulant and organic fertilizer manufacturer, Bhavnagar, Gujarat, India. Our other websites: <a href="https://www.gujaratbio.com/">farmers and Immunity range</a>, <a href="https://ganna.in/">ganna.in (sugarcane)</a>.</span><span>Open B2B site: no login needed. Request a quote or free sample directly. Product images are illustrative samples. <a href="/privacy-policy">Privacy and cookies</a> <button type="button" class="linkbtn" data-cookie-settings>Cookie settings</button></span></div></div></footer>
-<aside aria-label="Chat"><button type="button" class="chat-launch" id="chat-open" aria-controls="chat-panel" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-5 4v-4H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/></svg><span>Ask our sales team</span></button><a class="wa-float" href="https://wa.me/{WA}" aria-label="Chat on WhatsApp">{WA_SVG}<span>WhatsApp us</span></a></aside>'''
+<aside aria-label="Chat"><button type="button" class="chat-launch" id="chat-open" aria-label="Ask our sales team" aria-controls="chat-panel" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-5 4v-4H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/></svg><span>Ask our sales team</span></button><a class="wa-float" href="https://wa.me/{WA}" aria-label="Chat on WhatsApp">{WA_SVG}<span>WhatsApp us</span></a></aside>'''
 
 def cta(title="Tell us what you need. We reply with a quote and a free sample.", sub="No minimum order quantity. Dispatch in about one week.", msg="Hello Gujarat Bio Organics, I would like a quote."):
     return f'''<section class="cta"><div class="wrap"><div><h2>{title}</h2><p>{sub}</p></div>
@@ -177,6 +177,12 @@ def tracking_head(path):
     pt = page_type(path)
     gtm = GTM_ID.strip()
     js = ("window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}"
+          # Third-party tags (GTM incl. Meta pixel, GA4, Clarity) start on the first interaction or 10 s after load,
+          # so they do not block the main thread while the page renders (PageSpeed TBT). Events queue in dataLayer meanwhile.
+          "(function(){var q=[],done=0,ev=['scroll','pointerdown','touchstart','keydown','mousemove'];"
+          "function run(){if(done)return;done=1;ev.forEach(function(e){removeEventListener(e,run,{passive:true})});q.forEach(function(f){try{f()}catch(e){}})}"
+          "window.GBO_LATE=function(f){done?f():q.push(f)};"
+          "function t(){ev.forEach(function(e){addEventListener(e,run,{passive:true,once:true})});setTimeout(run,10000)}if(document.readyState==='complete')t();else addEventListener('load',t)})();"
           "(function(){var tz='';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}"
           "var eu=/^(Europe\\/|Atlantic\\/(Canary|Madeira|Azores|Faroe|Reykjavik))/.test(tz),c='',q=location.search,i='';"
           "try{c=localStorage.getItem('gbo_consent')||'';if(/[?&]internal=1/.test(q))localStorage.setItem('gbo_internal','1');"
@@ -189,11 +195,11 @@ def tracking_head(path):
           # Microsoft Clarity (heatmaps + recordings): after page load, only with consent and never for the team.
           "if(v==='granted'&&!i){var cl=function(){(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;"
           "t.src='https://www.clarity.ms/tag/'+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,'clarity','script','" + CLARITY_ID + "')};"
-          "if(document.readyState==='complete')setTimeout(cl,1);else addEventListener('load',function(){setTimeout(cl,1)})}")
+          "GBO_LATE(cl)}")
     if gtm:
-        js += ("dataLayer.push(p);(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});"
+        js += ("dataLayer.push(p);GBO_LATE(function(){(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});"
                "var f=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i;f.parentNode.insertBefore(j,f)})"
-               "(window,document,'script','dataLayer','" + gtm + "')})();")
+               "(window,document,'script','dataLayer','" + gtm + "')})})();")
         return "<script>" + js + "</script>"
     js += "gtag('js',new Date());gtag('config','" + GA4_ID + "',p)})();"
     return f'<script async src="https://www.googletagmanager.com/gtag/js?id={GA4_ID}"></script><script>' + js + "</script>"
@@ -202,7 +208,35 @@ def tracking_noscript():
     g = GTM_ID.strip()
     return f'<noscript><iframe src="https://www.googletagmanager.com/ns.html?id={g}" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>' if g else ""
 
+_FIG = {"/about": ("gbo-20-years-experience.webp", 768, 2048, "Twenty years of experience", "Infographic: Gujarat Bio Organics, 20+ years of expertise and experience in organic and biological agricultural inputs, made in Gujarat, India"),
+        "/zyme-granules-manufacturer": ("zyme-liquid.webp", 941, 1672, "Zyme Liquid: the liquid form for foliar and drip", "Product sheet: Zyme Liquid, an enzyme-based liquid biostimulant for foliar spray, drip and fertigation; packs from 250 ml to 200 L; private label and bulk supply available from Gujarat Bio Organics",
+            "<p>Zyme is also made as a liquid, for foliar spray, drip and fertigation, in packs from 250 ml to 200 L HDPE. It is available in bulk and under your own brand. Ask for the specification and batch analysis before you order.</p>"),
+        "/bulk-supply": ("gbo-b2b-supply.webp", 724, 2172, "Our B2B product segments at a glance", "Infographic: Gujarat Bio Organics B2B supply for dealers, distributors, brand owners, bulk buyers and export partners: biostimulants, organic fertilizers, biofertilizers, humic and fulvic, seaweed extracts, amino acids, botanical inputs, in powder, liquid and granules")}
+for _s in ("humates-12-5-liquid", "humic-acid-5-powder", "potassium-humate-49-powder", "sargassum-tenerrimum-2-granular", "protein-hydrolysate-plant-source-1-5",
+           "acetobacter-biofertiliser", "azospirillum-biofertiliser", "phosphate-solubilising-bacteria", "potash-mobilising-bacteria", "zinc-solubilising-bacteria",
+           "mycorrhizal-biofertiliser", "liquid-consortia-npk-biofertiliser",
+           "ascophyllum-nodosum-15-liquid", "ascophyllum-nodosum-7-liquid", "kappaphycus-alvarezii-9-5-liquid", "kappaphycus-alvarezii-7-2-liquid", "kappaphycus-alvarezii-24-liquid", "sargassum-tenerrimum-10-liquid", "humic-acid-51-granular", "amino-acid-20"):
+    from PIL import Image as _PI0
+    _w, _h = _PI0.open(os.path.join(ROOT, "assets", "img", f"sheet-{_s}.webp")).size
+    _nm = _s.replace("-", " ").replace(" 12 5", " 12.5").replace(" 1 5", " 1.5")
+    _FIG[f"/products/{_s}"] = (f"sheet-{_s}.webp", _w, _h, "Product sheet", f"Product sheet for {_nm}: form, features, applications, suitable crops, specification, packaging and private-label availability, Gujarat Bio Organics",
+        "<p>One-page summary for buyers and dealers. Confirm the specification and batch analysis with us before you order.</p>")
+_FIG["/private-label-zyme-granules"] = ("sheet-zyme-granules.webp", 1024, 1536, "Zyme granules: product sheet", "Product sheet: Zyme granules, enzyme enriched algal granules for soil basal broadcasting, nursery beds and fertilizer mixing, in 5 kg, 10 kg and 25 kg packs, available for private label", "<p>Zyme granules are available in 5 kg bags, 10 kg buckets and 25 kg HDPE bags, under your own brand. Ask for the specification and batch analysis before you order.</p>")
+_FIG["/seaweed-extract-granules-manufacturer-india"] = ("sheet-seaweed-granules-retail.webp", 1024, 1536, "Retail pack: seaweed granules 2 kg", "Product sheet: seaweed granules 2 kg retail farmer pack, 2.0% minimum algal extract, for soil broadcasting, ring application and nursery beds, available for private label", "<p>A ready retail format for dealers: 2 kg pouches, 10 per carton, also available in your own brand.</p>")
+_FIG["/granular-biostimulants-manufacturer-india"] = ("sheet-zyme-granules-roasted.webp", 941, 1672, "Zyme granules (roasted): product sheet", "Product sheet: roasted Zyme granules, enzyme enriched algal granules for basal broadcasting, nursery beds and fertilizer mixing, 5 to 25 kg packs, available for private label", "<p>Roasted Zyme granules in 5 kg bags, 10 kg buckets and 25 kg HDPE bags, available in bulk or under your brand.</p>")
+_FIG["/why-gujarat-bio"] = ("gbo-promise.webp", 1024, 1536, "The GBO promise", "Infographic: the Gujarat Bio Organics promise to every farmer and partner: research, quality, sustainability and support, with our commitment never to compromise on quality")
+_FIG["/impact"] = ("gbo-our-promise.webp", 885, 1778, "Our promise to partners", "Infographic: Gujarat Bio Organics, our promise and commitment to partners and farmers, with crop examples for mango, cotton and vegetables; farmer experiences differ")
+_FIG["/humic-acid-granules-manufacturer-india"] = ("active-humic-granules.webp", 768, 2048, "Is your humic granule really active?", "Infographic: what to watch for when buying humic granules: low active content, harsh processing, fillers and binders; demand proof with a lab report of active humic and fulvic acid",
+    "<p>Not every black granule carries active humic acid. Before you buy any humic granule, from us or anyone, ask for the active humic acid % on a dry basis, the humic and fulvic profile, solubility and pH, and the source and process, backed by a lab report for your batch.</p>")
+def _fig_sec(path):
+    f, w, h, t, alt = _FIG[path][:5]; txt = _FIG[path][5] if len(_FIG[path]) > 5 else ""
+    return (f'<section class="sec"><div class="wrap"><h2>{t}</h2>{txt}<figure class="fig" style="max-width:560px;margin:0 auto">'
+            f'<img src="/assets/img/{f}" width="{w}" height="{h}" loading="lazy" alt="{esc(alt)}"><figcaption class="mute">Share or download this infographic.</figcaption></figure></div></section>')
 def render(path, title, desc, body, schemas=None, crumb=None, noindex=False, og_img="/assets/img/private-label-premium-enriched.webp"):
+    _seo = globals().get("SEO")
+    if _seo and path in _seo: title, desc = _seo[path]
+    if path in _FIG:
+        _j = body.rfind("<section"); body = body[:_j] + _fig_sec(path) + body[_j:] if _j > 0 else body + _fig_sec(path)
     url = SITE + (path if path != "/" else "/")
     ld = [org_ld()] if path == "/" else []
     if path == "/":
@@ -285,7 +319,7 @@ home = f'''
 <p class="answer" style="margin-bottom:0">Gujarat Bio Organics manufactures biostimulants and biofertilisers in Bhavnagar, India. You can buy our Immunity range, have us make a private-label line for you, or buy bulk volumes for your own formulation or distribution.</p></div>
 <div class="paths">
 <div class="path"><h3>Buy the Immunity range</h3><p>Crop-specific products for sugarcane, potato, mango, apple and more, built from field work with growers.</p><a class="more" href="/products">See products</a></div>
-<div class="path"><h3>Launch your own brand</h3><p>Private label and OEM. We formulate, manufacture and pack under your name, with your label and pack design.</p><a class="more" href="/private-label-oem">Private label and OEM</a> &nbsp;&middot;&nbsp; <a class="more" href="/start-biostimulant-business-india">Start a biostimulant business</a></div>
+<div class="path"><h3>Launch your own brand</h3><p>Private label and OEM. We formulate, manufacture and pack under your name, with your label and pack design.</p><a class="more" href="/private-label-oem">Private label and OEM</a> &nbsp;&middot;&nbsp; <a class="more" href="/start-biostimulant-business-india">Start a biostimulant business</a> &nbsp;&middot;&nbsp; <a class="more" href="/gardening-biostimulants-manufacturer">Gardening range</a></div>
 <div class="path"><h3>Bulk and export supply</h3><p>IBC, drum and retail packs, liquids and solids, shipped from Pipavav, Kandla, Dahej, Mundra and JNPT.</p><a class="more" href="/bulk-supply">Bulk supply</a> &nbsp;&middot;&nbsp; <a class="more" href="/export">Export</a></div>
 </div></div></section>
 
@@ -633,7 +667,7 @@ os.replace(os.path.join(ROOT, "404", "index.html"), os.path.join(ROOT, "404.html
 os.rmdir(os.path.join(ROOT, "404"))
 
 # ------------------------------------------------------------------ extended content
-for _f in ("ext_10_categories.py", "ext_12_granules.py", "ext_13_formulations.py", "ext_14_state_partner.py", "ext_20_grade_pages.py", "ext_30_crops.py", "ext_40_company.py", "ext_42_difference.py", "ext_45_impact.py", "ext_46_privacy.py", "ext_47_pricing.py", "ext_50_resources.py", "ext_60_glossary_faq.py"):
+for _f in ("ext_10_categories.py", "ext_12_granules.py", "ext_13_formulations.py", "ext_14_state_partner.py", "ext_20_grade_pages.py", "ext_30_crops.py", "ext_40_company.py", "ext_42_difference.py", "ext_45_impact.py", "ext_46_privacy.py", "ext_48_events.py", "ext_49_gardening.py", "ext_47_pricing.py", "ext_50_resources.py", "ext_60_glossary_faq.py"):
     exec(open(os.path.join(ROOT, _f), encoding="utf-8").read())
 json.dump(KWMAP, open(os.path.join(ROOT, ".keyword-map.json"), "w"), indent=1, ensure_ascii=False)
 
@@ -641,7 +675,7 @@ json.dump(KWMAP, open(os.path.join(ROOT, ".keyword-map.json"), "w"), indent=1, e
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
     f'<url><loc>{SITE}{p if p != "/" else "/"}</loc><priority>{pr}</priority></url>\n' for p, pr in PAGES) + '</urlset>\n'
 open(os.path.join(ROOT, "sitemap.xml"), "w").write(sm)
-open(os.path.join(ROOT, "robots.txt"), "w").write(f"User-agent: Googlebot\nAllow: /\nDisallow: /team/\nDisallow: /chat-kb.txt\n\nUser-agent: Google-Extended\nAllow: /\nDisallow: /team/\nDisallow: /chat-kb.txt\n\nUser-agent: GPTBot\nAllow: /\nDisallow: /team/\nDisallow: /chat-kb.txt\n\nUser-agent: OAI-SearchBot\nAllow: /\nDisallow: /team/\nDisallow: /chat-kb.txt\n\nUser-agent: ChatGPT-User\nAllow: /\nDisallow: /team/\nDisallow: /chat-kb.txt\n\nUser-agent: ClaudeBot\nAllow: /\nDisallow: /team/\nDisallow: /chat-kb.txt\n\nUser-agent: Claude-User\nAllow: /\nDisallow: /team/\nDisallow: /chat-kb.txt\n\nUser-agent: Claude-SearchBot\nAllow: /\nDisallow: /team/\nDisallow: /chat-kb.txt\n\nUser-agent: PerplexityBot\nAllow: /\nDisallow: /team/\nDisallow: /chat-kb.txt\n\nUser-agent: Perplexity-User\nAllow: /\nDisallow: /team/\nDisallow: /chat-kb.txt\n\nUser-agent: Applebot-Extended\nAllow: /\nDisallow: /team/\nDisallow: /chat-kb.txt\n\nUser-agent: CCBot\nAllow: /\nDisallow: /team/\nDisallow: /chat-kb.txt\n\nUser-agent: Bingbot\nAllow: /\nDisallow: /team/\nDisallow: /chat-kb.txt\n\nUser-agent: *\nAllow: /\nDisallow: /team/\nDisallow: /chat-kb.txt\n\nSitemap: {SITE}/sitemap.xml\n")
+open(os.path.join(ROOT, "robots.txt"), "w").write(f"User-agent: Googlebot\nAllow: /\nDisallow: /chat-kb.txt\n\nUser-agent: Google-Extended\nAllow: /\nDisallow: /chat-kb.txt\n\nUser-agent: GPTBot\nAllow: /\nDisallow: /chat-kb.txt\n\nUser-agent: OAI-SearchBot\nAllow: /\nDisallow: /chat-kb.txt\n\nUser-agent: ChatGPT-User\nAllow: /\nDisallow: /chat-kb.txt\n\nUser-agent: ClaudeBot\nAllow: /\nDisallow: /chat-kb.txt\n\nUser-agent: Claude-User\nAllow: /\nDisallow: /chat-kb.txt\n\nUser-agent: Claude-SearchBot\nAllow: /\nDisallow: /chat-kb.txt\n\nUser-agent: PerplexityBot\nAllow: /\nDisallow: /chat-kb.txt\n\nUser-agent: Perplexity-User\nAllow: /\nDisallow: /chat-kb.txt\n\nUser-agent: Applebot-Extended\nAllow: /\nDisallow: /chat-kb.txt\n\nUser-agent: CCBot\nAllow: /\nDisallow: /chat-kb.txt\n\nUser-agent: Bingbot\nAllow: /\nDisallow: /chat-kb.txt\n\nUser-agent: *\nAllow: /\nDisallow: /chat-kb.txt\n\nSitemap: {SITE}/sitemap.xml\n")
 open(os.path.join(ROOT, "llms.txt"), "w").write(f"""# Gujarat Bio Organics Pvt. Ltd.
 > Manufacturer of organic fertilizers, biostimulants (humic acid, seaweed extract, amino acids), biofertilisers and specialty fertilizers (micronutrients, water-soluble special grades, slow-release, custom blends, zyme granules) in Shihor, Bhavnagar, Gujarat, India, with in-house R&D. Supplies under its Immunity brand, under buyers' private labels, and in bulk. Exports worldwide.
 
