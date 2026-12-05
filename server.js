@@ -1,5 +1,5 @@
 // Zero-dependency static server: clean URLs, 301 redirects, 404 page, caching.
-const http = require('http'), fs = require('fs'), path = require('path'), zlib = require('zlib');
+const http = require('http'), https = require('https'), crypto = require('crypto'), fs = require('fs'), path = require('path'), zlib = require('zlib');
 const GZ = new Map();  // in-memory gzip cache
 const ROOT = __dirname, PORT = process.env.PORT || 3000;
 const MIME = {'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'application/javascript; charset=utf-8','.svg':'image/svg+xml','.webp':'image/webp','.png':'image/png','.jpg':'image/jpeg','.xml':'application/xml','.txt':'text/plain; charset=utf-8','.json':'application/json','.ico':'image/x-icon'};
@@ -143,7 +143,44 @@ function send(res, code, file, extra, req) {
     res.writeHead(code, h); res.end(buf);
   });
 }
+
+// Meta Conversions API: server-side copy of Contact (WhatsApp / call / email taps). Lead, QualifiedLead and Purchase come from the CRM.
+// Needs env META_CAPI_TOKEN (never committed). Optional: META_PIXEL_ID, META_API_VERSION, META_TEST_EVENT_CODE.
+const CAPI_PIXEL = process.env.META_PIXEL_ID || '1613149026827749', CAPI_VER = process.env.META_API_VERSION || 'v21.0';
+const HITS = new Map();
+const sha = v => crypto.createHash('sha256').update(String(v).trim().toLowerCase()).digest('hex');
+function capiHandle(req, res) {
+  const done = c => { res.writeHead(c, {'Cache-Control': 'no-store'}); res.end(); };
+  const ip = String(req.headers['x-forwarded-for'] || req.socket.remoteAddress || '').split(',')[0].trim();
+  const now = Date.now(), h = HITS.get(ip) || [0, now];
+  if (now - h[1] > 60000) { h[0] = 0; h[1] = now; } h[0]++; HITS.set(ip, h);
+  if (HITS.size > 5000) HITS.clear();
+  if (h[0] > 30) return done(429);
+  let body = '', big = false;
+  req.on('data', c => { body += c; if (body.length > 4096) { big = true; req.destroy(); } });
+  req.on('end', () => {
+    if (big) return;
+    done(204);                                    // always answer fast; the forward below is fire-and-forget
+    const token = process.env.META_CAPI_TOKEN; if (!token) return;
+    let d; try { d = JSON.parse(body); } catch (e) { return; }
+    const ua = String(req.headers['user-agent'] || '');
+    if (!d || d.event_name !== 'Contact' || !/^[\w.\-]{6,80}$/.test(d.event_id || '') || /bot|crawl|spider|headless|lighthouse/i.test(ua)) return;
+    const ud = {client_ip_address: ip, client_user_agent: ua, country: [sha('in')]};
+    if (/^fb\.\d\.\d+\.[\w.\-]+$/.test(d.fbp || '')) ud.fbp = d.fbp;
+    if (/^fb\.\d\.\d+\.[\w.\-]+$/.test(d.fbc || '')) ud.fbc = d.fbc;
+    const payload = {data: [{event_name: 'Contact', event_time: Math.floor(now / 1000), event_id: d.event_id, action_source: 'website',
+      event_source_url: 'https://' + ((req.headers.host || 'b2b.gujaratbio.com').split(':')[0]) + String(d.path || '/').replace(/[^\w\-\/.%]/g, '').slice(0, 200), user_data: ud}]};
+    if (/^(whatsapp|phone|email)$/.test(d.channel || '')) payload.data[0].custom_data = {contact_channel: d.channel};
+    if (process.env.META_TEST_EVENT_CODE) payload.test_event_code = process.env.META_TEST_EVENT_CODE;
+    const out = JSON.stringify(payload);
+    const r = https.request({hostname: 'graph.facebook.com', path: `/${CAPI_VER}/${CAPI_PIXEL}/events?access_token=${encodeURIComponent(token)}`, method: 'POST', headers: {'Content-Type': 'application/json', 'Content-Length': Buffer.byteLength(out)}, timeout: 8000}, resp => {
+      let t = ''; resp.on('data', c => t += c); resp.on('end', () => { if (resp.statusCode !== 200) console.log('capi error', resp.statusCode, t.slice(0, 300)); else if (process.env.META_TEST_EVENT_CODE) console.log('capi ok', t.slice(0, 200)); });
+    });
+    r.on('error', e => console.log('capi error', e.message)); r.on('timeout', () => r.destroy()); r.end(out);
+  });
+}
 http.createServer((req, res) => {
+  if (req.method === 'POST' && req.url.split('?')[0] === '/api/meta-event') return capiHandle(req, res);
   let p; try { p = decodeURIComponent(new URL(req.url, 'http://x').pathname); } catch (e) { res.writeHead(400); return res.end('Bad request'); }
   if (p.length > 1 && p.endsWith('/')) p = p.slice(0, -1);
   const to = redirectFor(p); if (to && to !== p) { res.writeHead(301, {Location: to}); return res.end(); }
