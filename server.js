@@ -168,6 +168,7 @@ function capiHandle(req, res) {
     const ud = {client_ip_address: ip, client_user_agent: ua, country: [sha('in')]};
     if (/^fb\.\d\.\d+\.[\w.\-]+$/.test(d.fbp || '')) ud.fbp = d.fbp;
     if (/^fb\.\d\.\d+\.[\w.\-]+$/.test(d.fbc || '')) ud.fbc = d.fbc;
+    if (/^[\w.\-]{4,80}$/.test(d.vid || '')) ud.external_id = [sha(d.vid)];
     const payload = {data: [{event_name: 'Contact', event_time: Math.floor(now / 1000), event_id: d.event_id, action_source: 'website',
       event_source_url: 'https://' + ((req.headers.host || 'b2b.gujaratbio.com').split(':')[0]) + String(d.path || '/').replace(/[^\w\-\/.%]/g, '').slice(0, 200), user_data: ud}]};
     if (/^(whatsapp|phone|email)$/.test(d.channel || '')) payload.data[0].custom_data = {contact_channel: d.channel};
