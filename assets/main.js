@@ -170,7 +170,7 @@
     if(n){var ei=uid();track(n,{link_location:where(a),link_text:(a.textContent||'').trim().slice(0,60),event_id:ei});
       /* server-side copy of Contact for Meta (same event_id as the browser pixel, so Meta de-duplicates). Not for the team, not without consent. */
       {try{var ls=window.localStorage;if(window.GBO_CONSENT==='granted'&&!(ls&&ls.getItem('gbo_internal'))&&navigator.sendBeacon){
-        var at=attr(),j=JSON.stringify({event_name:'Contact',event_id:ei,channel:n.slice(6),fbp:at.fbp,fbc:at.fbc,path:location.pathname});
+        var at=attr(),vid=ls.getItem('gbo_vid');if(!vid){vid='v.'+Date.now().toString(36)+'.'+Math.random().toString(36).slice(2,10);ls.setItem('gbo_vid',vid)}var j=JSON.stringify({event_name:'Contact',event_id:ei,channel:n.slice(6),fbp:at.fbp,fbc:at.fbc,vid:vid,path:location.pathname});
         navigator.sendBeacon('/api/meta-event',new Blob([j],{type:'application/json'}))}}catch(x){}}}
   });
 
