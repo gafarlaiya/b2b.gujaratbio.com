@@ -22,7 +22,13 @@ def var_dl(key):
         {"type": "TEMPLATE", "key": "name", "value": key}]})
 var_const("Const - GA4 Measurement ID", GA4)
 var_const("Const - Meta Pixel ID", PIXEL_PLACEHOLDER)
-for k in PARAMS + ["traffic_type"]: var_dl(k)
+for k in PARAMS: var_dl(k)
+# The Google tag fires at Initialization, before earlier dataLayer pushes are read, so its two settings read the page directly.
+def var_raw(name, typ, key, value):
+    global n; n += 1
+    variables.append({**base, "variableId": str(n), "name": name, "type": typ, "parameter": [{"type": "TEMPLATE", "key": key, "value": value}]})
+var_raw("JS - page_type", "j", "name", "GBO_PT")
+var_raw("JS - traffic_type", "jsm", "javascript", "function(){try{return localStorage.getItem('gbo_internal')?'internal':undefined}catch(e){return undefined}}")
 
 triggers, t = [], 200
 def trig(name, kind, value):
@@ -49,7 +55,7 @@ def tag(name, typ, params, trig_ids, consent=None):
 
 tag("Google tag - GA4", "googtag", [
     {"type": "TEMPLATE", "key": "tagId", "value": "{{Const - GA4 Measurement ID}}"},
-    {"type": "LIST", "key": "configSettingsTable", "list": table([("page_type", "{{DLV - page_type}}"), ("traffic_type", "{{DLV - traffic_type}}")])["list"]}], [INIT])
+    {"type": "LIST", "key": "configSettingsTable", "list": table([("page_type", "{{JS - page_type}}"), ("traffic_type", "{{JS - traffic_type}}")])["list"]}], [INIT])
 tag("GA4 - GBO events", "gaawe", [
     {"type": "BOOLEAN", "key": "sendEcommerceData", "value": "false"},
     {"type": "TEMPLATE", "key": "eventName", "value": "{{Event}}"},

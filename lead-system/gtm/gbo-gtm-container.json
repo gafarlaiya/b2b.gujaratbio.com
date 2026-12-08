@@ -47,7 +47,7 @@
          {
           "type": "TEMPLATE",
           "key": "parameterValue",
-          "value": "{{DLV - page_type}}"
+          "value": "{{JS - page_type}}"
          }
         ]
        },
@@ -62,7 +62,7 @@
          {
           "type": "TEMPLATE",
           "key": "parameterValue",
-          "value": "{{DLV - traffic_type}}"
+          "value": "{{JS - traffic_type}}"
          }
         ]
        }
@@ -778,23 +778,28 @@
     "containerId": "0",
     "fingerprint": "0",
     "variableId": "113",
-    "name": "DLV - traffic_type",
-    "type": "v",
+    "name": "JS - page_type",
+    "type": "j",
     "parameter": [
-     {
-      "type": "INTEGER",
-      "key": "dataLayerVersion",
-      "value": "2"
-     },
-     {
-      "type": "BOOLEAN",
-      "key": "setDefaultValue",
-      "value": "false"
-     },
      {
       "type": "TEMPLATE",
       "key": "name",
-      "value": "traffic_type"
+      "value": "GBO_PT"
+     }
+    ]
+   },
+   {
+    "accountId": "0",
+    "containerId": "0",
+    "fingerprint": "0",
+    "variableId": "114",
+    "name": "JS - traffic_type",
+    "type": "jsm",
+    "parameter": [
+     {
+      "type": "TEMPLATE",
+      "key": "javascript",
+      "value": "function(){try{return localStorage.getItem('gbo_internal')?'internal':undefined}catch(e){return undefined}}"
      }
     ]
    }
