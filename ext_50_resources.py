@@ -61,7 +61,7 @@ art("what-is-a-biostimulant", "What is a biostimulant? Meaning, types, FCO rules
  sources=[("PIB, Ministry of Agriculture and Farmers Welfare: Regulation of Biostimulant Products under Fertilizer Control Order (FCO), 1985 (9 September 2025)", "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2165081&reg=48&lang=2"),
           ("Global Agriculture: Regulation of biostimulant products under FCO 1985", "https://www.global-agriculture.com/india-region/regulation-of-biostimulant-products-under-fertilizer-control-order-fco-1985/"),
           ("Global Agriculture: India ends provisional registration of biostimulants (September 2025)", "https://www.global-agriculture.com/india-region/india-ends-provisional-registration-of-biostimulants-only-146-products-now-approved-under-fco-9352-products-cancelled/"),
-          ("Sunday Guardian: India unveils biostimulant rules (July 2025)", "https://sundayguardianlive.com/business/india-unveils-biostimulant-rules-sets-global-benchmark-136238/")])
+          ("Sunday Guardian: India unveils biostimulant rules (July 2025)", "https://sundayguardianlive.com/business/india-unveils-biostimulant-rules-sets-global-benchmark-136238/")], image="/assets/img/biostimulant-granules-range.webp", image_alt="Humic acid, seaweed, amino acid and blended biostimulant granules in pouches and jute bags on a factory table")
 
 # 2 ------------------------------------------------------------------
 art("biostimulant-vs-fertilizer-vs-biofertilizer", "Biostimulant vs fertilizer vs biofertilizer: the difference", "Biostimulant vs Fertilizer vs Biofertilizer: Key Differences",
