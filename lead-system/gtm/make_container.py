@@ -4,8 +4,8 @@ Import: GTM > Admin > Import Container > choose file > 'Merge' > 'Rename conflic
 Edit the two Constant variables after import (GA4 Measurement ID is prefilled; Meta Pixel ID is a placeholder)."""
 import json, re
 
-GA4 = "G-HF0J0NF8G0"
-PIXEL_PLACEHOLDER = "REPLACE_WITH_PIXEL_ID"
+GA4 = "G-B921YEHJ5M"
+PIXEL_PLACEHOLDER = "1613149026827749"
 ALL_PAGES, INIT = "2147479553", "2147479573"
 
 PARAMS = ["form_name", "lead_channel", "event_id", "link_location", "link_text", "grades_count", "video_id", "video_provider", "video_title", "page_type"]
