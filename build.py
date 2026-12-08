@@ -208,7 +208,7 @@ def tracking_head(path):
           "function cs(s){return{ad_storage:s,ad_user_data:s,ad_personalization:s,analytics_storage:s}}"
           "if(!c){var r=cs('denied');r.region=" + json.dumps(EEA_GB_CH) + ";gtag('consent','default',r)}"
           "var d=cs(v);d.wait_for_update=500;gtag('consent','default',d);"
-          "var p={page_type:'" + pt + "'};if(i)p.traffic_type=i;"
+          "var p={page_type:'" + pt + "'};if(i){p.traffic_type=i;gtag('set',{traffic_type:i})}"
           # Microsoft Clarity (heatmaps + recordings): after page load, only with consent and never for the team.
           "if(v==='granted'&&!i){var cl=function(){(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;"
           "t.src='https://www.clarity.ms/tag/'+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,'clarity','script','" + CLARITY_ID + "')};"
