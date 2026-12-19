@@ -448,21 +448,35 @@ gal = '<div class="gal three">' + "".join(img(n, c, caption=c + ". Illustrative 
 bs_faq = [("What is a biostimulant under Indian law?", "In India, biostimulants are regulated under Schedule VI of the Fertiliser (Inorganic, Organic or Mixed) (Control) Order 1985. Each product needs an approved grade. Our No Objection Certificate from the Directorate of Agriculture, Government of Gujarat covers 36 grades."),
           ("What is the difference between Ascophyllum, Kappaphycus and Sargassum extracts?", "They are different seaweeds. Ascophyllum nodosum is a cold-water brown alga, Kappaphycus alvarezii is a red alga farmed in warm waters, and Sargassum is a tropical brown alga. Each gives a different composition, so the right grade depends on your crop and use."),
           ("Can I buy a single grade in small quantity?", "Yes. There is no minimum order quantity. Tick the grades you want and send the list on WhatsApp for a quote."),
-          ("Do you make liquid and granular versions?", "Several grades are available in more than one form. The table shows the form for each grade. Ask us if you need a form that is not listed.")]
+          ("Do you make liquid and granular versions?", "Several grades are available in more than one form. The table shows the form for each grade. Ask us if you need a form that is not listed."),
+          ("Are you a biostimulant manufacturer or a trader?", "A manufacturer. We formulate, make and pack every grade at our own plant at GIDC Shihor, Bhavnagar, Gujarat, with in-house R&amp;D and batch checks."),
+          ("What documents do you share with a biostimulant order?", "A specification sheet for each grade, a copy of our Gujarat NOC and a third-party test report on request. Plant visits and third-party sampling can be arranged in advance."),
+          ("Do you export biostimulants from India?", "Yes. We ship from Pipavav, Kandla, Dahej, Mundra, JNPT and other Indian ports, on FOB or CIF terms. Samples are free; freight, duty and other charges are paid by the buyer.")]
 bs = f'''{page_hero("Biostimulant manufacturer in India: 36 approved grades", "Humic and fulvic acid, seaweed extract, protein hydrolysate, amino acid, botanical and blended grades. Tick the grades you need and send one quote request.", "/biostimulants-manufacturer-india", "Biostimulants")}
 <section class="section"><div class="wrap">
-<div class="answer">Gujarat Bio Organics holds a Gujarat Directorate of Agriculture No Objection Certificate for 36 biostimulant grades under Schedule VI of the Fertiliser Control Order. All are made at our plant in Shihor, Bhavnagar and are available in bulk, private label or retail packs.</div>
+<div class="answer">Gujarat Bio Organics is a biostimulant manufacturer in India, working with farmers since 2006. We hold a Gujarat Directorate of Agriculture No Objection Certificate for 36 biostimulant grades under Schedule VI of the Fertiliser Control Order. All are made at our own plant in Shihor, Bhavnagar and are available in bulk, private label or retail packs.</div>
 <div id="humic"></div><div id="seaweed"></div><div id="protein"></div>
 <div class="chips" role="group" aria-label="Filter grades by group">{chips}</div>
 <div class="tbl-wrap"><table class="grades" id="grades"><thead><tr><th>#</th><th>Grade</th><th>Form</th><th>Group</th><th>Select</th></tr></thead><tbody>{rows}</tbody></table></div>
 <p class="note-box">Select any grades and a bar appears to send your list to us on WhatsApp. Form is shown as supplied; ask us if you need another form.</p>
 </div></section>
-<section class="section tint"><div class="wrap"><div class="sec-head"><h2>Sample presentation</h2><p>Samples are free. These images show how our grades look in the beaker. They are illustrative renderings, not lab photographs.</p></div>{gal}</div></section>
-<section class="section"><div class="wrap"><div class="sec-head"><h2>Questions about biostimulants</h2></div>{faq_html(bs_faq)}</div></section>
+<section class="section tint"><div class="wrap"><div class="sec-head"><h2>Why buyers choose us as their biostimulant manufacturer</h2><p>One company from formulation to packing, at our own plant in Gujarat.</p></div>
+<div class="kpis"><div><b>36</b><span>Schedule VI biostimulant grades under Gujarat NOC</span></div><div><b>100 KL</b><span>liquid capacity per month</span></div><div><b>2,500 t</b><span>solid and granular capacity per month</span></div><div><b>1 week</b><span>typical dispatch, no minimum order</span></div></div>
+<div class="prose"><h3>Made in our own plant, not traded</h3>
+<p>Every grade on this page is formulated, made and packed at our plant at {FACTORY}. Liquids, powders and granules are produced under one roof. Our seaweed and humic substances are extracted in-house by a mild process, without harsh chemicals, very high pH or heat. See the <a href="/manufacturing-facility">manufacturing facility</a> and our <a href="/research-development">R&amp;D work</a>.</p>
+<h3>Quality checks and documents</h3>
+<ul class="checks"><li>Batch checks in-house, with third-party sampling and testing on request</li><li>Specification sheet for each grade</li><li>Copy of our Gujarat Directorate of Agriculture NOC</li><li>Third-party test report on request</li><li>Plant visits and buyer inspections can be arranged in advance</li></ul>
+<p>More on our <a href="/quality-compliance">quality and compliance</a> and how <a href="/fco-schedule-vi-biostimulants">Schedule VI</a> works. Comparing suppliers? Use our <a href="/resources/choosing-a-biostimulant-manufacturer-checklist">checklist for choosing a biostimulant manufacturer</a>.</p>
+<h3>Packing, supply and export</h3>
+<p><strong>Liquids:</strong> {PACKS_L}.<br><strong>Solids:</strong> {PACKS_S}.</p>
+<p>We supply in bulk, under your <a href="/private-label-oem">private label</a> or as retail packs, and we <a href="/export">export</a> from Pipavav, Kandla, Dahej, Mundra, JNPT and other Indian ports on FOB or CIF terms. Registered company since 2009 (CIN {CIN}).</p></div>
+</div></section>
+<section class="section"><div class="wrap"><div class="sec-head"><h2>Sample presentation</h2><p>Samples are free. These images show how our grades look in the beaker. They are illustrative renderings, not lab photographs.</p></div>{gal}</div></section>
+<section class="section tint"><div class="wrap"><div class="sec-head"><h2>Questions about biostimulants</h2></div>{faq_html(bs_faq)}</div></section>
 <div class="bar" id="bar" role="region" aria-label="Selected grades"><div class="wrap"><span id="bar-count">0 grades selected</span><span><button class="linkbtn" id="bar-clear">Clear</button> <button class="btn btn-wa" id="bar-send">Request a quote for these grades</button></span></div></div>
 {cta()}'''
-render("/biostimulants-manufacturer-india", "Biostimulant Manufacturer India: 36 FCO Grades | GBO",
-       "Humic, fulvic, seaweed, amino and protein hydrolysate biostimulants from Bhavnagar, Gujarat. 36 grades under Gujarat NOC. Bulk, private label, export.", bs, [faq_ld(bs_faq)], "Biostimulants")
+render("/biostimulants-manufacturer-india", "Biostimulant Manufacturer in India: 36 FCO Grades | GBO",
+       "Biostimulant manufacturer in India: humic, fulvic, seaweed and amino grades made in Bhavnagar, Gujarat. 36 FCO grades. Bulk, private label, export.", bs, [faq_ld(bs_faq)], "Biostimulants")
 PAGES.append(("/biostimulants-manufacturer-india", "0.9"))
 
 # ------------------------------------------------------------------ BIOFERTILISERS

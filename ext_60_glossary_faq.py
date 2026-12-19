@@ -101,7 +101,7 @@ kw("/faq", "gujarat bio organics faq", ["biostimulant supplier faq", "private la
 for _p, _k, _s, _i, _a in [
  ("/", "organic fertilizer and biostimulant manufacturer india", ["biostimulant manufacturer gujarat", "organic fertilizer manufacturer in gujarat", "gujarat bio organics", "fertilizer manufacturer bhavnagar"], "Navigational / commercial", "All"),
  ("/products", "organic fertilizer products list", ["biostimulant products", "biostimulant products in agriculture", "bio fertilizer products"], "Commercial", "All"),
- ("/biostimulants-manufacturer-india", "biostimulant manufacturers in india", ["biostimulant companies in india", "fco approved biostimulants", "schedule vi biostimulant grades", "biostimulant manufacturer"], "Commercial", "Distributors, brands, importers"),
+ ("/biostimulants-manufacturer-india", "biostimulant manufacturer in india", ["biostimulant manufacturers in india", "biostimulant companies in india", "fco approved biostimulants", "schedule vi biostimulant grades", "biostimulant manufacturer"], "Commercial", "Distributors, brands, importers"),
  ("/biofertilisers-manufacturer-india", "biofertilizer manufacturer india", ["bio fertilizer products", "liquid biofertilizer manufacturer", "npk consortia manufacturer", "biofertilizer supplier gujarat"], "Commercial", "Distributors, brands"),
  ("/private-label-oem", "private label fertilizer manufacturer india", ["private label fertilizer", "white label fertilizer", "private label liquid fertilizer", "third party biostimulant manufacturing", "oem fertilizer manufacturer"], "Commercial", "Brand owners"),
  ("/export", "biostimulant exporter india", ["humic acid exporter india", "seaweed extract exporter", "organic fertilizer exporter india"], "Commercial", "Importers"),
