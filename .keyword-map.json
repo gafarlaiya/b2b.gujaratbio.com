@@ -2270,6 +2270,108 @@
   "audience": "Importers, brand owners, OEM buyers, dealers, exporters, large growers"
  },
  {
+  "path": "/resources/how-humic-acid-is-made",
+  "primary": "how is humic acid made",
+  "secondary": [
+   "humic acid manufacturing process",
+   "humic acid extraction",
+   "humic acid manufacturer in India",
+   "KOH vs NaOH humic extraction",
+   "humic acid raw material"
+  ],
+  "questions": [
+   "What raw material is humic acid made from?",
+   "Is potassium hydroxide or sodium hydroxide used to extract humic acid?",
+   "How are humic acid and fulvic acid separated?",
+   "What does high ash in humic acid mean?",
+   "What should I ask a humic acid manufacturer in India about the process?"
+  ],
+  "intent": "Informational",
+  "audience": "Marketers, dealers, brand owners, blenders, co-operatives, importers and agronomists buying humic materials"
+ },
+ {
+  "path": "/resources/organic-fertilizer-types-under-fco",
+  "primary": "types of organic fertilizers in India",
+  "secondary": [
+   "FCO organic fertilizer specification",
+   "FOM LFOM PROM",
+   "organic fertilizer manufacturer India",
+   "PROM fertilizer",
+   "Schedule IV FCO"
+  ],
+  "questions": [
+   "Which FCO schedule covers organic fertilizers?",
+   "What is the difference between FOM and LFOM?",
+   "What does PROM mean?",
+   "Is humic acid an organic fertilizer under the FCO?",
+   "Do I need a licence to sell organic fertilizer?"
+  ],
+  "intent": "Informational",
+  "audience": "Marketers, dealers, brand owners, blenders, co-operatives, importers and agronomists buying organic fertilizers"
+ },
+ {
+  "path": "/resources/buying-potassium-humate-in-bulk",
+  "primary": "potassium humate bulk",
+  "secondary": [
+   "potassium humate bulk manufacturer",
+   "potassium humate supplier India",
+   "buy potassium humate wholesale",
+   "potassium humate packing",
+   "potassium humate jumbo bag"
+  ],
+  "questions": [
+   "Which form of potassium humate suits drip irrigation?",
+   "How many bags should I sample from a bulk delivery?",
+   "What is the shelf life of potassium humate?",
+   "Which documents should come with a bulk order?",
+   "Is there a minimum order quantity at Gujarat Bio Organics?"
+  ],
+  "intent": "Informational",
+  "audience": "Dealers, distributors, NPK blenders, brand owners and importers buying potassium humate in bulk"
+ },
+ {
+  "path": "/resources/potassium-humate-specifications-and-tests",
+  "primary": "potassium humate specification",
+  "secondary": [
+   "potassium humate COA",
+   "potassium humate test method",
+   "potassium humate K2O",
+   "potassium humate solubility",
+   "potassium humate sodium content"
+  ],
+  "questions": [
+   "What should a potassium humate COA include?",
+   "Which test method should be used for humic acid in potassium humate?",
+   "How do I convert K to K2O on a spec sheet?",
+   "Why should a buyer check sodium in potassium humate?",
+   "What pH should potassium humate have?",
+   "Does FCO Schedule VI set limits for potassium humate?"
+  ],
+  "intent": "Informational",
+  "audience": "Marketers, dealers, brand owners, blenders, co-operatives, importers and agronomists buying potassium humate"
+ },
+ {
+  "path": "/resources/hs-codes-and-export-documents-for-biostimulants",
+  "primary": "HS code for humic acid",
+  "secondary": [
+   "HS code for potassium humate",
+   "HS code for seaweed extract",
+   "biostimulant export documents India",
+   "certificate of origin biostimulants",
+   "ITC HS code chapter 31 fertilisers"
+  ],
+  "questions": [
+   "What is the HS code for humic acid?",
+   "What is the HS code for potassium humate?",
+   "What is the HS code for seaweed extract?",
+   "Will the Indian code match my country's code?",
+   "Which certificate of origin do I need for a lower duty rate?",
+   "Do biostimulant exports need a phytosanitary certificate?"
+  ],
+  "intent": "Informational",
+  "audience": "Importers, distributors, brand owners and customs brokers buying humic, seaweed and amino acid biostimulants from India"
+ },
+ {
   "path": "/resources/verify-whats-inside-a-biostimulant",
   "primary": "how to verify biostimulant quality",
   "secondary": [
@@ -2554,6 +2656,16 @@
    "Are your biostimulants approved?",
    "Can you provide test reports?",
    "What changed for biostimulants in 2025?",
+   "How is your humic acid made?",
+   "Which raw material do you use for humic acid?",
+   "Why should I ask for the sodium figure on a humate?",
+   "What should a potassium humate spec sheet show?",
+   "Can I buy potassium humate in bulk?",
+   "Which organic fertilizer types does the FCO list?",
+   "Which organic fertilizers do you make?",
+   "What HS code do you use for humic acid or seaweed extract?",
+   "Which documents come with an export order?",
+   "Can you issue a preferential certificate of origin?",
    "Can you make products under my brand?",
    "How do distributor margins work?",
    "Which countries do you export to?"
