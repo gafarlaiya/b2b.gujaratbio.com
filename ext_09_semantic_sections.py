@@ -64,7 +64,7 @@ SEM_FAQ["/organic-fertilizer-manufacturer-india"] = [
 
 # ---------------------------------------------------------------- biostimulant suppliers
 SEM_SEC["/biostimulants-manufacturer-india"] = (
- '<section class="section"><div class="wrap"><div class="sec-head"><h2>Agricultural biostimulant suppliers in India: manufacturer, trader or importer?</h2>'
+ '<section class="section"><div class="wrap"><div class="sec-head"><h2 id="suppliers">Agricultural biostimulant suppliers in India: manufacturer, trader or importer?</h2>'
  '<p>Three kinds of company sell biostimulants in India. All are called suppliers, but they can promise different things.</p></div>'
  + table(["Supplier type", "What they can tell you", "What to check"], [
      ["Manufacturer", "How each batch was made, from raw material to pack", "Plant address, NOC for the exact grades, batch test report"],

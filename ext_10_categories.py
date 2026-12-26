@@ -123,7 +123,7 @@ WHY = ["Our own plant at GIDC Shihor, Bhavnagar, Gujarat, manufacturing since 20
 # =============================================================== HUMIC
 cat_page(dict(
  path="/humic-acid-manufacturer-india", crumb="Humic acid",
- title="Humic Acid Manufacturer India: Granules, Powder, Liquid | GBO",
+ title="Humic Acid Manufacturer in India: 8 FCO Grades, Bulk | GBO",
  desc="Humic acid, fulvic acid and potassium humate manufacturer in Gujarat. 8 grades in granules, powder and liquid. Bulk, private label and export. No MOQ.",
  h1="Humic acid manufacturer in India: granules, powder and liquid",
  lead="Eight humic and fulvic grades from our plant in Bhavnagar, Gujarat, from 1.5% soil granules to 76% soluble powder. Bulk, private label and export.",
@@ -242,9 +242,9 @@ cat_page(dict(
 # =============================================================== ORGANIC FERTILIZERS
 cat_page(dict(
  path="/organic-fertilizer-manufacturer-india", crumb="Organic fertilizers",
- title="Organic Fertilizer Manufacturer in Gujarat, India | GBO",
+ title="Organic Fertilizer Manufacturer in India | Bulk & OEM | GBO",
  desc="Organic fertilizer and bio-organic input manufacturer in Bhavnagar, Gujarat: humic, seaweed, amino, biofertilisers and organic granules. Bulk, private label, export.",
- h1="Organic fertilizer manufacturer in Gujarat, India",
+ h1="Organic fertilizer manufacturer in India, made in Gujarat",
  lead="Organic and bio-organic inputs for soil and crop health, made at our plant in Shihor, Bhavnagar, for growers, brands, distributors and importers.",
  answer="Organic fertilizers are made from natural, plant, animal or microbial sources and feed the soil as well as the crop. Gujarat Bio Organics manufactures organic and bio-organic inputs in Bhavnagar, Gujarat: humic and fulvic acids, seaweed extracts, protein hydrolysates, 11 biofertiliser types and organic granules, for bulk, private-label and export buyers.",
  forms=['<a href="/humic-acid-manufacturer-india">Humic and fulvic acid</a>: soil conditioners in granules, powder and liquid',

@@ -575,6 +575,11 @@ PAGES.append(("/export", "0.9"))
 bk_form = form("Get bulk pricing", "bulk pricing enquiry",
     [field("name", "Your name", req=True), field("company", "Company"), field("grades", "Grades needed", "textarea"),
      field("qty", "Quantity per order"), field("dest", "Destination"), field("phone", "Phone or WhatsApp", "tel", req=True), field("email", "Email (for our reply)", "email")])
+bk_faq = [("Are you a bulk biostimulant supplier or a manufacturer?", "A manufacturer. We make and pack every grade at our own plant at GIDC Shihor, Bhavnagar, Gujarat, so bulk buyers deal with the maker, not a trader."),
+          ("What is the minimum order for bulk supply?", "There is no minimum order. Trial quantities are quoted too, and dispatch is about one week from a confirmed order."),
+          ("Which products can I buy in bulk?", "Humic and fulvic acid, potassium humate, seaweed extracts, protein hydrolysates and amino acids, biofertilisers and biostimulant granules, as liquids, powders or granules."),
+          ("Which documents come with a bulk order?", "A specification sheet for each grade, a copy of our Gujarat NOC, and a third-party test report on request. Plant visits can be arranged in advance."),
+          ("Do you supply bulk biostimulants across India and for export?", "Yes. We dispatch across India, and export from Pipavav, Kandla, Dahej, Mundra, JNPT and other Indian ports on FOB or CIF terms.")]
 bk = f'''{page_hero("Bulk biostimulant supply for distributors and formulators", "Buy direct from the manufacturer. Bulk and wholesale volumes from our own plant, with no minimum order.", "/bulk-supply", "Bulk supply")}
 <section class="section"><div class="wrap"><div class="cols"><div>
 <div class="answer">Gujarat Bio Organics supplies bulk and wholesale humic acid, seaweed extract, amino acid and biofertilisers from Bhavnagar, India: 100 KL liquid and 2,500 tonnes solid per month, no minimum order.</div>
@@ -582,12 +587,14 @@ bk = f'''{page_hero("Bulk biostimulant supply for distributors and formulators",
 <dl class="facts"><div><dt>Minimum order</dt><dd>None</dd></div><div><dt>Liquids</dt><dd>1000 L IBC, 220 L drums, and smaller packs down to 250 mL</dd></div><div><dt>Solids</dt><dd>600 or 1000 kg jumbo bags, 25 or 50 kg bags, 1 to 20 kg bags or buckets</dd></div><div><dt>Dispatch</dt><dd>About one week</dd></div><div><dt>Samples</dt><dd>Free</dd></div><div><dt>Testing</dt><dd>Third-party testing available</dd></div><div><dt>Export</dt><dd>FOB or CIF</dd></div></dl>
 <h2 style="margin-top:2.4rem">Pick your grades</h2><p>Use the grade list to tick what you need, then send it to us for pricing.</p>
 <div class="btn-row"><a class="btn btn-dark" href="/biostimulants-manufacturer-india">Open the grade list</a><a class="btn btn-ghost" style="color:var(--ink)" href="/biofertilisers-manufacturer-india">Biofertilisers</a></div>
+<p style="margin-top:1.4rem">Comparing agricultural biostimulant suppliers in India? See <a href="/biostimulants-manufacturer-india#suppliers">manufacturer, trader or importer: what each can promise</a>.</p>
 </div><div>{bk_form}</div></div></div></section>
 <section class="section tint"><div class="wrap"><div class="sec-head"><h2>Solid products</h2><p>Granular and powder products for bulk buyers. Illustrative sample images.</p></div>
-<div class="gal">{img("humic-acid-51-granular","Humic acid 51% granules",caption="Humic acid 51% granular")}{img("humic-acid-1-5-granules","Humic acid 1.5% granules",caption="Humic acid 1.5% granules")}{img("humic-seaweed-granules","Humic acid and seaweed extract granules",caption="Humic acid + seaweed granules")}{img("granules-pile","Pile of black humic granules",caption="Granules, loose")}</div></div></section>{cta("Get bulk pricing", "Send grades, quantity and destination.", "Hello Gujarat Bio Organics, I need bulk pricing.")}'''
+<div class="gal">{img("humic-acid-51-granular","Humic acid 51% granules",caption="Humic acid 51% granular")}{img("humic-acid-1-5-granules","Humic acid 1.5% granules",caption="Humic acid 1.5% granules")}{img("humic-seaweed-granules","Humic acid and seaweed extract granules",caption="Humic acid + seaweed granules")}{img("granules-pile","Pile of black humic granules",caption="Granules, loose")}</div></div></section>
+<section class="section"><div class="wrap"><div class="sec-head"><h2>Questions from bulk buyers</h2></div>{faq_html(bk_faq)}</div></section>{cta("Get bulk pricing", "Send grades, quantity and destination.", "Hello Gujarat Bio Organics, I need bulk pricing.")}'''
 render("/bulk-supply", "Bulk Biostimulant & Humic Acid Supplier India | Wholesale | GBO",
        "Bulk and wholesale humic acid, seaweed extract, amino acid and biofertilisers from our Gujarat plant. No MOQ. 100 KL liquid and 2,500 t solid monthly capacity.",
-       bk, None, "Bulk supply")
+       bk, [faq_ld(bk_faq)], "Bulk supply")
 PAGES.append(("/bulk-supply", "0.9"))
 
 # ------------------------------------------------------------------ DISTRIBUTOR
