@@ -276,6 +276,30 @@
   "audience": "B2B buyers, distributors, importers"
  },
  {
+  "path": "/potassium-humate-manufacturer-india",
+  "primary": "potassium humate manufacturer in india",
+  "secondary": [
+   "potassium humate bulk manufacturer",
+   "potassium humate 98 flakes",
+   "potassium humate shiny flakes",
+   "potassium humate supplier india",
+   "bulk potassium humate",
+   "potassium humate price",
+   "potassium humate exporter india"
+  ],
+  "questions": [
+   "Are you a potassium humate manufacturer or a trader?",
+   "Do you supply potassium humate 98% shiny flakes in bulk?",
+   "What packing do you offer for bulk potassium humate?",
+   "Is there a minimum order for potassium humate?",
+   "What is the price of potassium humate per kg in India?",
+   "Which potassium humate can be sold in India?",
+   "Do you export potassium humate?"
+  ],
+  "intent": "Commercial",
+  "audience": "B2B buyers, distributors, importers"
+ },
+ {
   "path": "/granular-biostimulants-manufacturer-india",
   "primary": "biostimulant granules manufacturer india",
   "secondary": [

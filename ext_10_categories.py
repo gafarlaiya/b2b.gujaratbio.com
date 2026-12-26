@@ -20,7 +20,7 @@ EXTRA_INTRO = {
    'We are a manufacturer, not a trader: our plant is at GIDC Shihor, Bhavnagar, and our biostimulant and biofertiliser grades are covered by a '
    'No Objection Certificate from the Directorate of Agriculture, Government of Gujarat. We quote against your specification, not a fixed catalogue.</p>'),
  "/humic-acid-manufacturer-india": ('<p>Need a broadcast product? See our <a href="/humic-acid-granules-manufacturer-india">humic acid granules</a>.</p><p>Looking for potassium humate in India? We make potassium humate 49% powder, a soluble grade for drip, drench and liquid products, '
-   'at our own plant in Bhavnagar and supply it in bulk, under private label and for export. See <a href="/bulk-pricing-and-quotes">how bulk pricing works</a>, or compare any humic quote by the cost per kg of real humic with our <a href="/resources/humic-acid-price-calculator">humic acid price calculator</a>.</p>'),
+   'at our own plant in Bhavnagar and supply it in bulk, under private label and for export, alongside 98% shiny flakes (see <a href="/potassium-humate-manufacturer-india">potassium humate bulk supply</a>). See <a href="/bulk-pricing-and-quotes">how bulk pricing works</a>, or compare any humic quote by the cost per kg of real humic with our <a href="/resources/humic-acid-price-calculator">humic acid price calculator</a>.</p>'),
  "/seaweed-extract-manufacturer-india": ('<p>Want seaweed in granular form? See our <a href="/seaweed-extract-granules-manufacturer-india">seaweed extract granules</a>.</p><p>These are seaweed liquid fertilizer grades made at our own plant in Bhavnagar, Gujarat, for buyers in India and abroad. '
    'Pricing depends on the grade, pack and quantity: see <a href="/bulk-pricing-and-quotes">how bulk pricing works</a>.</p>'),
  "/amino-acid-protein-hydrolysate-manufacturer-india": ('<p>Want a solid product? See our <a href="/amino-acid-granules-manufacturer-india">amino acid granules</a>.</p><p>Searching for amino acid fertilizer price in India? Price depends on the grade, source, form and quantity. '
@@ -152,7 +152,7 @@ cat_page(dict(
       ("What does 'humic acid 98' mean?", "It usually refers to high-solubility potassium humate flakes or powder sold on a total-content basis. Our listed grade for sale in India is potassium humate 49% powder. For export, send us the specification you need and we will quote."),
       ("What is the price of humic acid per kg in India?", PRICE_A),
       ("Do you make humic acid under private label?", "Yes. We pack any of our 8 humic grades under your brand, in liquid packs from 250 mL to 1000 L IBC and solid packs from 1 kg to 1000 kg jumbo bags.")],
- related=[("/resources/how-humic-acid-is-made", "How humic acid is made", "Guide"), ("/resources/potassium-humate-specifications-and-tests", "Potassium humate specifications", "Guide"), ("/resources/buying-potassium-humate-in-bulk", "Buying potassium humate in bulk", "Guide"), ("/products/potassium-humate-49-powder", "Potassium humate 49% powder", "Soluble humate grade"),
+ related=[("/potassium-humate-manufacturer-india", "Potassium humate bulk manufacturer", "98% flakes, 49% powder"), ("/resources/how-humic-acid-is-made", "How humic acid is made", "Guide"), ("/resources/potassium-humate-specifications-and-tests", "Potassium humate specifications", "Guide"), ("/resources/buying-potassium-humate-in-bulk", "Buying potassium humate in bulk", "Guide"), ("/products/potassium-humate-49-powder", "Potassium humate 49% powder", "Soluble humate grade"),
           ("/products/humic-acid-51-granular", "Humic acid 51% granular", "High-content granule"),
           ("/resources/humic-acid-uses-in-agriculture", "Humic acid uses in agriculture", "Guide"),
           ("/resources/can-humic-acid-be-mixed-with-fertilizers-and-pesticides", "Mixing humic acid with other inputs", "Compatibility guide"),
@@ -523,3 +523,45 @@ cat_page(dict(
           ("/fco-schedule-vi-biostimulants", "FCO Schedule VI explained", "Regulation"), ("/become-a-distributor", "Become a distributor", "")],
  kw=("zyme granules manufacturer", ["zyme granules", "zyme granules uses", "zyme granules composition", "zyme granules price per kg", "zyme granules bucket", "bio zyme granules", "seaweed granules fertilizer", "seaweed granules price", "humic granules manufacturer"]),
  og="/assets/img/humic-seaweed-granules.webp"))
+
+
+# =============================================================== POTASSIUM HUMATE (bulk manufacturer page, Dec 2026)
+_KH_T = table(["Grade", "Form", "What it is"], [
+    ["Potassium humate 98% shiny flakes", "Flakes", "High-solubility flakes for drip, foliar and liquid formulation, supplied in bulk. Specification sheet with every quote."],
+    ['<a href="/products/potassium-humate-49-powder">Potassium humate 49% powder</a>', "Powder", "Soluble powder for drip, drench and liquid products. A Schedule VI grade under our Gujarat NOC."]])
+cat_page(dict(
+ path="/potassium-humate-manufacturer-india", crumb="Potassium humate",
+ title="Potassium Humate Manufacturer in India: Bulk 98% Flakes | GBO",
+ desc="Potassium humate bulk manufacturer in Gujarat: 98% shiny flakes and 49% soluble powder in 25 kg bags and jumbo bags. Spec sheet, free sample, export, no MOQ.",
+ h1="Potassium humate bulk manufacturer in India: 98% flakes and 49% powder",
+ lead="Soluble potassium humate from our plant in Bhavnagar, Gujarat, for formulators, fertiliser blenders, brands, distributors and importers.",
+ answer="Potassium humate is humic acid neutralised with potassium, which makes it dissolve in water. Gujarat Bio Organics supplies potassium humate in bulk from its plant in Shihor, Bhavnagar: 98% shiny flakes and 49% soluble powder, under private label and for export, with no minimum order.",
+ intro=('<h2>Potassium humate grades we supply in bulk</h2>' + _KH_T +
+        '<p class="mute" style="margin-top:1rem">A biostimulant sold in India must match a notified Schedule VI grade. Tell us whether the potassium humate is for sale in India, for your own formulation or for export, and we quote the grade that fits.</p>'),
+ what=('<p>Humic acid on its own does not dissolve well in water. Neutralised with potassium it becomes potassium humate, which dissolves, so it can go through drip lines, into a spray tank or into a liquid product.</p>'
+       '<h3>Potassium, not sodium</h3><p>Cheap humate is often made with caustic soda, which gives sodium humate. Sodium added again and again harms soil structure. Ask any supplier for the potassium and sodium content on the specification. Read <a href="/resources/sodium-humate-fco-risk-for-biostimulant-brands">the sodium humate risk</a>.</p>'
+       '<h3>What the 98% on a bag means</h3><p>On potassium humate flakes, 98% usually describes solubility or the total content of the product, not humic acid measured by a named method. Compare suppliers on humic acid %, K2O, moisture, pH and solubility, each with its test method. See <a href="/resources/98-percent-humic-acid-label-meaning">what a 98% claim can mean</a> and <a href="/resources/potassium-humate-specifications-and-tests">potassium humate specifications and tests</a>.</p>'
+       '<h3>Flakes or powder?</h3><p>Both dissolve in water. Ask for the form that suits your plant and your buyers, and dissolve a sample at your working rate in your own water before a bulk order. Planning a large order? Read <a href="/resources/buying-potassium-humate-in-bulk">buying potassium humate in bulk</a>.</p>'),
+ what_title="Potassium humate: what buyers should know",
+ uses_head=["Use", "Form to ask for", "Check before you order"],
+ uses=[["Drip and fertigation", "98% flakes or 49% powder", "Dissolve it at your working rate in your own irrigation water"],
+       ["Liquid formulation and private label", "98% flakes or 49% powder", "pH and stability of your finished liquid over time"],
+       ["Fertiliser and NPK blending", "49% powder, or <a href=\"/humic-acid-granules-manufacturer-india\">humic granules</a> for broadcast", "Mixing with your other inputs"],
+       ["Export", "Either form", "The specification and documents your market asks for"]],
+ uses_title="Where potassium humate is used",
+ liquid=False,
+ wa="Hello Gujarat Bio Organics, please quote potassium humate. Grade: 98% flakes / 49% powder. Quantity: ___ Destination: ___",
+ faq=[("Are you a potassium humate manufacturer or a trader?", "We are a manufacturer. Our plant at GIDC Shihor, Bhavnagar, Gujarat makes our humic products, and bulk potassium humate, 98% shiny flakes and 49% powder, is supplied from there."),
+      ("Do you supply potassium humate 98% shiny flakes in bulk?", "Yes. We supply potassium humate 98% shiny flakes in bulk, alongside our 49% soluble powder. Send the quantity, pack and destination for a quote with the specification sheet."),
+      ("What packing do you offer for bulk potassium humate?", "25 kg and 50 kg bags and 600 kg or 1000 kg jumbo bags, with smaller packs from 1 kg. We can pack under your label."),
+      ("Is there a minimum order for potassium humate?", "No minimum order. Samples are free (the buyer pays freight, duty and other charges) and dispatch is about one week from a confirmed order."),
+      ("What is the price of potassium humate per kg in India?", PRICE_A),
+      ("Which potassium humate can be sold in India?", "A biostimulant sold in India must match a notified Schedule VI grade. Our potassium humate 49% powder is a Schedule VI grade under our Gujarat NOC. Tell us where you will sell and we will quote the grade that fits."),
+      ("Do you export potassium humate?", "Yes. We ship from Pipavav, Kandla, Dahej, Mundra, JNPT and other Indian ports on FOB or CIF terms.")],
+ related=[("/products/potassium-humate-49-powder", "Potassium humate 49% powder", "Grade page"),
+          ("/resources/buying-potassium-humate-in-bulk", "Buying potassium humate in bulk", "Guide"),
+          ("/resources/potassium-humate-specifications-and-tests", "Potassium humate specifications", "Guide"),
+          ("/resources/potassium-humate-vs-humic-acid", "Potassium humate vs humic acid", "Guide"),
+          ("/humic-acid-manufacturer-india", "Humic acid manufacturer in India", "8 grades"),
+          ("/bulk-supply", "Bulk supply", "Terms")],
+ kw=("potassium humate manufacturer in india", ["potassium humate bulk manufacturer", "potassium humate 98 flakes", "potassium humate shiny flakes", "potassium humate supplier india", "bulk potassium humate", "potassium humate price", "potassium humate exporter india"])))
