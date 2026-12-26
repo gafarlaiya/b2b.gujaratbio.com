@@ -98,12 +98,13 @@ def cat_page(d):
         body += sec(f'<div class="prose">{d["what"]}</div>', d.get("what_title", "How it works"), cls="tint")
     if p in BUYER_Q:
         body += sec(BUYER_Q[p], BUYER_QT.get(p, "Humic acid not performing in the field? Five questions to ask before you buy"))
+    body += SEM_SEC.get(p, "")
     if d.get("uses"):
         body += sec(table(d["uses_head"], d["uses"]) + CLAIM_NOTE, d.get("uses_title", "Where it is used"))
     if d.get("methods"):
         body += sec(f'<div class="split"><div><h3>Application methods</h3>{ul(d["methods"])}</div><div><h3>Dose and timing</h3><p>{d.get("dose", "Dose depends on the grade, crop, growth stage and method. The dose is printed on every label, and we send a crop-wise dose chart with every quote.")}</p></div></div>', "How to use it", cls="tint")
     body += sec(f'<div class="split"><div><h3>Why buy from Gujarat Bio Organics</h3>{ul(d.get("why", WHY))}</div><div><h3>Buying terms</h3>{buy_block(d.get("liquid", True), d.get("solid", True))}</div></div>', "Manufacturer-direct supply")
-    faqs = d["faq"] + EXTRA_FAQ.get(p, [])
+    faqs = d["faq"] + EXTRA_FAQ.get(p, []) + SEM_FAQ.get(p, [])
     body += sec(faq_html(faqs) + links(d["related"]), "Questions buyers ask", cls="tint")
     body += cta(d.get("cta_t", "Tell us the grade, quantity and destination."), "We reply with a quote and a free sample.", d["wa"])
     sch = [faq_ld(faqs)]

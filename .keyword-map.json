@@ -28,7 +28,10 @@
    "What is the price of humic acid per kg in India?",
    "Do you make humic acid under private label?",
    "Where can I buy potassium humate in India?",
-   "What is the price of potassium humate per kg in India?"
+   "What is the price of potassium humate per kg in India?",
+   "Which is the best humic acid manufacturer in India?",
+   "Which humic acid is best, 98% or 12%?",
+   "Is sodium humate allowed under FCO?"
   ],
   "intent": "Commercial",
   "audience": "B2B buyers, distributors, importers"
@@ -117,7 +120,10 @@
    "Which organic fertilizer is used for coconut, paddy and vegetables?",
    "Are you an organic fertilizer manufacturer in Gujarat?",
    "Can you make organic fertilizer under my brand?",
-   "How do I choose an organic fertilizer company in India?"
+   "How do I choose an organic fertilizer company in India?",
+   "Who are the organic fertilizer manufacturers in India?",
+   "What is PROM fertilizer?",
+   "Are biostimulants organic fertilizers?"
   ],
   "intent": "Commercial",
   "audience": "Distributors, brands, institutional buyers, growers"

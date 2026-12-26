@@ -286,7 +286,7 @@ JS_VER = _hl.md5(open(os.path.join(ROOT, "assets", "main.js"), "rb").read() + op
 FONT_URL = "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap"
 import re as _re0
 INLINE_CSS = _re0.sub(r"\s*([{};:,>])\s*", r"\1", _re0.sub(r"/\*.*?\*/", "", open(os.path.join(ROOT, "assets", "styles.css"), encoding="utf-8").read(), flags=_re0.S)).replace(";}", "}").strip()
-for _f in ("ext_00_helpers.py", "ext_05_grade_data.py"):
+for _f in ("ext_00_helpers.py", "ext_05_grade_data.py", "ext_09_semantic_sections.py"):
     exec(open(os.path.join(ROOT, _f), encoding="utf-8").read())
 
 CAT_HUB = [("/organic-fertilizer-manufacturer-india", "Organic fertilizers", "Organic and bio-organic inputs for soil and crop health."),
@@ -452,6 +452,7 @@ bs_faq = [("What is a biostimulant under Indian law?", "In India, biostimulants 
           ("Are you a biostimulant manufacturer or a trader?", "A manufacturer. We formulate, make and pack every grade at our own plant at GIDC Shihor, Bhavnagar, Gujarat, with in-house R&amp;D and batch checks."),
           ("What documents do you share with a biostimulant order?", "A specification sheet for each grade, a copy of our Gujarat NOC and a third-party test report on request. Plant visits and third-party sampling can be arranged in advance."),
           ("Do you export biostimulants from India?", "Yes. We ship from Pipavav, Kandla, Dahej, Mundra, JNPT and other Indian ports, on FOB or CIF terms. Samples are free; freight, duty and other charges are paid by the buyer.")]
+bs_faq = bs_faq + SEM_FAQ.get("/biostimulants-manufacturer-india", [])
 bs = f'''{page_hero("Biostimulant manufacturer in India: 36 approved grades", "Humic and fulvic acid, seaweed extract, protein hydrolysate, amino acid, botanical and blended grades. Tick the grades you need and send one quote request.", "/biostimulants-manufacturer-india", "Biostimulants")}
 <section class="section"><div class="wrap">
 <div class="answer">Gujarat Bio Organics is a biostimulant manufacturer in India, working with farmers since 2006. We hold a Gujarat Directorate of Agriculture No Objection Certificate for 36 biostimulant grades under Schedule VI of the Fertiliser Control Order. All are made at our own plant in Shihor, Bhavnagar and are available in bulk, private label or retail packs.</div>
@@ -471,6 +472,7 @@ bs = f'''{page_hero("Biostimulant manufacturer in India: 36 approved grades", "H
 <p><strong>Liquids:</strong> {PACKS_L}.<br><strong>Solids:</strong> {PACKS_S}.</p>
 <p>We supply in bulk, under your <a href="/private-label-oem">private label</a> or as retail packs, and we <a href="/export">export</a> from Pipavav, Kandla, Dahej, Mundra, JNPT and other Indian ports on FOB or CIF terms. Registered company since 2009 (CIN {CIN}).</p></div>
 </div></section>
+{SEM_SEC.get("/biostimulants-manufacturer-india", "")}
 <section class="section"><div class="wrap"><div class="sec-head"><h2>Sample presentation</h2><p>Samples are free. These images show how our grades look in the beaker. They are illustrative renderings, not lab photographs.</p></div>{gal}</div></section>
 <section class="section tint"><div class="wrap"><div class="sec-head"><h2>Questions about biostimulants</h2></div>{faq_html(bs_faq)}</div></section>
 <div class="bar" id="bar" role="region" aria-label="Selected grades"><div class="wrap"><span id="bar-count">0 grades selected</span><span><button class="linkbtn" id="bar-clear">Clear</button> <button class="btn btn-wa" id="bar-send">Request a quote for these grades</button></span></div></div>
