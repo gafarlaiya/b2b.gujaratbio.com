@@ -34,7 +34,7 @@ GLOSS = [
  ("Mycorrhiza", "A fungus that colonises roots and extends a network into the soil, helping uptake of phosphorus and water.", "/products/mycorrhizal-biofertiliser"),
  ("NOC", "No Objection Certificate. Ours, from the Directorate of Agriculture, Government of Gujarat, covers 36 biostimulant grades and 11 biofertiliser types.", "/quality-compliance"),
  ("OEM", "Original equipment manufacturer: we manufacture products that you sell under your own brand.", "/private-label-oem"),
- ("Potassium humate", "The water-soluble potassium salt of humic acid.", "/products/potassium-humate-49-powder"),
+ ("Potassium humate", "The water-soluble potassium salt of humic acid.", "/potassium-humate-manufacturer-india"),
  ("Private label", "Products made by a manufacturer and sold under the buyer's brand.", "/private-label-oem"),
  ("Protein hydrolysate", "A mixture of free amino acids and peptides made by breaking down plant or animal protein.", "/amino-acid-protein-hydrolysate-manufacturer-india"),
  ("PSB", "Phosphate solubilising bacteria: biofertilisers that release bound soil phosphorus.", "/products/phosphate-solubilising-bacteria"),
@@ -139,7 +139,7 @@ FAQ_GROUPS = [
    ("Which raw material do you use for humic acid?", "We do not hold that any one source, such as leonardite, lignite or humalite, is best on paper. Tests and field trials decide, and we choose our sources that way."),
    ("Why should I ask for the sodium figure on a humate?", "Sodium humate sold as humic acid adds sodium to soil, which can harm soil structure. Ask every supplier, us included, for the sodium result."),
    ("What should a potassium humate spec sheet show?", "Humic acid content with its method and basis, potassium as K2O, sodium, solubility or insolubles, pH with its dilution, moisture, ash, heavy metals and form."),
-   ("Can I buy potassium humate in bulk?", "Yes. Our listed grade is potassium humate 49% powder, with no minimum order.")]),
+   ("Can I buy potassium humate in bulk?", "Yes. We supply potassium humate as 98% shiny flakes and 49% powder, with no minimum order.")]),
  ("Organic fertilizers", [
    ("Which organic fertilizer types does the FCO list?", "Schedule IV of the Fertiliser Control Order lists types such as city compost, vermicompost, FOM, LFOM, PROM, organic manure and bio-enriched organic manure, each with its own specification."),
    ("Which organic fertilizers do you make?", "Organic manure and bio-enriched organic granules made to your specification.")]),
