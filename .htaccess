@@ -1,7 +1,6 @@
 RewriteEngine On
-RewriteCond %{HTTPS} off [OR]
-RewriteCond %{HTTP_HOST} ^gujaratbio\.com$ [NC]
-RewriteRule ^(.*)$ https://www.gujaratbio.com/$1 [L,R=301]
+RewriteCond %{HTTPS} off
+RewriteRule ^(.*)$ https://b2b.gujaratbio.com/$1 [L,R=301]
 RewriteRule ^bio-stimulants-manufacturer-in-india/?$ /biostimulants-manufacturer-india [R=301,L]
 RewriteRule ^bio-stimulants-wholesale/?$ /bulk-supply [R=301,L]
 RewriteRule ^dealer/?$ /become-a-distributor [R=301,L]
