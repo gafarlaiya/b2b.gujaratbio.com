@@ -128,7 +128,7 @@ art("potassium-humate-vs-humic-acid", "Potassium humate vs humic acid: what is t
   ("What is potassium humate 98?", "It usually means high-solubility potassium humate flakes or powder sold on a total-content basis. Compare specifications, not just the number."),
   ("What are the uses of potassium humate 49 powder?", "Drip, drench and foliar programmes, and as a soluble humic base for liquid formulations."),
   ("Is potassium humate a fertilizer?", "In India it is regulated as a biostimulant grade under Schedule VI, not as a potash fertilizer.")],
- [("/products/potassium-humate-49-powder", "Potassium humate 49% powder", ""), ("/humic-acid-manufacturer-india", "All humic grades", ""), ("/resources/humic-acid-vs-fulvic-acid", "Humic vs fulvic", "")],
+ [("/resources/humic-acid-price-calculator", "Humic acid price calculator", ""), ("/products/potassium-humate-49-powder", "Potassium humate 49% powder", ""), ("/humic-acid-manufacturer-india", "All humic grades", ""), ("/resources/humic-acid-vs-fulvic-acid", "Humic vs fulvic", "")],
  "potassium humate vs humic acid", ["potassium humate 98", "potassium humate 49 powder", "potassium humate uses", "potassium humate fertilizer", "potassium humate price", "potassium humate flakes"])
 
 # 6 ------------------------------------------------------------------
@@ -294,6 +294,7 @@ art("humic-vs-seaweed-granules", "Humic vs seaweed granules: which one to choose
  "humic vs seaweed granules", ["humic acid granules vs seaweed granules", "humic granules uses", "seaweed granules uses", "zyme granules composition"])
 
 exec(open(os.path.join(ROOT, "ext_50b_formulation_guides.py"), encoding="utf-8").read())
+exec(open(os.path.join(ROOT, "ext_50c_calculators.py"), encoding="utf-8").read())
 
 # ---------------------------------------------------------------- AUTO-PUBLISHED ARTICLES (content/auto/*.json, see AUTOPUBLISH.md)
 import glob as _g, json as _j, datetime as _dt
@@ -305,6 +306,9 @@ for _a in _AUTO:
         updated=_d.strftime("%-d %B %Y"), sources=_a.get("sources"), date=_a["date"], author="Gafar Laiya and the Gujarat Bio Organics R&amp;D team", image=_a.get("image"), image_alt=_a.get("image_alt", ""))
 # newest guides first on the hub
 ARTICLES[:] = [x for x in ARTICLES if x[0] in {"/resources/" + a["slug"] for a in _AUTO}] + [x for x in ARTICLES if x[0] not in {"/resources/" + a["slug"] for a in _AUTO}]
+
+# calculators first on the hub
+ARTICLES[:] = [x for x in ARTICLES if x[0].endswith("-calculator")] + [x for x in ARTICLES if not x[0].endswith("-calculator")]
 
 # ---------------------------------------------------------------- RESOURCES HUB
 rh = hero("Knowledge centre", "Plain answers to the questions growers, distributors, brands and importers ask us about biostimulants, organic fertilizers and biofertilisers.", [("Knowledge centre", None)])

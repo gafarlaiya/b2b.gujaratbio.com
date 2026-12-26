@@ -2242,6 +2242,28 @@
   "audience": "Brand owners, distributors"
  },
  {
+  "path": "/resources/humic-acid-price-calculator",
+  "primary": "humic acid price",
+  "secondary": [
+   "humic acid price per kg",
+   "potassium humate price",
+   "humic acid liquid price",
+   "fulvic acid price",
+   "humic acid price calculator",
+   "humic acid price comparison"
+  ],
+  "questions": [
+   "What is the price of humic acid per kg in India?",
+   "Is 98% humic acid powder cheaper than liquid humic acid?",
+   "How do I compare liquid and powder humic acid?",
+   "What is the price of potassium humate?",
+   "Why does sodium matter when I compare humic acid prices?",
+   "Does this calculator tell me how much humic acid to apply?"
+  ],
+  "intent": "Informational",
+  "audience": "Importers, brand owners, OEM buyers, dealers, exporters, large growers"
+ },
+ {
   "path": "/resources/verify-whats-inside-a-biostimulant",
   "primary": "how to verify biostimulant quality",
   "secondary": [
