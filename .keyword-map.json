@@ -1656,6 +1656,170 @@
   "audience": "Growers, distributors"
  },
  {
+  "path": "/crops/onion",
+  "primary": "fertilizer for onion",
+  "secondary": [
+   "best fertilizer for onion bulb size",
+   "onion fertilizer schedule",
+   "fertilizer for onion crop in india",
+   "onion storage rot",
+   "biofertilizer for onion",
+   "immunity onion special"
+  ],
+  "questions": [
+   "What is the best fertilizer for onion bulb size?",
+   "Why do onions rot in storage?",
+   "Which biofertilizers are used in onion?",
+   "Is sulphur needed for onion?",
+   "When should humic acid be applied to onion?"
+  ],
+  "intent": "Informational / commercial",
+  "audience": "Growers, distributors"
+ },
+ {
+  "path": "/crops/chilli",
+  "primary": "fertilizer for chilli plant",
+  "secondary": [
+   "best fertilizer for chilli flowering",
+   "chilli flower drop solution",
+   "fertilizer for mirchi",
+   "chilli fertilizer schedule",
+   "biofertilizer for chilli",
+   "immunity chilli special"
+  ],
+  "questions": [
+   "What is the best fertilizer for chilli flowering?",
+   "How can I reduce flower drop in chilli?",
+   "Can fertilizer cure chilli leaf curl?",
+   "Which biofertilizers are used in chilli?",
+   "How do I keep chilli bearing for more pickings?"
+  ],
+  "intent": "Informational / commercial",
+  "audience": "Growers, distributors"
+ },
+ {
+  "path": "/crops/pomegranate",
+  "primary": "fertilizer for pomegranate",
+  "secondary": [
+   "best fertilizer for pomegranate flowering",
+   "pomegranate fruit cracking solution",
+   "fertilizer for anar",
+   "pomegranate fertilizer schedule",
+   "immunity pomegranate special"
+  ],
+  "questions": [
+   "What is the best fertilizer for pomegranate flowering?",
+   "Why does pomegranate fruit crack?",
+   "Which fertilizer increases pomegranate fruit size and colour?",
+   "Can nutrition control bacterial blight (telya)?",
+   "Which biofertilizers are used in pomegranate?"
+  ],
+  "intent": "Informational / commercial",
+  "audience": "Growers, distributors"
+ },
+ {
+  "path": "/crops/groundnut",
+  "primary": "fertilizer for groundnut",
+  "secondary": [
+   "best fertilizer for groundnut",
+   "groundnut empty pods solution",
+   "fertilizer for mungfali",
+   "gypsum for groundnut",
+   "rhizobium for groundnut",
+   "immunity mungfali special"
+  ],
+  "questions": [
+   "What is the best fertilizer for groundnut?",
+   "Why are my groundnut pods empty?",
+   "When should gypsum be applied to groundnut?",
+   "Which biofertilizer is used for groundnut?",
+   "Why do groundnut leaves turn yellow?"
+  ],
+  "intent": "Informational / commercial",
+  "audience": "Growers, distributors"
+ },
+ {
+  "path": "/crops/cumin",
+  "primary": "fertilizer for cumin",
+  "secondary": [
+   "best fertilizer for jeera",
+   "cumin wilt solution",
+   "cumin fertilizer schedule",
+   "fertilizer for jeera crop",
+   "immunity cumin special"
+  ],
+  "questions": [
+   "What is the best fertilizer for cumin?",
+   "Why do cumin plants wilt?",
+   "How can cumin blight be avoided?",
+   "Which biofertilizers are used in cumin?",
+   "How can I improve cumin seed set?"
+  ],
+  "intent": "Informational / commercial",
+  "audience": "Growers, distributors"
+ },
+ {
+  "path": "/crops/tea",
+  "primary": "fertilizer for tea plants",
+  "secondary": [
+   "best fertilizer for tea garden",
+   "tea flush improvement",
+   "organic fertilizer for tea",
+   "biostimulant for tea",
+   "immunity tea special"
+  ],
+  "questions": [
+   "What is the best fertilizer for tea plants?",
+   "How can the tea flush be improved?",
+   "Which biofertilizers are used in tea?",
+   "Is humic acid good for tea gardens?",
+   "Can you supply tea estates in bulk?"
+  ],
+  "intent": "Informational / commercial",
+  "audience": "Growers, distributors"
+ },
+ {
+  "path": "/crops/paddy",
+  "primary": "fertilizer for paddy",
+  "secondary": [
+   "best fertilizer for paddy tillering",
+   "paddy grain filling fertilizer",
+   "fertilizer for rice crop",
+   "zinc for paddy",
+   "biofertilizer for paddy",
+   "immunity paddy special"
+  ],
+  "questions": [
+   "What is the best fertilizer for paddy tillering?",
+   "Why do paddy leaves turn yellow?",
+   "How can paddy grain filling be improved?",
+   "Which biofertilizers are used in paddy?",
+   "Is zinc needed for paddy?"
+  ],
+  "intent": "Informational / commercial",
+  "audience": "Growers, distributors"
+ },
+ {
+  "path": "/crops/vegetables",
+  "primary": "fertilizer for vegetables",
+  "secondary": [
+   "best fertilizer for vegetable plants",
+   "vegetable flower drop solution",
+   "organic fertilizer for vegetables",
+   "vegetable fertilizer schedule",
+   "immunity vegetable special"
+  ],
+  "questions": [
+   "What is the best fertilizer for vegetable plants?",
+   "How can I reduce flower drop in vegetables?",
+   "What causes blossom end rot in tomato?",
+   "Which biofertilizers are used in vegetables?",
+   "Can vegetable programmes go through drip?"
+  ],
+  "intent": "Informational / commercial",
+  "audience": "Growers, distributors"
+ },
+ {
   "path": "/crops",
   "primary": "crop wise fertilizer schedule",
   "secondary": [

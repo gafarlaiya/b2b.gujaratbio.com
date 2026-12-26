@@ -147,6 +147,151 @@ CROPS = [
        ("How do I use humic acid for coconut trees?", "Humic acid is usually applied in the basin around the palm with organic manure, or through drip. Follow the dose on the label."),
        ("Why are coconut buttons falling?", "Button shedding has many causes: water stress, poor pollination, nutrient gaps such as boron and potash, and pests. Fix water and nutrition first and get a field diagnosis if it continues.")],
   kw=("organic fertilizer for coconut tree", ["how to use humic acid for coconut tree", "fertilizer for coconut tree", "coconut button shedding solution", "best fertilizer for coconut"])),
+ dict(slug="onion", name="Onion", special="Immunity Onion Special",
+  regions="Maharashtra, Karnataka, Madhya Pradesh, Gujarat and Rajasthan",
+  story=("Immunity Onion Special is our organic formula made for onion, for the problems growers raise most: small, uneven bulbs and poor "
+         "storage. It is used alongside the grower's normal fertilizer schedule, from transplanting to bulb development."),
+  answer=("Onion has shallow roots, so it needs a well-prepared bed, steady moisture and nutrition in splits. A good programme pairs balanced "
+          "NPK, with sulphur for pungency and potash for bulb size and storage, with humic acid and biofertilisers at transplanting, seaweed extract "
+          "around bulb initiation, and an end to nitrogen well before harvest so the necks close and bulbs keep."),
+  stages=[["Transplanting", "Seedling establishment and new roots", f'Seedling root dip with <a href="/products/azotobacter-biofertiliser">Azotobacter</a> and <a href="/products/phosphate-solubilising-bacteria">PSB</a>; <a href="{CH}">humic granules</a> in the bed'],
+          ["Vegetative", "Leaf growth that feeds the bulb", f'<a href="{CA}">Amino acids</a> after stress; <a href="{CH}">humic liquid</a> by drip'],
+          ["Bulb initiation", "Even bulbing", f'<a href="{CS}">Seaweed extract</a>; sulphur and potash on soil-test basis'],
+          ["Bulb development", "Bulb size, firmness and storage", f'Potash; <a href="/products/potash-mobilising-bacteria">KMB</a>; no late nitrogen']],
+  problems=["Small or uneven bulbs", "Poor storage and rotting in store", "Thick necks and doubles", "Weak seedlings after transplanting", "Rising fertilizer bills"],
+  faq=[("What is the best fertilizer for onion bulb size?", "Bulb size depends on good establishment, a healthy leaf canopy and enough potash and sulphur during bulbing. Seaweed extract is commonly sprayed around bulb initiation as part of a programme."),
+       ("Why do onions rot in storage?", "Late nitrogen, irrigation too close to harvest, poor curing and thick necks are the usual causes. Stop nitrogen early, stop irrigation before harvest and cure the bulbs well."),
+       ("Which biofertilizers are used in onion?", "Azotobacter or Azospirillum for nitrogen and PSB for phosphorus, usually as a seedling root dip at transplanting and in the bed with organic manure."),
+       ("Is sulphur needed for onion?", "Yes. Onion takes up a lot of sulphur, which supports bulb quality and pungency. Apply it on a soil-test basis."),
+       ("When should humic acid be applied to onion?", "Most growers apply humic granules in the bed at transplanting, and humic liquid through drip in the vegetative phase.")],
+  kw=("fertilizer for onion", ["best fertilizer for onion bulb size", "onion fertilizer schedule", "fertilizer for onion crop in india", "onion storage rot", "biofertilizer for onion", "immunity onion special"])),
+ dict(slug="chilli", name="Chilli", special="Immunity Chilli Special",
+  regions="Andhra Pradesh, Telangana, Karnataka, Madhya Pradesh and Gujarat",
+  story=("Immunity Chilli Special is our organic formula made for chilli (mirchi), for the problems growers raise most: flower drop, stress from "
+         "leaf curl and small fruit. It is used alongside the grower's normal fertilizer and crop-protection schedule; it is not a pesticide."),
+  answer=("Chilli flowers and fruits over many pickings, so it needs steady nutrition in splits, strong roots and support through heat and stress. "
+          "Growers combine balanced NPK with humic acid and biofertilisers at transplanting, calcium and boron for flowering and fruit, seaweed extract "
+          "and amino acids at flowering and after stress, and potash through the picking months. Leaf curl is a virus spread by insects and needs its "
+          "own control plan."),
+  stages=[["Nursery and transplanting", "Healthy seedlings and new roots", f'<a href="{CH}">Humic acid</a>; <a href="/products/azospirillum-biofertiliser">Azospirillum</a> and <a href="/products/phosphate-solubilising-bacteria">PSB</a> root dip'],
+          ["Vegetative", "Branching and canopy", f'<a href="{CA}">Amino acids</a>; <a href="{CM}">zinc</a> if deficient'],
+          ["Flowering", "Holding flowers in heat", f'<a href="{CS}">Seaweed extract</a>; <a href="{CM}">boron and calcium</a> where needed'],
+          ["Fruiting and picking", "Fruit size, colour and new flushes", f'Potash; <a href="{CS}">seaweed</a> and <a href="{CA}">amino acid</a> sprays between pickings']],
+  problems=["Flower and fruit drop", "Plants that stop bearing after a few pickings", "Leaf curl stress", "Small or poorly coloured fruit", "Heat stress"],
+  faq=[("What is the best fertilizer for chilli flowering?", "Chilli at flowering needs boron and calcium where the soil is short, steady potash, and no excess nitrogen. Seaweed extract is commonly sprayed to support flowering in heat."),
+       ("How can I reduce flower drop in chilli?", "Flower drop comes from heat, water stress, excess nitrogen, boron shortage and pests such as thrips. Steady irrigation, balanced nutrition and seaweed sprays help; persistent drop needs a field diagnosis."),
+       ("Can fertilizer cure chilli leaf curl?", "No. Leaf curl is a virus spread by whitefly and thrips, and needs insect control and healthy seedlings. Good nutrition helps plants cope with the stress."),
+       ("Which biofertilizers are used in chilli?", "Azospirillum or Azotobacter for nitrogen, PSB for phosphorus and KMB for potash, usually as a seedling root dip and with organic manure."),
+       ("How do I keep chilli bearing for more pickings?", "Keep potash, calcium and moisture steady, feed in small splits between pickings, and protect the crop from sucking pests.")],
+  kw=("fertilizer for chilli plant", ["best fertilizer for chilli flowering", "chilli flower drop solution", "fertilizer for mirchi", "chilli fertilizer schedule", "biofertilizer for chilli", "immunity chilli special"])),
+ dict(slug="pomegranate", name="Pomegranate", special="Immunity Pomegranate Special",
+  regions="Maharashtra, Karnataka, Gujarat, Andhra Pradesh and Rajasthan",
+  story=("Immunity Pomegranate Special is our organic formula made for pomegranate (anar), for the problems growers raise most: flower drop, fruit "
+         "cracking and weak plants. It is a season-long programme around the bahar the grower takes."),
+  answer=("Pomegranate is grown by bahar: the tree is rested, then irrigated and fed to flower. It needs healthy roots, even flowering, steady fruit "
+          "development and even watering to avoid cracking. Growers combine balanced nutrition with humic acid and mycorrhizae in the root zone, boron, "
+          "zinc and calcium where deficient, seaweed extract and amino acids at flowering and fruit set, and potash during fruit development."),
+  stages=[["Rest and bahar treatment", "Root activity and reserves", f'<a href="{CH}">Humic acid</a>, <a href="/products/mycorrhizal-biofertiliser">mycorrhizae</a>, organic manure'],
+          ["Flowering", "Even, strong flowering", f'<a href="{CS}">Seaweed extract</a>; <a href="{CM}">boron and zinc</a> if deficient'],
+          ["Fruit set", "Holding fruit", f'<a href="{CS}">Seaweed</a> and <a href="{CA}">amino acid</a> sprays'],
+          ["Fruit development", "Size, colour and fewer cracks", f'Potash and calcium; even irrigation; <a href="/products/potash-mobilising-bacteria">KMB</a>']],
+  problems=["Fruit cracking", "Flower and fruit drop", "Small or pale fruit", "Weak or declining plants", "Uneven flowering after bahar treatment"],
+  faq=[("What is the best fertilizer for pomegranate flowering?", "Flowering after bahar treatment needs active roots, boron and zinc where the soil is short, and moderate nitrogen. Seaweed extract is commonly sprayed at flowering."),
+       ("Why does pomegranate fruit crack?", "Mostly uneven watering, such as a dry spell followed by heavy irrigation or rain, with calcium and boron shortages adding to it. Keep moisture even through fruit development."),
+       ("Which fertilizer increases pomegranate fruit size and colour?", "Size and colour depend on crop load, potash, calcium and tree health. Seaweed extract and amino acids are commonly used during fruit development as part of a quality programme."),
+       ("Can nutrition control bacterial blight (telya)?", "No. Telya needs orchard hygiene and a crop-protection plan. Good nutrition helps trees stay vigorous."),
+       ("Which biofertilizers are used in pomegranate?", "Mycorrhizae, PSB and Azotobacter with organic manure in the basin, at the start of each bahar.")],
+  kw=("fertilizer for pomegranate", ["best fertilizer for pomegranate flowering", "pomegranate fruit cracking solution", "fertilizer for anar", "pomegranate fertilizer schedule", "immunity pomegranate special"])),
+ dict(slug="groundnut", name="Groundnut", special="Immunity Mungfali Special",
+  regions="Gujarat, Rajasthan, Tamil Nadu, Andhra Pradesh and Karnataka",
+  story=("Immunity Mungfali Special is our organic formula made for groundnut (mungfali), for the problems growers raise most: poor pegging, few "
+         "pods and empty pods. It is used alongside the grower's normal fertilizer schedule, from sowing to pod filling."),
+  answer=("Groundnut fixes much of its own nitrogen through Rhizobium nodules, so a good programme feeds the nodules rather than the plant with heavy "
+          "nitrogen. Growers combine Rhizobium and PSB seed treatment with humic acid at sowing, gypsum or another calcium source at pegging for pod "
+          "filling, boron and zinc where deficient, and seaweed extract at flowering and pegging."),
+  stages=[["Sowing", "Germination, roots and nodules", f'<a href="/products/rhizobium-biofertiliser">Rhizobium</a> and <a href="/products/phosphate-solubilising-bacteria">PSB</a> seed treatment; <a href="{CH}">humic granules</a>'],
+          ["Vegetative", "Branching and nodulation", f'<a href="{CA}">Amino acids</a> after stress; <a href="{CM}">zinc</a> if deficient'],
+          ["Flowering and pegging", "Pegs entering the soil", f'Calcium at pegging; <a href="{CS}">seaweed extract</a>; <a href="{CM}">boron</a> if deficient'],
+          ["Pod filling", "Full, heavy kernels", f'Steady moisture; <a href="{CS}">seaweed</a>']],
+  problems=["Poor pegging", "Few pods per plant", "Empty or poorly filled pods", "Yellowing on alkaline soils", "Stress in dry spells"],
+  faq=[("What is the best fertilizer for groundnut?", "Groundnut needs phosphorus, calcium and sulphur more than heavy nitrogen, plus Rhizobium seed treatment for nodules. Humic acid at sowing and seaweed extract at flowering are common additions."),
+       ("Why are my groundnut pods empty?", "Empty pods usually mean calcium did not reach the pod zone at pegging, with boron shortage or water stress during filling adding to it."),
+       ("When should gypsum be applied to groundnut?", "At flowering or the start of pegging, on the soil near the plants, so calcium is in the pod zone when pods form. Follow your local recommendation."),
+       ("Which biofertilizer is used for groundnut?", "Rhizobium, the right strain for groundnut, as seed treatment, often with PSB."),
+       ("Why do groundnut leaves turn yellow?", "On alkaline soils it is often iron shortage; poor nodulation and waterlogging can also cause yellowing.")],
+  kw=("fertilizer for groundnut", ["best fertilizer for groundnut", "groundnut empty pods solution", "fertilizer for mungfali", "gypsum for groundnut", "rhizobium for groundnut", "immunity mungfali special"])),
+ dict(slug="cumin", name="Cumin", special="Immunity Cumin Special",
+  regions="Gujarat and Rajasthan",
+  story=("Immunity Cumin Special is our organic formula made for cumin (jeera), for the problems growers raise most: weak plants, wilt-prone fields "
+         "and low seed set. It is a nutrition and soil-health programme; wilt and blight need their own crop-protection plan."),
+  answer=("Cumin is a short winter crop that is very sensitive to excess water, cloudy humid weather and soil-borne wilt. It needs a well-drained, "
+          "healthy seedbed, light and timely irrigation, and moderate nutrition. Growers combine balanced NPK with humic acid and biofertilisers at "
+          "sowing, and seaweed extract and amino acids at flowering and after cold or stress."),
+  stages=[["Sowing", "Even germination in a clean seedbed", f'<a href="/products/azotobacter-biofertiliser">Azotobacter</a> and <a href="/products/phosphate-solubilising-bacteria">PSB</a> seed treatment; <a href="{CH}">humic granules</a>'],
+          ["Vegetative", "Branching and healthy roots", f'<a href="{CA}">Amino acids</a> after cold stress; light irrigation'],
+          ["Flowering (umbels)", "Flowering and seed set", f'<a href="{CS}">Seaweed extract</a>; <a href="{CM}">micronutrients</a> where deficient'],
+          ["Seed filling", "Bold, well-filled seed", f'Avoid excess irrigation; <a href="{CS}">seaweed</a>']],
+  problems=["Wilt in patches of the field", "Blight in cloudy, humid weather", "Low seed set", "Weak, thin plants", "Heavy losses in some seasons"],
+  faq=[("What is the best fertilizer for cumin?", "Cumin needs moderate, balanced nutrition on a soil-test basis. Humic acid and biofertilisers at sowing and seaweed extract at flowering are common additions; too much nitrogen and water make disease worse."),
+       ("Why do cumin plants wilt?", "Usually Fusarium wilt, a soil-borne disease made worse by excess irrigation and cumin grown in the same field year after year. Crop rotation, healthy seed and light irrigation matter most."),
+       ("How can cumin blight be avoided?", "Blight spreads in cloudy, humid weather. Avoid heavy irrigation, keep the crop well spaced and follow your local crop-protection advice."),
+       ("Which biofertilizers are used in cumin?", "Azotobacter and PSB as seed treatment and with organic manure at sowing."),
+       ("How can I improve cumin seed set?", "Keep the plants healthy into flowering with balanced nutrition, avoid water stress or excess, and protect the crop from blight and aphids.")],
+  kw=("fertilizer for cumin", ["best fertilizer for jeera", "cumin wilt solution", "cumin fertilizer schedule", "fertilizer for jeera crop", "immunity cumin special"])),
+ dict(slug="tea", name="Tea", special="Immunity Tea Special",
+  regions="Assam, West Bengal, Tamil Nadu and Kerala",
+  story=("Immunity Tea Special is our organic formula made for tea gardens and other crops grown for their leaves, for the problems estates raise "
+         "most: slow flush and tired bushes. It is used alongside the estate's normal nutrition schedule."),
+  answer=("Tea is harvested as young shoots, so the bush needs steady nitrogen and potash, healthy acidic soil and recovery after plucking and pruning. "
+          "Estates combine balanced nutrition with humic acid and biofertilisers for the soil, zinc and magnesium where deficient, and seaweed extract "
+          "and amino acids for flush and recovery from drought or cold."),
+  stages=[["After pruning", "Recovery and new frame", f'<a href="{CH}">Humic acid</a> and <a href="{CB}">biofertilisers</a> with organic matter'],
+          ["Before the first flush", "Even, early bud break", f'<a href="{CS}">Seaweed extract</a>; <a href="{CM}">zinc</a> if deficient'],
+          ["Plucking season", "Steady flushes", f'Balanced nitrogen and potash in splits; <a href="{CA}">amino acids</a>'],
+          ["Drought or cold", "Bush recovery", f'<a href="{CA}">Amino acids</a> and <a href="{CS}">seaweed</a>']],
+  problems=["Slow or uneven flush", "Tired, ageing bushes", "Drought and cold stress", "Zinc and magnesium deficiency", "Rising input costs"],
+  faq=[("What is the best fertilizer for tea plants?", "Tea needs nitrogen and potash in splits through the plucking season, on a soil-test basis, with zinc and magnesium where deficient. Humic acid and seaweed extract are common additions."),
+       ("How can the tea flush be improved?", "Flush depends on bush health, moisture, nitrogen and potash supply, and plucking practice. Seaweed extract and amino acids are used to support flush and recovery after stress."),
+       ("Which biofertilizers are used in tea?", "Azospirillum, PSB and KMB with organic matter, to support soil life in the acidic soils of tea gardens."),
+       ("Is humic acid good for tea gardens?", "Humic acid is used in tea to improve soil structure and nutrient holding, especially in old gardens."),
+       ("Can you supply tea estates in bulk?", "Yes. We supply estates directly and through distributors. Share your estate area and region for a programme and quote.")],
+  kw=("fertilizer for tea plants", ["best fertilizer for tea garden", "tea flush improvement", "organic fertilizer for tea", "biostimulant for tea", "immunity tea special"])),
+ dict(slug="paddy", name="Paddy", special="Immunity Paddy Special",
+  regions="West Bengal, Uttar Pradesh, Punjab, Andhra Pradesh, Odisha and Chhattisgarh",
+  story=("Immunity Paddy Special is our organic formula made for paddy (rice), for the problems growers raise most: weak tillering, poor grain filling "
+         "and yellowing. It is used alongside the grower's normal fertilizer schedule, from transplanting to grain filling."),
+  answer=("Paddy needs a strong start after transplanting, many productive tillers, and good panicle and grain filling. Flooded soils often run short "
+          "of zinc. Growers combine balanced NPK in splits with zinc where deficient, Azospirillum and blue-green algae for nitrogen, PSB for phosphorus, "
+          "humic acid at transplanting, and seaweed extract at panicle initiation and flowering."),
+  stages=[["Nursery and transplanting", "Healthy seedlings and quick establishment", f'Seedling root dip with <a href="/products/azospirillum-biofertiliser">Azospirillum</a> and <a href="/products/phosphate-solubilising-bacteria">PSB</a>; <a href="{CH}">humic granules</a>'],
+          ["Tillering", "More productive tillers", f'Nitrogen split; <a href="{CM}">zinc</a> where deficient; <a href="{CA}">amino acids</a>'],
+          ["Panicle initiation", "Large panicles", f'Potash; <a href="{CS}">seaweed extract</a>'],
+          ["Flowering and grain filling", "Full, heavy grain", f'<a href="{CS}">Seaweed</a>; steady water']],
+  problems=["Weak tillering", "Yellowing and zinc deficiency", "Poor grain filling and chaffy grain", "Uneven crop after transplanting", "Rising fertilizer use"],
+  faq=[("What is the best fertilizer for paddy tillering?", "Tillering needs nitrogen at the right time, zinc where the soil is short, and healthy roots. Humic acid at transplanting and amino acids after stress are common additions."),
+       ("Why do paddy leaves turn yellow?", "Nitrogen shortage, zinc deficiency (common in flooded soils) and sulphur or iron problems are the usual causes. A soil and plant check tells which."),
+       ("How can paddy grain filling be improved?", "Adequate potash, healthy leaves through flowering and steady water help grain filling. Seaweed extract is commonly sprayed at panicle initiation and flowering."),
+       ("Which biofertilizers are used in paddy?", "Azospirillum and blue-green algae for nitrogen and PSB for phosphorus, often as a seedling root dip at transplanting."),
+       ("Is zinc needed for paddy?", "Often yes. Flooded soils run short of zinc, which shows as stunted plants with rusty or pale leaves. Apply it on a soil-test basis.")],
+  kw=("fertilizer for paddy", ["best fertilizer for paddy tillering", "paddy grain filling fertilizer", "fertilizer for rice crop", "zinc for paddy", "biofertilizer for paddy", "immunity paddy special"])),
+ dict(slug="vegetables", name="Vegetables", special="Immunity Vegetable Special",
+  regions="all the main growing states",
+  story=("Immunity Vegetable Special is our organic formula made for vegetables such as tomato, brinjal, okra, cabbage and gourds. It is used alongside "
+         "the grower's normal fertilizer schedule, through drip or with irrigation, from transplanting to the last picking."),
+  answer=("Vegetables grow fast and are harvested over many pickings, so they need a good organic base in the bed, steady nutrition in small splits, "
+          "and calcium and boron for flowering and fruit quality. Growers combine balanced NPK with humic acid and biofertilisers at transplanting, "
+          "seaweed extract and amino acids at flowering and after stress, and potash and calcium through the fruiting months."),
+  stages=[["Nursery and transplanting", "Healthy seedlings and new roots", f'<a href="{CH}">Humic acid</a>; <a href="{CB}">biofertiliser consortia</a> in the bed'],
+          ["Vegetative", "Leaves and stems", f'Nitrogen in splits; <a href="{CA}">amino acids</a>'],
+          ["Flowering and fruit set", "Holding flowers and fruit", f'<a href="{CS}">Seaweed extract</a>; <a href="{CM}">boron and calcium</a>'],
+          ["Fruiting and picking", "Size, quality and new fruit", f'Potash and calcium; <a href="{CS}">seaweed</a> between pickings']],
+  problems=["Flower and fruit drop", "Small or misshapen fruit", "Fruit cracking and blossom end rot", "Plants that stop bearing early", "Soil tiring from continuous vegetables"],
+  faq=[("What is the best fertilizer for vegetable plants?", "Vegetables need balanced NPK in small splits, a good organic base in the bed, and calcium and boron for fruit quality. Humic acid and seaweed extract are common additions."),
+       ("How can I reduce flower drop in vegetables?", "Flower drop comes from heat, water stress, excess nitrogen and boron shortage. Steady watering, balanced feeding and seaweed sprays at flowering help."),
+       ("What causes blossom end rot in tomato?", "Calcium not reaching young fruit, usually because of uneven watering, heat or too much nitrogen."),
+       ("Which biofertilizers are used in vegetables?", "Azotobacter, PSB and KMB, or a consortium, in the bed with organic manure and as a seedling root dip."),
+       ("Can vegetable programmes go through drip?", "Yes. Liquid humic acid, seaweed, amino acids and liquid biofertilisers go through drip in small, frequent doses.")],
+  kw=("fertilizer for vegetables", ["best fertilizer for vegetable plants", "vegetable flower drop solution", "organic fertilizer for vegetables", "vegetable fertilizer schedule", "immunity vegetable special"])),
 ]
 
 def crop_page(c):
@@ -169,10 +314,10 @@ def crop_page(c):
 for c in CROPS:
     crop_page(c)
 
-ch = hero("Crop programmes", "Sugarcane, potato, mango, apple, banana, cotton, citrus and coconut: what each crop needs, stage by stage.", [("Crops", None)])
-ch += sec(answer("Gujarat Bio Organics builds crop programmes that combine nutrition, biostimulants and biofertilisers for each crop's stages and usual problems. The Immunity range has dedicated products for sugarcane, potato, mango, apple and banana.")
+ch = hero("Crop programmes", "Sixteen crops, from sugarcane, potato and mango to onion, chilli, paddy and vegetables: what each crop needs, stage by stage.", [("Crops", None)])
+ch += sec(answer("Gujarat Bio Organics builds crop programmes that combine nutrition, biostimulants and biofertilisers for each crop's stages and usual problems. The Immunity range has dedicated products for sugarcane, potato, mango, apple, banana, onion, chilli, pomegranate, groundnut, cumin, tea, paddy and vegetables.")
           + "<p>Each crop page below follows the crop through its growth stages: planting or establishment, vegetative growth, flowering and fruit or tuber set, and harvest. For every stage it names the usual problems, such as poor rooting, flower drop, weak tillering, fruit cracking or stress from heat and drought, and the products from our range that address them: humic and fulvic acid, seaweed extract, amino acids, biofertilisers and micronutrients. Programmes are a starting point. Soil, water quality, variety and region change what a field needs, so share your details and our team will adjust the programme and suggest a small trial before you scale up.</p>"
           + "<h2>Choose your crop</h2>" + hub([(f"/crops/{c['slug']}", c["name"], c["problems"][0]) for c in CROPS]) + CLAIM_NOTE)
-page("/crops", "Crop Programmes: Sugarcane, Potato, Mango, Apple & More | GBO", "Crop-wise nutrition and biostimulant programmes for sugarcane, potato, mango, apple, banana, cotton, citrus and coconut from Gujarat Bio Organics.",
+page("/crops", "Crop Programmes: Sugarcane, Potato, Mango, Onion & More | GBO", "Crop-wise nutrition and biostimulant programmes for 16 crops, from sugarcane, potato and mango to onion, chilli, paddy and vegetables, from Gujarat Bio Organics.",
      ch + cta(), [("Crops", None)], [itemlist_ld("Crop programmes", [(f"/crops/{c['slug']}", c["name"]) for c in CROPS])], "0.8")
 kw("/crops", "crop wise fertilizer schedule", ["crop nutrition programme", "biostimulant for crops", "fertilizer schedule for crops"], [], "Informational", "Growers, distributors")

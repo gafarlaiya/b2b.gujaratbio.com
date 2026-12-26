@@ -409,21 +409,26 @@ cat_page(dict(
  intent="Commercial", aud="Brand owners, distributors, importers, estates"))
 
 # =============================================================== CROP-SPECIFIC (Immunity)
-crop_list = [("sugarcane", "Sugarcane"), ("potato", "Potato"), ("mango", "Mango"), ("apple", "Apple"), ("banana", "Banana"), ("cotton", "Cotton"), ("citrus", "Citrus"), ("coconut", "Coconut")]
+crop_list = [("sugarcane", "Sugarcane"), ("potato", "Potato"), ("mango", "Mango"), ("apple", "Apple"), ("banana", "Banana"), ("cotton", "Cotton"), ("citrus", "Citrus"), ("coconut", "Coconut"),
+             ("onion", "Onion"), ("chilli", "Chilli"), ("pomegranate", "Pomegranate"), ("groundnut", "Groundnut"), ("cumin", "Cumin"), ("tea", "Tea"), ("paddy", "Paddy"), ("vegetables", "Vegetables")]
 cat_page(dict(
  path="/crop-specific-fertilizers", crumb="Crop-specific products",
  title="Crop-Specific Fertilizers & Biostimulants: Immunity Range | GBO",
- desc="Immunity crop-specific products for sugarcane, potato, mango, apple, banana, cotton, citrus and coconut, built from field work with growers.",
+ desc="Immunity crop-specific products for sugarcane, potato, mango, apple, banana, onion, chilli, pomegranate, groundnut, cumin, tea, paddy and vegetables.",
  h1="Crop-specific fertilizers and biostimulants: the Immunity range",
  lead="Our own Immunity brand: products and programmes built crop by crop, from field work with growers who had run out of answers.",
- answer="Crop-specific fertilizers are products formulated for the needs of one crop and its usual problems, rather than general grades. Gujarat Bio Organics' Immunity range includes crop-specific products and programmes for sugarcane, potato, mango, apple and banana, with programmes for cotton, citrus and coconut, developed from field work with growers.",
+ answer="Crop-specific fertilizers are products formulated for the needs of one crop and its usual problems, rather than general grades. Gujarat Bio Organics' Immunity range includes crop-specific products for sugarcane, potato, mango, apple, banana, onion, chilli, pomegranate, groundnut, cumin, tea, paddy and vegetables, with programmes for cotton, citrus and coconut, developed from field work with growers.",
  forms=[f'<a href="/crops/{s}">{n}</a>: ' + t for (s, n), t in zip(crop_list, [
         "Immunity Sugarcane Special, developed with growers in South Gujarat",
         "Immunity Potato Special, developed for potato growers in Punjab and Haryana",
         "Immunity Mango Special, for mango growers across India",
         "Immunity Apple Special, for orchards in Himachal Pradesh and Jammu and Kashmir",
         "Immunity Banana Special, developed with growers in Central Gujarat",
-        "Crop programme for cotton", "Crop programme for citrus", "Crop programme for coconut"])],
+        "Crop programme for cotton", "Crop programme for citrus", "Crop programme for coconut",
+        "Immunity Onion Special, for small, uneven bulbs and poor storage", "Immunity Chilli Special, for flower drop and small fruit",
+        "Immunity Pomegranate Special, for flower drop, fruit cracking and weak plants", "Immunity Mungfali Special, for poor pegging and empty pods",
+        "Immunity Cumin Special, for weak plants and low seed set", "Immunity Tea Special, for slow flush and tired bushes",
+        "Immunity Paddy Special, for weak tillering and poor grain filling", "Immunity Vegetable Special, for tomato, brinjal, okra, cabbage, gourds and more"])],
  forms_title="Crops we have built products for",
  what=("<p>Every crop has its own calendar and its own failures. Sugarcane on land cropped for decades needs its soil rebuilt; apple and mango "
        "orchards fight tree decline and uneven bearing; banana fights disease pressure; potato needs strong early roots and even tuber set. "
@@ -441,7 +446,7 @@ cat_page(dict(
  methods=["Basal soil programme at planting or season start", "Drip and drench through the season", "Foliar sprays at key stages"],
  wa="Hello Gujarat Bio Organics, please share the Immunity range for my crop. Crop: ___ Region: ___",
  faq=[("What is a crop-specific fertilizer?", "A product or programme formulated for the needs and usual problems of one crop, rather than a general grade for all crops."),
-      ("Which crops does the Immunity range cover?", "Sugarcane, potato, mango, apple and banana have dedicated Immunity Special products, and we have programmes for cotton, citrus and coconut."),
+      ("Which crops does the Immunity range cover?", "Sugarcane, potato, mango, apple, banana, onion, chilli, pomegranate, groundnut, cumin, tea, paddy and vegetables have dedicated Immunity Special products, and we have programmes for cotton, citrus and coconut."),
       ("Can I sell the Immunity range as a distributor?", "Yes, in territories where we do not yet have a presence. We give bulk prices and you set your own margin."),
       ("Can you make crop-specific products under my brand?", "Yes. We build crop programmes for private-label brands and distributors."),
       ("Do crop-specific products guarantee yield?", "No. Results depend on soil, weather and practice. We recommend a trial on part of the field first.")],

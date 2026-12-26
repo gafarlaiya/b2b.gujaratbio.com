@@ -89,6 +89,14 @@ CROP PROGRAMMES
 - Cotton: Immunity cotton programme; regions Gujarat, Maharashtra, Telangana, Punjab, Haryana and Rajasthan. https://b2b.gujaratbio.com/crops/cotton
 - Citrus: Immunity citrus programme; regions Maharashtra, Andhra Pradesh, Punjab, Madhya Pradesh and Gujarat. https://b2b.gujaratbio.com/crops/citrus
 - Coconut: Immunity coconut programme; regions Kerala, Tamil Nadu, Karnataka, Andhra Pradesh and Gujarat. https://b2b.gujaratbio.com/crops/coconut
+- Onion: Immunity Onion Special; regions Maharashtra, Karnataka, Madhya Pradesh, Gujarat and Rajasthan. https://b2b.gujaratbio.com/crops/onion
+- Chilli: Immunity Chilli Special; regions Andhra Pradesh, Telangana, Karnataka, Madhya Pradesh and Gujarat. https://b2b.gujaratbio.com/crops/chilli
+- Pomegranate: Immunity Pomegranate Special; regions Maharashtra, Karnataka, Gujarat, Andhra Pradesh and Rajasthan. https://b2b.gujaratbio.com/crops/pomegranate
+- Groundnut: Immunity Mungfali Special; regions Gujarat, Rajasthan, Tamil Nadu, Andhra Pradesh and Karnataka. https://b2b.gujaratbio.com/crops/groundnut
+- Cumin: Immunity Cumin Special; regions Gujarat and Rajasthan. https://b2b.gujaratbio.com/crops/cumin
+- Tea: Immunity Tea Special; regions Assam, West Bengal, Tamil Nadu and Kerala. https://b2b.gujaratbio.com/crops/tea
+- Paddy: Immunity Paddy Special; regions West Bengal, Uttar Pradesh, Punjab, Andhra Pradesh, Odisha and Chhattisgarh. https://b2b.gujaratbio.com/crops/paddy
+- Vegetables: Immunity Vegetable Special; regions all the main growing states. https://b2b.gujaratbio.com/crops/vegetables
 Also worked with: citrus, coconut, cotton.
 
 OTHER PAGES

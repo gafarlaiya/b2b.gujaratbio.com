@@ -83,6 +83,14 @@
 - https://b2b.gujaratbio.com/crops/cotton: Cotton programme (Immunity cotton programme)
 - https://b2b.gujaratbio.com/crops/citrus: Citrus programme (Immunity citrus programme)
 - https://b2b.gujaratbio.com/crops/coconut: Coconut programme (Immunity coconut programme)
+- https://b2b.gujaratbio.com/crops/onion: Onion programme (Immunity Onion Special)
+- https://b2b.gujaratbio.com/crops/chilli: Chilli programme (Immunity Chilli Special)
+- https://b2b.gujaratbio.com/crops/pomegranate: Pomegranate programme (Immunity Pomegranate Special)
+- https://b2b.gujaratbio.com/crops/groundnut: Groundnut programme (Immunity Mungfali Special)
+- https://b2b.gujaratbio.com/crops/cumin: Cumin programme (Immunity Cumin Special)
+- https://b2b.gujaratbio.com/crops/tea: Tea programme (Immunity Tea Special)
+- https://b2b.gujaratbio.com/crops/paddy: Paddy programme (Immunity Paddy Special)
+- https://b2b.gujaratbio.com/crops/vegetables: Vegetables programme (Immunity Vegetable Special)
 
 ## Company
 - https://b2b.gujaratbio.com/about
