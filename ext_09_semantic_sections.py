@@ -15,7 +15,7 @@ SEM_SEC["/humic-acid-manufacturer-india"] = (
  '<div class="prose">'
  '<h3>1. Do they make it, or trade it?</h3><p>Ask for the plant address and whether they extract the humic themselves. A trader cannot tell you how a batch was made.</p>'
  '<h3>2. Which alkali did they use?</h3><p>Potassium hydroxide gives potassium humate. Caustic soda gives sodium humate, which is cheaper to make and adds sodium to the soil. Ask for the potassium and sodium content on the certificate. See <a href="/resources/sodium-humate-fco-risk-for-biostimulant-brands">the sodium humate risk for brands</a>.</p>'
- '<h3>3. How was the percentage tested?</h3><p>Ask for humic and fulvic acid by weight on an ash-free basis, by ISO 19822:2018 or the 2014 AOAC method. Colour tests and some older methods read high. See <a href="/resources/98-percent-humic-acid-label-meaning">what a 98% humic claim can mean</a>.</p>'
+ '<h3>3. How was the percentage tested?</h3><p>Ask for humic and fulvic acid by weight on an ash-free basis, by ISO 19822:2018 or the 2014 AOAC method. Colour tests and some older methods read high. See <a href="/resources/98-percent-humic-acid-label-meaning">what a 98% humic claim can mean</a> and <a href="/resources/potassium-humate-specifications-and-tests">potassium humate specifications and tests</a>.</p>'
  '<h3>4. Is it a Schedule VI grade?</h3><p>A humic product sold in India must match a notified Schedule VI specification and the maker\'s authorisation. Ask for the NOC copy and the exact grade name.</p>'
  '<h3>5. Will they put it in writing?</h3><p>A specification sheet, a third-party test report for your batch, a free sample, and clear terms on minimum order and dispatch.</p>'
  '<h3>What to write into your purchase specification</h3></div>'
@@ -48,7 +48,7 @@ SEM_SEC["/organic-fertilizer-manufacturer-india"] = (
      ["Bio-enriched organic manure", "Organic manure carrying beneficial microbes", "Organic carbon, viable microbe count"],
      ['Biofertilisers (Schedule III)', 'Rhizobium, Azotobacter, Azospirillum, PSB, KMB, ZSB, mycorrhiza and consortia', 'Viable count, contamination, shelf life'],
      ['Biostimulants (Schedule VI)', 'Humic and fulvic acids, seaweed extracts, protein hydrolysates, amino acids, botanicals', 'The notified specification for each grade']]) +
- '<p class="mute" style="margin-top:.6rem">PROM figures: FCO specification as amended to December 2025.</p>'
+ '<p class="mute" style="margin-top:.6rem">PROM figures: FCO specification as amended to December 2025. Full detail on each type: <a href="/resources/organic-fertilizer-types-under-fco">organic fertilizer types under FCO</a>.</p>'
  '<div class="prose"><p>We make <a href="/biofertilisers-manufacturer-india">11 biofertiliser types</a> and <a href="/biostimulants-manufacturer-india">36 biostimulant grades</a> under our Gujarat NOC, and organic and bio-enriched organic granules to your specification.</p>'
  '<h3>What to ask any organic fertilizer manufacturer</h3>'
  + ul(["Which FCO category and grade the product is, and whether it is on their authorisation",
