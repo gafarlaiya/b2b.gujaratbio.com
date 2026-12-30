@@ -93,7 +93,7 @@ def article_ld(path, title, desc):
     return {"@context": "https://schema.org", "@type": "Article", "headline": title, "description": desc,
             "mainEntityOfPage": SITE + path, "datePublished": TODAY, "dateModified": TODAY,
             "author": {"@type": "Organization", "name": "Gujarat Bio Organics R&D team", "url": SITE + "/research-development"},
-            "publisher": {"@type": "Organization", "name": NAME, "@id": SITE + "/#org", "logo": {"@type": "ImageObject", "url": SITE + "/assets/favicon.svg"}}}
+            "publisher": {"@type": "Organization", "name": NAME, "@id": SITE + "/#org", "logo": {"@type": "ImageObject", "url": SITE + "/assets/img/brand/gbo-logo.png"}}}
 
 def itemlist_ld(name, items):
     return {"@context": "https://schema.org", "@type": "ItemList", "name": name, "itemListElement": [

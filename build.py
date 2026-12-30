@@ -91,7 +91,7 @@ def faq_ld(items):
 def org_ld():
     return {"@context": "https://schema.org", "@type": "Organization", "@id": SITE + "/#org",
             "name": "Gujarat Bio Organics Pvt. Ltd.", "legalName": "Gujarat Bio Organics Private Limited",
-            "url": SITE + "/", "logo": SITE + "/assets/favicon.svg", "foundingDate": "2009-11-25",
+            "url": SITE + "/", "logo": SITE + "/assets/img/brand/gbo-logo.png", "foundingDate": "2009-11-25",
             "description": "Gujarat Bio Organics Pvt. Ltd. manufactures biostimulants, biofertilisers and organic fertilizers in Bhavnagar, India. b2b.gujaratbio.com is the open, public B2B website of Gujarat Bio Organics. No login or dealer approval is needed to browse it: buyers request quotes and free samples directly.",
             "identifier": CIN, "taxID": GST, "email": MAIL, "telephone": "+919978791167",
             "slogan": "One manufacturer, three ways to buy: our Immunity brand, your private label, or bulk supply.",
@@ -262,6 +262,8 @@ def render(path, title, desc, body, schemas=None, crumb=None, noindex=False, og_
     elif crumb:
         ld.append(crumbs_ld(path, crumb))
     ld += (schemas or [])
+    # Article rich results want an image: use the page's own og:image when none is set
+    ld = [dict(x, image=SITE + og_img) if x.get("@type") == "Article" and not x.get("image") else x for x in ld]
     ldh = "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in ld)
     robots = '<meta name="robots" content="noindex,follow">' if noindex else '<meta name="robots" content="index,follow,max-image-preview:large">'
     out = f'''<!doctype html>
