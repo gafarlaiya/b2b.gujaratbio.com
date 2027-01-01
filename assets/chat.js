@@ -1,6 +1,6 @@
 (function(){
   if(window.GBOChat)return;
-  var EP='https://filbmvtclfcrrvxckema.supabase.co/functions/v1/sales-chat', WA='https://wa.me/919978791167';
+  var EP='https://filbmvtclfcrrvxckema.supabase.co/functions/v1/sales-chat', WA='https://wa.me/919978511167';
   var KEY='sb_publishable_qbndsVEhemxGLYZa6P3PyQ_iDNmsmmT';
   function ld(k){try{return localStorage.getItem(k)||''}catch(e){return ''}}
   function ss(k,v){try{if(v===undefined)return sessionStorage.getItem(k)||'';sessionStorage.setItem(k,v)}catch(e){return ''}}

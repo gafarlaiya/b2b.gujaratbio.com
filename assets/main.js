@@ -1,5 +1,5 @@
 (function(){
-  var WA='919978791167', MAIL='sales@gujaratbio.com';
+  var WA='919978511167', MAIL='sales@gujaratbio.com';
   /* Lead database (Supabase). The key below is the public publishable key: it can only ADD leads, never read them. */
   var SB_URL='https://filbmvtclfcrrvxckema.supabase.co', SB_KEY='sb_publishable_qbndsVEhemxGLYZa6P3PyQ_iDNmsmmT';
 

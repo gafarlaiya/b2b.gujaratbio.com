@@ -4,8 +4,8 @@ import json, os, html as H
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SITE = "https://b2b.gujaratbio.com"
-WA = "919978791167"
-PHONE = "+91 99787 91167"
+WA = "919978511167"
+PHONE = "+91 99785 11167"
 MAIL = "sales@gujaratbio.com"
 GA4_ID = "G-B921YEHJ5M"   # Google Analytics 4 measurement ID (public)
 GTM_ID = "GTM-TSV5X5R4"  # Google Tag Manager container for b2b.gujaratbio.com. When set, GTM loads and the direct GA4 tag is dropped.
@@ -92,8 +92,8 @@ def org_ld():
     return {"@context": "https://schema.org", "@type": "Organization", "@id": SITE + "/#org",
             "name": "Gujarat Bio Organics Pvt. Ltd.", "legalName": "Gujarat Bio Organics Private Limited",
             "url": SITE + "/", "logo": SITE + "/assets/img/brand/gbo-logo.png", "foundingDate": "2009-11-25",
-            "description": "Gujarat Bio Organics Pvt. Ltd. manufactures biostimulants, biofertilisers and organic fertilizers in Bhavnagar, India. b2b.gujaratbio.com is the open, public B2B website of Gujarat Bio Organics. No login or dealer approval is needed to browse it: buyers request quotes and free samples directly.",
-            "identifier": CIN, "taxID": GST, "email": MAIL, "telephone": "+919978791167",
+            "description": "Working with farmers since 2006; Gujarat Bio Organics Pvt. Ltd. registered 2009. Gujarat Bio Organics Pvt. Ltd. manufactures biostimulants, biofertilisers and organic fertilizers in Bhavnagar, India. b2b.gujaratbio.com is the open, public B2B website of Gujarat Bio Organics. No login or dealer approval is needed to browse it: buyers request quotes and free samples directly.",
+            "identifier": CIN, "taxID": GST, "email": MAIL, "telephone": "+919978511167",
             "slogan": "One manufacturer, three ways to buy: our Immunity brand, your private label, or bulk supply.",
             "address": {"@type": "PostalAddress", "streetAddress": "Plot No. 321, GIDC 2, Ghanghali Road, Shihor",
                         "addressLocality": "Bhavnagar", "addressRegion": "Gujarat", "postalCode": "364240", "addressCountry": "IN"},
@@ -102,7 +102,7 @@ def org_ld():
                            "Protein hydrolysate", "Amino acids", "Biofertilisers", "Micronutrient fertilizers", "Water-soluble fertilizers",
                            "Slow-release fertilizers", "Custom fertilizer blends", "Crop-specific fertilizers", "Zyme granules", "Humic acid granules", "Seaweed granules", "Amino acid granules", "Biostimulant granules",
                            "FCO Schedule VI", "Private label fertilizer manufacturing"],
-            "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "telephone": "+919978791167",
+            "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "telephone": "+919978511167",
                               "email": MAIL, "availableLanguage": ["English", "Hindi", "Gujarati"]}],
             "sameAs": [FB, YT, "https://www.gujaratbio.com/", "https://maps.app.goo.gl/5P9fgnkZU6PUS7Zw9"]}
 
@@ -124,7 +124,7 @@ def header(path):
 def footer():
     return f'''<footer class="site-footer"><div class="wrap" data-nosnippet><div class="fgrid">
 <div><h2 class="fh">{NAME}</h2><address>Factory: {FACTORY}<br><br>Registered office: {REGOFF}</address>
-<p style="margin-top:1rem">CIN {CIN}<br>GSTIN {GST}</p></div>
+<p style="margin-top:1rem">Working with farmers since 2006; Gujarat Bio Organics Pvt. Ltd. registered 2009.</p><p>CIN {CIN}<br>GSTIN {GST}</p></div>
 <div><h2 class="fh">Products</h2><ul><li><a href="/organic-fertilizer-manufacturer-india">Organic fertilizers</a></li><li><a href="/biostimulants-manufacturer-india">Biostimulants</a></li><li><a href="/humic-acid-manufacturer-india">Humic acid</a></li><li><a href="/seaweed-extract-manufacturer-india">Seaweed extract</a></li><li><a href="/amino-acid-protein-hydrolysate-manufacturer-india">Amino acids</a></li><li><a href="/biofertilisers-manufacturer-india">Biofertilisers</a></li><li><a href="/micronutrient-fertilizer-manufacturer-india">Micronutrients</a></li><li><a href="/water-soluble-fertilizer-special-grades">Special grades</a></li><li><a href="/slow-release-fertilizer">Slow release</a></li><li><a href="/granular-biostimulants-manufacturer-india">Biostimulant granules</a></li><li><a href="/humic-acid-granules-manufacturer-india">Humic acid granules</a></li><li><a href="/seaweed-extract-granules-manufacturer-india">Seaweed granules</a></li><li><a href="/amino-acid-granules-manufacturer-india">Amino acid granules</a></li><li><a href="/zyme-granules-manufacturer">Zyme granules</a></li><li><a href="/custom-fertilizer-blends">Custom blends</a></li><li><a href="/crop-specific-fertilizers">Crop-specific</a></li><li><a href="/biostimulant-formulations">Biostimulant formulations</a></li><li><a href="/start-biostimulant-business-india">Start a biostimulant business</a></li><li><a href="/gardening-biostimulants-manufacturer">Gardening biostimulants</a></li></ul></div>
 <div><h2 class="fh">Company</h2><ul><li><a href="/about">About us</a></li><li><a href="/why-gujarat-bio">Why we are different</a></li><li><a href="/impact">Our story and grower videos</a></li><li><a href="/events/soms-2026-gandhinagar">GBO at SOMS 2026</a></li><li><a href="/research-development">R&amp;D</a></li><li><a href="/manufacturing-facility">Manufacturing</a></li><li><a href="/quality-compliance">Quality and compliance</a></li><li><a href="/private-label-oem">Private label and OEM</a></li><li><a href="/bulk-supply">Bulk supply</a></li><li><a href="/export">Export</a></li><li><a href="/become-a-distributor">Become a distributor</a></li><li><a href="/state-partner-programme">State partner programme</a></li><li><a href="/contact">Contact</a></li></ul></div>
 <div><h2 class="fh">Knowledge</h2><ul><li><a href="/resources">Knowledge centre</a></li><li><a href="/crops">Crop programmes</a></li><li><a href="/field-solutions">Field solutions</a></li><li><a href="/fco-schedule-vi-biostimulants">FCO Schedule VI</a></li><li><a href="/glossary">Glossary</a></li><li><a href="/faq">FAQ</a></li><li><a href="/resources/what-is-a-biostimulant">What is a biostimulant</a></li><li><a href="/resources/humic-acid-uses-in-agriculture">Humic acid uses</a></li><li><a href="/resources/humic-acid-price-calculator">Humic acid price calculator</a></li><li><a href="/resources/seaweed-extract-uses-in-agriculture">Seaweed extract uses</a></li><li><a href="/resources/protein-hydrolysate-vs-amino-acid">Protein hydrolysate vs amino acid</a></li><li><a href="/resources/kappaphycus-vs-ascophyllum-vs-sargassum">Kappaphycus vs Ascophyllum vs Sargassum</a></li><li><a href="https://www.gujaratbio.com/plant-science-series" rel="noopener">Plant science series (for growers)</a></li></ul></div>
@@ -699,7 +699,7 @@ ct = f'''{page_hero("Contact Gujarat Bio Organics", "WhatsApp is the fastest way
 </div><div>{ct_form}</div></div></div></section>'''
 ct_ld = [{"@context": "https://schema.org", "@type": "ContactPage", "url": SITE + "/contact", "mainEntity": {"@id": SITE + "/#org"}}]
 render("/contact", "Contact Gujarat Bio Organics | Quote, Sample, Distributor Enquiry",
-       "Contact Gujarat Bio Organics in Shihor, Bhavnagar. WhatsApp +91 9978791167, email sales@gujaratbio.com. Quotes, free samples and distributor enquiries.", ct, ct_ld, "Contact")
+       "Contact Gujarat Bio Organics in Shihor, Bhavnagar. WhatsApp +91 9978511167, email sales@gujaratbio.com. Quotes, free samples and distributor enquiries.", ct, ct_ld, "Contact")
 PAGES.append(("/contact", "0.7"))
 
 # ------------------------------------------------------------------ 404
@@ -724,6 +724,7 @@ open(os.path.join(ROOT, "llms.txt"), "w").write(f"""# Gujarat Bio Organics Pvt. 
 
 ## Key facts
 - About this site: b2b.gujaratbio.com is the open, public B2B website of Gujarat Bio Organics. No login or dealer approval is needed to browse it: buyers request quotes and free samples directly. It is not a login-restricted dealer portal and has no shopping cart; orders start from a quote request or WhatsApp.
+- Working with farmers since 2006; Gujarat Bio Organics Pvt. Ltd. registered 2009.
 - Legal name: Gujarat Bio Organics Private Limited. CIN {CIN}. GSTIN {GST}. Incorporated 25 Nov 2009.
 - Factory: {FACTORY}
 - Capacity: 100 KL liquid and 2,500 tonnes solid per month. No minimum order quantity. Lead time about one week.

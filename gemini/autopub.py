@@ -22,7 +22,7 @@ API = "https://generativelanguage.googleapis.com/v1beta"
 S = requests.Session(); S.headers["x-goog-api-key"] = KEY
 os.chdir(ROOT)
 RULES = open("AUTOPUBLISH.md", encoding="utf-8").read()
-PHONE_OK = {"9978791167"}
+PHONE_OK = {"9978511167"}
 BANNED = ["plantonics", "guarantee", "guaranteed", "100% result", "miracle", "best in india", "no.1", "number one",
           "ગેરંટી", "गारंटी", "चमत्कार", "ચમત્કાર"]
 log = lambda *a: print(*a, flush=True)

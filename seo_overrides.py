@@ -28,7 +28,7 @@ SEO = {
  '/bulk-supply': ('Bulk Biostimulant & Humic Acid Supplier India | GBO',
    'Bulk and wholesale humic acid, seaweed extract, amino acid and biofertilisers from our Gujarat plant. No MOQ. 100 KL liquid and 2,500 t solid a month.'),
  '/contact': ('Contact Gujarat Bio Organics: Quote, Sample, Dealer',
-   'Contact Gujarat Bio Organics in Shihor, Bhavnagar. WhatsApp +91 9978791167, email sales@gujaratbio.com. Quotes, free samples and distributor enquiries.'),
+   'Contact Gujarat Bio Organics in Shihor, Bhavnagar. WhatsApp +91 9978511167, email sales@gujaratbio.com. Quotes, free samples and distributor enquiries.'),
  '/crop-specific-fertilizers': ('Crop-Specific Fertilizers & Biostimulants: Immunity | GBO',
    'Immunity crop-specific products for sugarcane, potato, mango, apple, banana, cotton, citrus and coconut, built from field work with growers.'),
  '/crops': ('Crop Programmes: Sugarcane, Potato, Mango, Apple | GBO',

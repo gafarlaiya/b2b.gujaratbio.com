@@ -19,7 +19,7 @@ A scheduled task runs this every day. Goal: **up to 10 new knowledge-centre guid
 4. **Never name or attack a competitor or brand.** Say "cheap powders", "some products".
 5. **Facts come from sources you opened** (FCO gazette and agriwelfare.gov.in, ICAR institutes, state agriculture universities, peer-reviewed papers, FAO). Link them in Sources. If you can't verify a fact, leave it out. Legal points end with "check with your state agriculture department".
 6. **Something only GBO can say**, in every piece: own plant at GIDC Shihor, Bhavnagar (100 KL liquid and 2,500 t solid a month); working with farmers since 2006; Gujarat NOCs for 36 FCO Schedule VI biostimulant grades and 11 biofertiliser types; mild in-house extraction of seaweed and humic without harsh chemicals, very high pH or heat. The brand for the state partner programme is undecided, so don't promise any brand to marketers. Never mention "Plantonics".
-7. **Contact details stay exactly as on the site**: +91 99787 91167 (call or WhatsApp), sales@gujaratbio.com. One call to action per piece.
+7. **Contact details stay exactly as on the site**: +91 99785 11167 (call or WhatsApp), sales@gujaratbio.com. One call to action per piece.
 8. **Plain words**: short sentences, no hype words ("revolutionary", "miracle", "best in India"), sentence-case headings. Start with a 40 to 60-word direct answer.
 
 ## Headline styles (rotate)

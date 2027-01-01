@@ -4,7 +4,7 @@ _ev_path = "/events/soms-2026-gandhinagar"
 _ev_faq = [
     ("What is SOMS?", "SOMS is the Specialty Fertilizer Summit and B2B Expo organised by the Soluble Fertilizer Industry Association (SFIA). It brings together makers and buyers of soluble, organic and micronutrient fertilizers and biostimulants."),
     ("Where and when was SOMS 2026?", "At the Helipad Exhibition Centre, Gandhinagar, Gujarat, on 3 and 4 July 2026."),
-    ("I visited the GBO stall. How do I follow up?", "Send us a WhatsApp message on +91 99787 91167 or email sales@gujaratbio.com with the grades you discussed, the quantity and your location. We reply with a quote and send samples."),
+    ("I visited the GBO stall. How do I follow up?", "Send us a WhatsApp message on +91 99785 11167 or email sales@gujaratbio.com with the grades you discussed, the quantity and your location. We reply with a quote and send samples."),
     ("Can I get samples of the granules shown at the stall?", "Yes. Samples are free; the buyer pays courier or freight. Tell us which grades you want to test."),
 ]
 _ev_ph = lambda n, alt, cap: img(n, alt, caption=cap)
