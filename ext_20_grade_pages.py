@@ -33,6 +33,11 @@ for g, n, f in GRADES:
     ]
     image = GRADE_IMG_MAP.get(f"{n}|{f}")
     pic = img(image, f"{n} {fw}, illustrative sample image", caption="Illustrative sample image, not a lab photograph.") if image else ""
+    # Immunity Humic Acid pack labels, one per humic grade, bulk pack shown (Gafar, 1 Jan 2027: put the labels on the b2b site).
+    if g == "humic":
+        _lbl = "labels/immunity-" + grade_path(n, f).rsplit("/", 1)[-1]
+        pic = img(_lbl, f"Immunity Humic Acid {n} {fw} pack label, Gujarat Bio Organics", caption="Immunity Humic Acid pack label for this grade.") + pic
+        image = image or _lbl
     top = answer(f"{esc(n)} ({fw}) is a {gi['cat_name'].lower()} biostimulant grade listed under Schedule VI of India's Fertiliser Control Order. {esc(note)} "
                  f"It is mainly used for " + "; ".join(u[0].lower() + u[1:] for u in gi["uses"][:3]) + ". "
                  f"Gujarat Bio Organics manufactures it at Shihor, Bhavnagar, Gujarat, for bulk, private-label and export buyers.")
