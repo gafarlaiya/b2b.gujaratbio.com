@@ -114,7 +114,7 @@ art("humic-acid-uses-in-agriculture", "Humic acid uses in agriculture: what it d
   ("How do I use humic acid granules?", "Broadcast them with basal fertilizer or at top dressing, then irrigate."),
   ("Can humic acid be used for paddy?", "Yes. Humic granules are commonly broadcast in paddy with basal fertilizer or at the first top dressing."),
   ("What does humic acid do (humic acid kya kaam karta hai)?", "It improves the soil, holds nutrients near the roots and supports root growth, so the crop uses fertilizer better.")],
- [("/humic-acid-manufacturer-india", "Humic acid manufacturer", ""), ("/resources/can-humic-acid-be-mixed-with-fertilizers-and-pesticides", "Mixing humic acid", ""), ("/resources/humic-acid-vs-fulvic-acid", "Humic vs fulvic", ""), ("/crops/sugarcane", "Humic acid in sugarcane", "")],
+ [("/humic-acid-manufacturer-india", "Humic acid manufacturer", ""), ("/resources/can-humic-acid-be-mixed-with-fertilizers-and-pesticides", "Mixing humic acid", ""), ("/resources/humic-acid-vs-fulvic-acid", "Humic vs fulvic", ""), ("/crops/sugarcane", "Humic acid in sugarcane", ""), ("https://www.gujaratbio.com/guides/humic-acid", "For farmers: humic acid guide", "")],
  "humic acid uses in agriculture", ["humic acid uses", "humic acid for plants", "what is humic acid used for", "how to use humic acid for plants", "how to use humic acid granules", "humic acid benefits", "humic acid kya kam karta hai", "humic acid uses in hindi"])
 
 # 5 ------------------------------------------------------------------
@@ -216,7 +216,9 @@ art("can-humic-acid-be-mixed-with-fertilizers-and-pesticides", "Can humic acid b
   ("tips", "Tips", ul(["Fill the tank half with water before adding products", "Spray the mix the same day", "Follow label directions of every product"], ""))],
  [("Can I mix humic acid with NPK?", "Yes. Humic acid is commonly applied with NPK fertilizers."), ("Can we mix humic acid with NPK 19:19:19?", "Yes. Water-soluble 19:19:19 and humic acid are often given together through drip or as a foliar spray. Dissolve the humic acid first, then add the NPK, and jar-test if a pesticide goes in the same tank."), ("Can I mix humic acid with urea?", "Yes. Humic acid is commonly applied with urea in soil and drip programmes."),
   ("Can I mix humic acid with fungicide?", "Sometimes. It depends on the fungicide formulation, so always run a jar test first."), ("Can I mix humic acid with micronutrients?", "Yes, and humic acid can help keep micronutrients available."),
-  ("Can I mix humic acid with calcium nitrate?", "Use caution: high calcium can cause humic acid to flocculate. Jar-test or apply separately."), ("Can humic acid be mixed with Trichoderma?", "Humic acid is generally compatible with Trichoderma and biofertilisers; chemical fungicides are not.")],
+  ("Can I mix humic acid with calcium nitrate?", "Use caution: high calcium can cause humic acid to flocculate. Jar-test or apply separately."), ("Can humic acid be mixed with Trichoderma?", "Humic acid is generally compatible with Trichoderma and biofertilisers; chemical fungicides are not."),
+  ("Kya humic acid ko NPK 19:19:19 ke saath mila sakte hain?", "Haan. Pehle humic acid ghol lein, phir NPK."),
+  ("Kya humic acid ke saath fungicide mila sakte hain?", "Fungicide ke formulation par nirbhar hai. Pehle jar test karein. Bio-fertiliser ko chemical fungicide ke saath kabhi na milayein.")],
  [("/humic-acid-manufacturer-india", "Humic acid manufacturer", ""), ("/resources/humic-acid-uses-in-agriculture", "Humic acid uses", "")],
  "can i mix humic acid with npk", ["can i mix humic acid with urea", "can i mix humic acid with fungicide", "can i mix humic acid with micronutrients", "can i mix humic acid with seaweed extract", "can we mix humic acid with calcium nitrate", "can we mix humic acid with trichoderma"])
 

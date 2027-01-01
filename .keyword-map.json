@@ -2210,7 +2210,9 @@
    "Can I mix humic acid with fungicide?",
    "Can I mix humic acid with micronutrients?",
    "Can I mix humic acid with calcium nitrate?",
-   "Can humic acid be mixed with Trichoderma?"
+   "Can humic acid be mixed with Trichoderma?",
+   "Kya humic acid ko NPK 19:19:19 ke saath mila sakte hain?",
+   "Kya humic acid ke saath fungicide mila sakte hain?"
   ],
   "intent": "Informational",
   "audience": "Growers, buyers, distributors"
