@@ -82,7 +82,7 @@ function alert_(id, s, d) {
     MailApp.sendEmail({to: d.email, replyTo: OWNER_EMAIL, name: 'Gujarat Bio Organics',
       subject: 'We received your enquiry - Gujarat Bio Organics',
       body: 'Hello ' + (d.name||'') + ',\n\nThank you for your enquiry (ref ' + id + '). Our team will reply within one working day with details.\n\n' +
-        'If it is urgent, message us on WhatsApp: +91 99787 91167.\n\nGujarat Bio Organics Pvt. Ltd.\nBhavnagar, Gujarat, India\nhttps://www.gujaratbio.com'});
+        'If it is urgent, message us on WhatsApp: +91 99785 11167.\n\nGujarat Bio Organics Pvt. Ltd.\nBhavnagar, Gujarat, India\nhttps://www.gujaratbio.com'});
   }
 }
 
