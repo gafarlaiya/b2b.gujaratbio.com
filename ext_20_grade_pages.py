@@ -23,12 +23,19 @@ for g, n, f in GRADES:
     h1 = f"{esc(n)} {fw}: uses and bulk supply from the manufacturer" if f != LAF else f"{esc(n)}: uses, forms and bulk supply"
     trail = [("Products", "/products"), (gi["cat_name"], gi["cat"]), (n, None)]
     siblings = [(grade_path(n2, f2), f"{n2} ({FORM_WORD[f2]})", "") for g2, n2, f2 in GRADES if g2 == g and (n2, f2) != (n, f)][:6]
+    # Humic grade pack sizes, Gafar's words (1 Jan 2027): liquid 250 ml to 200 L drum + 35 L carboy + 1000 L IBC;
+    # granular 1 kg to 50 kg + 700 kg and 1000 kg jumbo; powder 500 g to 25 kg.
+    HUMIC_PACKS = {"Liquid": ("Liquid packs", "From 250 mL up to 200 L drums, plus 35 L carboys and 1000 L IBC", "liquid packs from 250 mL to 200 L drums, plus 35 L carboys and 1000 L IBC"),
+                   "Granular": ("Granule packs", "From 1 kg up to 50 kg bags, plus 700 kg and 1000 kg jumbo bags", "packs from 1 kg to 50 kg bags, plus 700 kg and 1000 kg jumbo bags"),
+                   "Granules": ("Granule packs", "From 1 kg up to 50 kg bags, plus 700 kg and 1000 kg jumbo bags", "packs from 1 kg to 50 kg bags, plus 700 kg and 1000 kg jumbo bags"),
+                   "Powder": ("Powder packs", "From 500 g up to 25 kg", "powder packs from 500 g to 25 kg")}
+    hp = HUMIC_PACKS.get(f) if g == "humic" else None
     faq = [
         (f"What is {n} used for?", f"{note} It is commonly used for: " + "; ".join(u.lower() for u in gi["uses"][:3]) + "."),
         (f"How is {n} applied?", "Common methods are " + ", ".join(m.lower() for m in gi["methods"]) + ". The dose is printed on the label, and we send a crop-wise dose chart with every quote."),
         (f"Is {n} an approved grade?", f"Yes. {n} ({fw}) is a grade specified in Schedule VI of the Fertiliser (Inorganic, Organic or Mixed) (Control) Order 1985, and it is covered by the No Objection Certificate issued to Gujarat Bio Organics by the Directorate of Agriculture, Government of Gujarat."),
         (f"What is the price of {n}?", PRICE_A),
-        (f"Can I buy {n} under my own brand?", "Yes. We manufacture and pack it under your private label with no minimum order quantity, in " + ("liquid packs from 250 mL to 1000 L IBC" if liquid else "") + (" and " if liquid and solid else "") + ("solid packs from 1 kg buckets to 1000 kg jumbo bags" if solid else "") + "."),
+        (f"Can I buy {n} under my own brand?", "Yes. We manufacture and pack it under your private label with no minimum order quantity, in " + (hp[2] if hp else ("liquid packs from 250 mL to 1000 L IBC" if liquid else "") + (" and " if liquid and solid else "") + ("solid packs from 1 kg buckets to 1000 kg jumbo bags" if solid else "")) + "."),
         (f"Do you export {n}?", "Yes. We ship FOB or CIF from Pipavav, Kandla, Dahej, Mundra, JNPT and other Indian ports to GCC countries, Africa, the Russian Federation, Europe and the Americas."),
     ]
     image = GRADE_IMG_MAP.get(f"{n}|{f}")
@@ -44,12 +51,12 @@ for g, n, f in GRADES:
     specs = spec([("Grade", esc(n)), ("Form", fw.capitalize()), ("Product family", f'<a href="{gi["cat"]}">{gi["cat_name"]}</a>'),
                   ("Regulatory", "Schedule VI listed grade, covered by our Gujarat Directorate of Agriculture NOC")])
     body = hero(h1, esc(note), trail)
-    body += sec(f'<div class="split"><div>{top}{specs}{quote_btns(f"Hello Gujarat Bio Organics, please quote {n} ({fw}). Quantity: ___ Destination: ___")}</div><div>{pic or buy_block(liquid, solid)}</div></div>')
+    body += sec(f'<div class="split"><div>{top}{specs}{quote_btns(f"Hello Gujarat Bio Organics, please quote {n} ({fw}). Quantity: ___ Destination: ___")}</div><div>{pic or buy_block(liquid, solid, hp[:2] if hp else None)}</div></div>')
     body += sec(f'<div class="split"><div class="prose"><h3>What it is</h3><p>{gi["what"]}</p><h3>Uses of {esc(n)}</h3>{ul(gi["uses"])}</div>'
                 f'<div><h3>How to use it</h3>{ul(gi["methods"])}<p>The dose depends on crop, stage and method. It is printed on the label, and we send a crop-wise dose chart with every quote.</p>'
                 f'<h3>Mixing</h3><p>{gi["compat"]}</p></div></div>' + CLAIM_NOTE, f"{esc(n)}: uses, benefits and how to apply", cls="tint")
     if pic:
-        body += sec(buy_block(liquid, solid), "Buying terms")
+        body += sec(buy_block(liquid, solid, hp[:2] if hp else None), "Buying terms")
     body += sec(faq_html(faq) + links(([("/potassium-humate-manufacturer-india", "Potassium humate bulk supply", "98% flakes and 49% powder"), ("/resources/potassium-humate-specifications-and-tests", "Potassium humate specifications", "Guide"), ("/resources/buying-potassium-humate-in-bulk", "Buying potassium humate in bulk", "Guide")] if p.endswith("/potassium-humate-49-powder") else []) + siblings + [(gi["cat"], f"All {gi['cat_name'].lower()} grades", "Category page")] + ([("/granular-biostimulants-manufacturer-india", "All biostimulant granules", "Granule range"), ("/zyme-granules-manufacturer", "Zyme granules", "")] if f in ("Granular", "Granules", LAF) else []), "Related grades"), "Questions about this grade", cls="" if pic else "")
     body += cta(f"Need {esc(n)}?", "Send the quantity and destination. We reply with a quote and a free sample.", f"Hello Gujarat Bio Organics, please quote {n} ({fw}).")
     ft = fw.title() if f != LAF else "Liquid, Granule, Powder"

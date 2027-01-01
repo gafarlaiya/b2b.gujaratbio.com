@@ -69,10 +69,12 @@ def hub(items):
     return '<div class="hub">' + "".join(
         f'<a class="hub-i" href="{u}"><h3>{esc(t)}</h3><p>{esc(l)}</p></a>' for u, t, l in items) + "</div>"
 
-def buy_block(liquid=True, solid=True):
+def buy_block(liquid=True, solid=True, packs=None):
     rows = [("Minimum order", "None. Trial quantities are quoted too."), ("Lead time", "About one week from confirmed order")]
-    if liquid: rows.append(("Liquid packs", PACKS_L))
-    if solid: rows.append(("Solid packs", PACKS_S))
+    if packs: rows.append(packs)  # grade-specific pack sizes (humic grades, Gafar 1 Jan 2027)
+    else:
+        if liquid: rows.append(("Liquid packs", PACKS_L))
+        if solid: rows.append(("Solid packs", PACKS_S))
     rows += [("Supply options", '<a href="/bulk-supply">Bulk</a>, <a href="/private-label-oem">private label / OEM</a>, <a href="/export">export</a> (FOB or CIF) or our Immunity brand'),
              ("Samples", "Free. Freight or courier, customs duty and other charges are paid by the buyer."),
              ("Documents", "Specification sheet, NOC copy and third-party test report on request")]
