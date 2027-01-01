@@ -715,8 +715,24 @@ for _f in ("ext_10_categories.py", "ext_12_granules.py", "ext_13_formulations.py
 json.dump(KWMAP, open(os.path.join(ROOT, ".keyword-map.json"), "w"), indent=1, ensure_ascii=False)
 
 # ------------------------------------------------------------------ SEO files
+# lastmod for each sitemap URL (Bing and Google use it to decide what to recrawl). Kept in a small ledger so a date
+# only moves when the page's built HTML really changes; a rebuild with no change keeps every date (Jan 2027).
+import datetime as _dt
+_DATES_FILE = os.path.join(ROOT, "seo-page-dates.json")
+try: _DATES = json.load(open(_DATES_FILE, encoding="utf-8"))
+except Exception: _DATES = {}
+_TODAY = _dt.date.today().isoformat()
+def _lastmod(p):
+    f = os.path.join(ROOT, "index.html" if p == "/" else p.strip("/") + "/index.html")
+    try: h = _hl.sha1(open(f, "rb").read()).hexdigest()[:12]
+    except OSError: return _TODAY
+    d = _DATES.get(p)
+    if d is None or d[1] != h:
+        d = _DATES[p] = [_TODAY, h]
+    return d[0]
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
-    f'<url><loc>{SITE}{p if p != "/" else "/"}</loc><priority>{pr}</priority></url>\n' for p, pr in PAGES) + '</urlset>\n'
+    f'<url><loc>{SITE}{p if p != "/" else "/"}</loc><lastmod>{_lastmod(p)}</lastmod><priority>{pr}</priority></url>\n' for p, pr in PAGES) + '</urlset>\n'
+json.dump(_DATES, open(_DATES_FILE, "w", encoding="utf-8"), indent=0, sort_keys=True)
 open(os.path.join(ROOT, "sitemap.xml"), "w").write(sm)
 open(os.path.join(ROOT, "robots.txt"), "w").write(f"User-agent: Googlebot\nAllow: /\nDisallow: /chat-kb.txt\n\nUser-agent: Google-Extended\nAllow: /\nDisallow: /chat-kb.txt\n\nUser-agent: GPTBot\nAllow: /\nDisallow: /chat-kb.txt\n\nUser-agent: OAI-SearchBot\nAllow: /\nDisallow: /chat-kb.txt\n\nUser-agent: ChatGPT-User\nAllow: /\nDisallow: /chat-kb.txt\n\nUser-agent: ClaudeBot\nAllow: /\nDisallow: /chat-kb.txt\n\nUser-agent: Claude-User\nAllow: /\nDisallow: /chat-kb.txt\n\nUser-agent: Claude-SearchBot\nAllow: /\nDisallow: /chat-kb.txt\n\nUser-agent: PerplexityBot\nAllow: /\nDisallow: /chat-kb.txt\n\nUser-agent: Perplexity-User\nAllow: /\nDisallow: /chat-kb.txt\n\nUser-agent: Applebot-Extended\nAllow: /\nDisallow: /chat-kb.txt\n\nUser-agent: CCBot\nAllow: /\nDisallow: /chat-kb.txt\n\nUser-agent: Bingbot\nAllow: /\nDisallow: /chat-kb.txt\n\nUser-agent: *\nAllow: /\nDisallow: /chat-kb.txt\n\nSitemap: {SITE}/sitemap.xml\n")
 open(os.path.join(ROOT, "llms.txt"), "w").write(f"""# Gujarat Bio Organics Pvt. Ltd.

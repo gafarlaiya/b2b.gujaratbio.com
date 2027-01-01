@@ -1,0 +1,26 @@
+name: IndexNow ping
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 50
+      - name: Wait for the live site to update
+        run: sleep 150
+      - name: Tell Bing and other IndexNow engines about pages new or changed in this push
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          if [ -n "$BEFORE" ] && [ "$BEFORE" != "0000000000000000000000000000000000000000" ]; then
+            python3 indexnow.py --since-commit "$BEFORE"
+          else
+            python3 indexnow.py 1
+          fi
