@@ -29,13 +29,13 @@ for g, n, f in GRADES:
                    "Granular": ("Granule packs", "From 1 kg up to 50 kg bags, plus 700 kg and 1000 kg jumbo bags", "packs from 1 kg to 50 kg bags, plus 700 kg and 1000 kg jumbo bags"),
                    "Granules": ("Granule packs", "From 1 kg up to 50 kg bags, plus 700 kg and 1000 kg jumbo bags", "packs from 1 kg to 50 kg bags, plus 700 kg and 1000 kg jumbo bags"),
                    "Powder": ("Powder packs", "From 500 g up to 25 kg", "powder packs from 500 g to 25 kg")}
-    hp = HUMIC_PACKS.get(f) if g == "humic" else None
+    hp = HUMIC_PACKS.get(f)  # all grades, by form (Gafar 1 Jan 2027: change them too)
     faq = [
         (f"What is {n} used for?", f"{note} It is commonly used for: " + "; ".join(u.lower() for u in gi["uses"][:3]) + "."),
         (f"How is {n} applied?", "Common methods are " + ", ".join(m.lower() for m in gi["methods"]) + ". The dose is printed on the label, and we send a crop-wise dose chart with every quote."),
         (f"Is {n} an approved grade?", f"Yes. {n} ({fw}) is a grade specified in Schedule VI of the Fertiliser (Inorganic, Organic or Mixed) (Control) Order 1985, and it is covered by the No Objection Certificate issued to Gujarat Bio Organics by the Directorate of Agriculture, Government of Gujarat."),
         (f"What is the price of {n}?", PRICE_A),
-        (f"Can I buy {n} under my own brand?", "Yes. We manufacture and pack it under your private label with no minimum order quantity, in " + (hp[2] if hp else ("liquid packs from 250 mL to 1000 L IBC" if liquid else "") + (" and " if liquid and solid else "") + ("solid packs from 1 kg buckets to 1000 kg jumbo bags" if solid else "")) + "."),
+        (f"Can I buy {n} under my own brand?", "Yes. We manufacture and pack it under your private label with no minimum order quantity, in " + (hp[2] if hp else ("liquid packs from 250 mL up to 200 L drums, plus 35 L carboys and 1000 L IBC" if liquid else "") + (", " if liquid and solid else "") + ("granule packs from 1 kg up to 50 kg bags, plus 700 kg and 1000 kg jumbo bags and powder packs from 500 g up to 25 kg" if solid else "")) + "."),
         (f"Do you export {n}?", "Yes. We ship FOB or CIF from Pipavav, Kandla, Dahej, Mundra, JNPT and other Indian ports to GCC countries, Africa, the Russian Federation, Europe and the Americas."),
     ]
     image = GRADE_IMG_MAP.get(f"{n}|{f}")

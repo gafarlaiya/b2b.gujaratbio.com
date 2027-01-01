@@ -15,8 +15,8 @@ def slug(s):
     s = _re.sub(r"[^a-z0-9.]+", "-", s).replace(".", "-")
     return _re.sub(r"-+", "-", s).strip("-")
 
-PACKS_L = "250 mL, 500 mL, 1 L, 5 L, 10 L, 20 L, 25 L, 35 L, 50 L, 220 L drums and 1000 L IBC"
-PACKS_S = "1, 2, 4, 5, 8, 10 and 20 kg bags or buckets, 25 and 50 kg bags, 600 kg and 1000 kg jumbo bags"
+PACKS_L = "From 250 mL up to 200 L drums, plus 35 L carboys and 1000 L IBC"
+PACKS_S = "Granules from 1 kg up to 50 kg bags, plus 700 kg and 1000 kg jumbo bags; powders from 500 g up to 25 kg"  # Gafar 1 Jan 2027
 
 def hero(title, lead, trail):
     """trail: list of (name, url); last item is the current page (url may be None)."""

@@ -44,7 +44,7 @@ _gd_body += sec('<div class="split"><div class="prose">'
     "<h3>Sustainable and regenerative gardening</h3><p>Biostimulants and biofertilizers support soil life, roots and nutrient use, which is why they are part of sustainable agriculture, regenerative agriculture and biodiversity-friendly gardening. They work alongside good soil care, not instead of it.</p>"
     "</div></div>", "Seaweed, organic gardening and soil")
 _gd_body += sec(spec([("Liquid packs", "250 mL, 500 mL, 1 L, 5 L; drums and 1000 L IBC for brands that pack themselves"),
-                      ("Granule and powder packs", "1, 2, 4, 5 kg; 25 and 50 kg bags; jumbo bags"),
+                      ("Granule and powder packs", "Granules from 1 kg up to 50 kg bags, plus 700 kg and 1000 kg jumbo bags; powders from 500 g up to 25 kg"),
                       ("Minimum order", "No minimum order quantity"),
                       ("Lead time", "About one week from order"),
                       ("Samples", "Free; buyer pays courier or freight"),

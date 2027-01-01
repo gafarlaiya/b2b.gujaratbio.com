@@ -42,7 +42,7 @@ mf = hero("Manufacturing facility, Shihor, Bhavnagar", "Liquid, powder, granule 
 mf += sec(answer(f"Gujarat Bio Organics manufactures at its own plant at {FACTORY}. The plant has capacity for 100 KL of liquid and 2,500 tonnes of solid products each month, with in-house packing for retail, private-label and bulk orders.")
           + '<div class="kpis"><div><b>100 KL</b><span>liquid per month</span></div><div><b>2,500 t</b><span>solid and granular per month</span></div><div><b>1 week</b><span>typical dispatch</span></div><div><b>No MOQ</b><span>trial orders welcome</span></div></div>')
 mf += sec('<div class="hub">' + "".join(f'<div class="hub-i"><h3>{t}</h3><p>{d}</p></div>' for t, d in [
-    ("Liquid formulation and filling", "Seaweed, humic, fulvic, amino acid and blended liquids, filled from 250 mL bottles to 220 L drums and 1000 L IBCs."),
+    ("Liquid formulation and filling", "Seaweed, humic, fulvic, amino acid and blended liquids, filled from 250 mL bottles to 200 L drums, 35 L carboys and 1000 L IBCs."),
     ("Powder blending and packing", "Soluble humate, humic, amino and blended powders, packed in bags and buckets."),
     ("Granulation", "Humic, seaweed and protein granules for broadcast, from 1 kg buckets to 1000 kg jumbo bags."),
     ("Biofertiliser production", "Liquid and carrier-based biofertilisers and consortia."),

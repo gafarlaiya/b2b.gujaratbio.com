@@ -107,7 +107,7 @@ body += sec(
     '<h2>What we can supply to a new brand</h2><div class="split"><div>' + ul([
         "Humic, seaweed and amino acid liquids, powders and granules",
         "Blends within listed grades",
-        "Pack sizes from 250 mL and 1 kg to 1000 L IBCs and jumbo bags",
+        "Pack sizes from 250 mL and 500 g to 1000 L IBCs and jumbo bags",
         "Free samples and a specification sheet for each grade",
         "Help choosing a starter range for your crops"]) + '</div><div>' + buy_block() + '</div></div>' + quote_btns("Hello Gujarat Bio Organics, I want to start a biostimulant business. Crops: ___ State: ___ Starter grades I am considering: ___"), "", cls="tint")
 sb_faq = [
@@ -131,12 +131,12 @@ P = "/ready-to-pack-biostimulant-formulations"
 trail = [("Biostimulant formulations", "/biostimulant-formulations"), ("Ready-to-pack", None)]
 body = hero("Ready-to-pack biostimulant formulations in bulk", "Finished humic, seaweed and amino acid products supplied in IBC, drum or jumbo bag. You pack and label in your own bottles and bags, or we pack for you.", trail)
 body += sec(
-    answer("Ready-to-pack means we supply the finished, quality-checked formulation in bulk, such as a 1000 L IBC, a 220 L drum or a 600 to 1000 kg jumbo bag, "
+    answer("Ready-to-pack means we supply the finished, quality-checked formulation in bulk, such as a 1000 L IBC, a 200 L drum or a 700 or 1000 kg jumbo bag, "
            "and you fill, label and sell it in your own packs. It is the fastest way to start a biostimulant brand because the formulation work is done and you only manage packing, branding and sales.")
     + '<h2>Bulk formats</h2>' + table(["Form", "Bulk packs", "Smaller packs if we pack for you"], [
-        ["Liquid", "1000 L IBC, 220 L drum, 50 L, 35 L and 25 L cans", "20, 10, 5 and 1 L, 500 mL and 250 mL"],
-        ["Powder and solid", "600 kg and 1000 kg jumbo bags, 25 and 50 kg bags", "1, 2, 4, 5, 8, 10 and 20 kg bags or buckets"],
-        ["Granule", "600 kg and 1000 kg jumbo bags, 25 and 50 kg bags", "Same solid pack sizes"]])
+        ["Liquid", "1000 L IBC, 200 L drums and 35 L carboys", "From 250 mL"],
+        ["Powder", "25 kg bags", "From 500 g"],
+        ["Granule", "700 kg and 1000 kg jumbo bags, bags up to 50 kg", "From 1 kg"]])
     + '<h2>What you get with each lot</h2>' + ul(["The grade name and concentration, listed in Schedule VI", "A specification sheet for the batch", "NOC copy and a third-party test report on request", "Batch number and dates you can carry onto your own label", "A free sample before you order"])
     + '<h2>Grades available</h2>' + table(["Family", "Grades", "Page"], [
         ["Humic and fulvic", "Humic acid, potassium humate, humate and fulvates", '<a href="/humic-acid-manufacturer-india">Humic acid</a>'],
@@ -151,7 +151,7 @@ body += sec(
     + _SVC_NOTE + '</div>', cls="tint")
 rp_faq = [
     ("What does ready to pack mean?", "We supply the finished product in bulk, such as an IBC, drum or jumbo bag. You fill it into your own bottles or bags, label it and sell it."),
-    ("Can you pack it for me instead?", "Yes. That is private label: we pack in your sizes with your label and design. Pack sizes run from 250 mL and 1 kg up to 1000 L IBCs and jumbo bags."),
+    ("Can you pack it for me instead?", "Yes. That is private label: we pack in your sizes with your label and design. Pack sizes run from 250 mL and 500 g up to 1000 L IBCs and jumbo bags."),
     ("Is there a minimum order?", "No fixed minimum order quantity. Trial quantities are quoted too."),
     ("Do I get a sample first?", "Yes. Samples are free. Freight or courier, customs duty and other charges are paid by the buyer."),
     ("What documents do you provide?", "A specification sheet, a copy of our NOC and a third-party test report on request."),

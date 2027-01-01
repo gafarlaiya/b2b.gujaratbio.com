@@ -327,7 +327,7 @@ home = f'''
 <div class="row"><dt>Liquid capacity</dt><dd>100 KL a month</dd></div>
 <div class="row"><dt>Solid capacity</dt><dd>2,500 tonnes a month</dd></div>
 <div class="row"><dt>Liquid packs</dt><dd>250 mL to 1000 L IBC</dd></div>
-<div class="row"><dt>Solid packs</dt><dd>1 kg to 1000 kg jumbo</dd></div>
+<div class="row"><dt>Solid packs</dt><dd>Granules 1 kg to 1000 kg jumbo, powders 500 g to 25 kg</dd></div>
 <div class="row"><dt>Lead time</dt><dd>About 1 week</dd></div>
 <div class="row"><dt>Incoterms</dt><dd>FOB or CIF</dd></div>
 <div class="row"><dt>Samples</dt><dd>Free</dd></div>
@@ -530,7 +530,7 @@ pl = f'''{page_hero("Private label and OEM biostimulant manufacturing in India",
 <ul class="checks"><li>Humic and fulvic products: liquid, powder, granular</li><li>Seaweed extracts: Ascophyllum nodosum, Kappaphycus alvarezii, Sargassum</li><li>Protein hydrolysates and amino acid products, plant and animal source</li><li>Blends: humic + seaweed, seaweed + botanical, humic + amino acid + vitamins</li><li>Biofertilisers: Azotobacter, Azospirillum, PSB, KMB, Rhizobium, mycorrhizal, consortia</li><li>Custom formulations on request</li></ul>
 <p>New to the business? Read <a href="/start-biostimulant-business-india">how to start a biostimulant business</a>, see <a href="/biostimulant-formulations">biostimulant formulations</a> or ask about <a href="/ready-to-pack-biostimulant-formulations">ready-to-pack supply</a> and <a href="/custom-biostimulant-formulation-development">custom formulation</a>.</p>
 <h2>Packing options</h2>
-<p><strong>Liquids:</strong> 1000 L IBC, 220 L drum, and 50, 35, 25, 20, 10, 5 and 1 L, 500 mL and 250 mL packs.<br><strong>Solids:</strong> 1, 2, 4, 5, 8, 10 and 20 kg bags or buckets, 25 and 50 kg bags, 600 kg and 1000 kg jumbo bags.</p>
+<p><strong>Liquids:</strong> from 250 mL up to 200 L drums, plus 35 L carboys and 1000 L IBC.<br><strong>Granules:</strong> from 1 kg up to 50 kg bags, plus 700 kg and 1000 kg jumbo bags.<br><strong>Powders:</strong> from 500 g up to 25 kg.</p>
 <h2>Why brands choose us</h2>
 <ul class="checks"><li>No minimum order: test a market before you scale</li><li>100 KL liquid and 2,500 tonnes solid capacity every month</li><li>One manufacturer from formulation to packing</li><li>Third-party testing and sampling on request</li><li>Gujarat Directorate of Agriculture NOC for our biostimulant grades</li><li>Registered company since 2009 (CIN {CIN})</li></ul>
 </div><div>{pl_form}</div></div></div></section>
@@ -564,7 +564,7 @@ ex = f'''{page_hero("Export biostimulants and organic fertilizers from India", "
 <h2 style="margin-top:2.4rem">Products for export</h2>
 <ul class="checks"><li>Humic and fulvic acid: liquid, powder, granular, and potassium humate</li><li>Seaweed extracts: Ascophyllum, Kappaphycus, Sargassum</li><li>Protein hydrolysate and amino acid</li><li>Spirulina and botanical extracts</li><li>Blended biostimulants and biofertilisers</li></ul>
 <h2>Supply options</h2>
-<ul class="checks"><li>Bulk liquids in 1000 L IBC or 220 L drums</li><li>Bulk solids in 600 kg or 1000 kg jumbo bags and 25 or 50 kg bags</li><li>Retail packs from 250 mL to 50 L and 1 to 20 kg under our Immunity brand</li><li>Private label under your brand</li></ul>
+<ul class="checks"><li>Bulk liquids in 1000 L IBC or 200 L drums</li><li>Bulk granules in 700 kg or 1000 kg jumbo bags and bags up to 50 kg; powders in bags up to 25 kg</li><li>Retail packs from 250 mL and 500 g under our Immunity brand</li><li>Private label under your brand</li></ul>
 <p>Importers may ask for an NDA reference. We can arrange this on request.</p>
 </div><div>{ex_form}</div></div></div></section>
 <section class="section tint"><div class="wrap"><div class="sec-head"><h2>Questions from importers</h2></div>{faq_html(ex_faq)}</div></section>{cta("Request an export quote", "Share product, quantity and destination port.", "Hello Gujarat Bio Organics, I need an export quote.")}'''
@@ -586,7 +586,7 @@ bk = f'''{page_hero("Bulk biostimulant supply for distributors and formulators",
 <section class="section"><div class="wrap"><div class="cols"><div>
 <div class="answer">Gujarat Bio Organics supplies bulk and wholesale humic acid, seaweed extract, amino acid and biofertilisers from Bhavnagar, India: 100 KL liquid and 2,500 tonnes solid per month, no minimum order.</div>
 <h2>Buying terms</h2>
-<dl class="facts"><div><dt>Minimum order</dt><dd>None</dd></div><div><dt>Liquids</dt><dd>1000 L IBC, 220 L drums, and smaller packs down to 250 mL</dd></div><div><dt>Solids</dt><dd>600 or 1000 kg jumbo bags, 25 or 50 kg bags, 1 to 20 kg bags or buckets</dd></div><div><dt>Dispatch</dt><dd>About one week</dd></div><div><dt>Samples</dt><dd>Free</dd></div><div><dt>Testing</dt><dd>Third-party testing available</dd></div><div><dt>Export</dt><dd>FOB or CIF</dd></div></dl>
+<dl class="facts"><div><dt>Minimum order</dt><dd>None</dd></div><div><dt>Liquids</dt><dd>1000 L IBC, 200 L drums, 35 L carboys, and smaller packs down to 250 mL</dd></div><div><dt>Solids</dt><dd>Granules from 1 kg up to 50 kg bags and 700 or 1000 kg jumbo bags; powders from 500 g up to 25 kg</dd></div><div><dt>Dispatch</dt><dd>About one week</dd></div><div><dt>Samples</dt><dd>Free</dd></div><div><dt>Testing</dt><dd>Third-party testing available</dd></div><div><dt>Export</dt><dd>FOB or CIF</dd></div></dl>
 <h2 style="margin-top:2.4rem">Pick your grades</h2><p>Use the grade list to tick what you need, then send it to us for pricing.</p>
 <div class="btn-row"><a class="btn btn-dark" href="/biostimulants-manufacturer-india">Open the grade list</a><a class="btn btn-ghost" style="color:var(--ink)" href="/biofertilisers-manufacturer-india">Biofertilisers</a></div>
 <p style="margin-top:1.4rem">Comparing agricultural biostimulant suppliers in India? See <a href="/biostimulants-manufacturer-india#suppliers">manufacturer, trader or importer: what each can promise</a>.</p>
