@@ -32,7 +32,7 @@ EXTRA_FAQ = {
  "/organic-fertilizer-manufacturer-india": [
    ("How do I choose an organic fertilizer company in India?", "Check four things with any supplier. First, the product category and its approval under the Fertiliser Control Order (organic, biofertiliser under Schedule III, or biostimulant under Schedule VI). Second, whether the company manufactures the product itself or trades it. Third, whether you can see a specification sheet and a test report. Fourth, the terms: pack sizes, minimum order and dispatch time. Ours are no minimum order quantity, dispatch in about one week, and free samples (the buyer pays freight, duty and other charges).")],
  "/humic-acid-manufacturer-india": [
-   ("Where can I buy potassium humate in India?", "We manufacture potassium humate 49% powder at our plant in Shihor, Bhavnagar, Gujarat, and supply it across India and abroad in solid packs from 1 kg to 1000 kg jumbo bags. Send the quantity and destination for a quote."),
+   ("Where can I buy potassium humate in India?", "We manufacture potassium humate 49% powder at our plant in Shihor, Bhavnagar, Gujarat, and supply it across India and abroad in packs from 500 g up to 25 kg. Send the quantity and destination for a quote."),
    ("What is the price of potassium humate per kg in India?", PRICE_A + " See also: how bulk pricing works.")],
  "/seaweed-extract-manufacturer-india": [
    ("Are you a seaweed liquid fertilizer manufacturer in India?", "Yes. We manufacture 9 seaweed and algae grades at our own plant in Bhavnagar: Ascophyllum nodosum (15% and 7%), Kappaphycus alvarezii (24%, 9.5% and 7.2%), Sargassum tenerrimum 10%, Kappaphycus with Sargassum swartzii 1:1 and Spirulina 10% in liquid form, and Sargassum tenerrimum 2% as granules."),
@@ -336,7 +336,7 @@ cat_page(dict(
  forms=["Fully water-soluble NPK special grades to your specification",
         "Special grades fortified with humic acid, seaweed extract or amino acids",
         "Stage-specific grades: starter, vegetative, flowering and fruit development",
-        "Packs for retail (1 kg) through bulk (25 kg bags and jumbo bags)"],
+        "Packs for retail (1 kg) through bulk (25 kg bags)"],
  forms_title="What we make to order",
  what=("<p>Each water-soluble grade is named by its N:P:K ratio, and each ratio suits a different crop stage. Growers commonly use "
        "balanced grades such as 19:19:19 in vegetative growth, phosphorus-rich grades such as 12:61:0 at establishment, and potash-rich grades "
@@ -537,7 +537,7 @@ _KH_T = table(["Grade", "Form", "What it is"], [
 cat_page(dict(
  path="/potassium-humate-manufacturer-india", crumb="Potassium humate",
  title="Potassium Humate Manufacturer in India: Bulk 98% Flakes | GBO",
- desc="Potassium humate bulk manufacturer in Gujarat: 98% shiny flakes and 49% soluble powder in 25 kg bags and jumbo bags. Spec sheet, free sample, export, no MOQ.",
+ desc="Potassium humate bulk manufacturer in Gujarat: 98% shiny flakes and 49% soluble powder in packs up to 25 kg bags. Spec sheet, free sample, export, no MOQ.",
  h1="Potassium humate bulk manufacturer in India: 98% flakes and 49% powder",
  lead="Soluble potassium humate from our plant in Bhavnagar, Gujarat, for formulators, fertiliser blenders, brands, distributors and importers.",
  answer="Potassium humate is humic acid neutralised with potassium, which makes it dissolve in water. Gujarat Bio Organics supplies potassium humate in bulk from its plant in Shihor, Bhavnagar: 98% shiny flakes and 49% soluble powder, under private label and for export, with no minimum order.",
@@ -558,7 +558,7 @@ cat_page(dict(
  wa="Hello Gujarat Bio Organics, please quote potassium humate. Grade: 98% flakes / 49% powder. Quantity: ___ Destination: ___",
  faq=[("Are you a potassium humate manufacturer or a trader?", "We are a manufacturer. Our plant at GIDC Shihor, Bhavnagar, Gujarat makes our humic products, and bulk potassium humate, 98% shiny flakes and 49% powder, is supplied from there."),
       ("Do you supply potassium humate 98% shiny flakes in bulk?", "Yes. We supply potassium humate 98% shiny flakes in bulk, alongside our 49% soluble powder. Send the quantity, pack and destination for a quote with the specification sheet."),
-      ("What packing do you offer for bulk potassium humate?", "25 kg and 50 kg bags and 600 kg or 1000 kg jumbo bags, with smaller packs from 1 kg. We can pack under your label."),
+      ("What packing do you offer for bulk potassium humate?", "From 500 g up to 25 kg bags. We can pack under your label."),
       ("Is there a minimum order for potassium humate?", "No minimum order. Samples are free (the buyer pays freight, duty and other charges) and dispatch is about one week from a confirmed order."),
       ("What is the price of potassium humate per kg in India?", PRICE_A),
       ("Which potassium humate can be sold in India?", "A biostimulant sold in India must match a notified Schedule VI grade. Our potassium humate 49% powder is a Schedule VI grade under our Gujarat NOC. Tell us where you will sell and we will quote the grade that fits."),
